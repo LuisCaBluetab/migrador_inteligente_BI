@@ -1,0 +1,2894 @@
+{
+  "blueprint_version": "6.0_Dossier_Hierarchy_Unified",
+  "mstr_object_type": "DOSSIER",
+  "report_id": "CE979CFBE4480F81F1C267B11D52CEEE",
+  "report_name": "ds_pg_engi_informe_global_ivr_NM",
+  "infrastructure_validation_summary": {
+    "target_aws_default_schema": "bbva_poc_migration",
+    "required_tables_in_aws_catalog": [
+      "t_engi_kpis_ivr_call"
+    ],
+    "pre_flight_telemetry_check": {
+      "status": "SUCCESSFUL",
+      "validated_at": "2026-06-02 17:20:01",
+      "missing_tables_in_aws_inventory": [],
+      "cube_assessment_alerts": "Verified."
+    }
+  },
+  "resolved_multi_source_datasets_mapping": {
+    "F2B91F53DE497A81DEAF4F993901525B": {
+      "mstr_db_instance": "pg-engi-sandbox",
+      "resolved_quicksight_datasource_arn": "arn:aws:quicksight:us-east-1:258827140833:datasource/dbe1e65e-ec67-4b6b-a1a7-702efa423934"
+    }
+  },
+  "report_datasets_pool": {
+    "F2B91F53DE497A81DEAF4F993901525B": {
+      "source_info": {
+        "mstr_id": "F2B91F53DE497A81DEAF4F993901525B",
+        "name": "cb_pg_engi_kpis_ivr_call",
+        "type": "SQL_DIRECT",
+        "raw_sql": "select \"attention_gr_cc\",\n          \"attention_model\",\n          \"attention_model_met\",\n          \"banking_type\",\n          \"cutoff_date\", \n          (select MAX(cutoff_date) from public.t_engi_kpis_ivr_call) as max_cutoff_date,\n          \"call_count_number\",\n          \"call_line_id\",\n          \"call_to_cc\",\n          \"call_to_gr\",\n          \"cc_redirected_call\",\n          \"continue_flow\",\n          \"deep_link\",\n          \"digital_customer_id\",\n          \"duration_call\",\n          \"duration_dem_metric\",\n          \"duration_filter\",\n          \"format_month\",\n          \"hangup_flow\",\n          \"hangup_intent\",\n          \"identified_call\",\n          \"identified_call_id\",\n          \"intent_id\",\n          \"not_identified_call\",\n          \"redirected_call\",\n          \"segment_customer_type\",\n          \"selfservice\",\n          \"unlock_acc\", \n          \"lock_acc\", \n          \"self_service_def\", \n          \"hangup_total\", \n          \"attention_type\" \nfrom   \"public\".\"t_engi_kpis_ivr_call\"",
+        "source_schema": "public",
+        "source_table": "t_engi_kpis_ivr_call",
+        "sql_generation_required": false
+      },
+      "fields": [
+        {
+          "mstr_id": "86C5B32776445B2FA5BA2BB3CAEB1BF2",
+          "type": "DIMENSION",
+          "name": "Attention Model",
+          "physical_name": "attention_model",
+          "data_type": "STRING",
+          "formula": null,
+          "is_calculated": false
+        },
+        {
+          "mstr_id": "095ACAC11A4DC8EC261A6DA07B180877",
+          "type": "DIMENSION",
+          "name": "Banking Type",
+          "physical_name": "banking_type",
+          "data_type": "STRING",
+          "formula": null,
+          "is_calculated": false
+        },
+        {
+          "mstr_id": "00D82551B7458D9B78A4B68B7AC7088E",
+          "type": "DIMENSION",
+          "name": "Cutoff Date",
+          "physical_name": "cutoff_date",
+          "data_type": "DATETIME",
+          "formula": null,
+          "is_calculated": false
+        },
+        {
+          "mstr_id": "7ECF4C29CE41790A838B41A4EF73AB1E",
+          "type": "DIMENSION",
+          "name": "Call Line Id",
+          "physical_name": "call_line_id",
+          "data_type": "STRING",
+          "formula": null,
+          "is_calculated": false
+        },
+        {
+          "mstr_id": "D8EE532B414388F087B098983962E39B",
+          "type": "DIMENSION",
+          "name": "Cc Redirected Call",
+          "physical_name": "cc_redirected_call",
+          "data_type": "STRING",
+          "formula": null,
+          "is_calculated": false
+        },
+        {
+          "mstr_id": "4E3A8B5D0441E44DF9FC558B42C78C9D",
+          "type": "DIMENSION",
+          "name": "Digital Customer Id",
+          "physical_name": "digital_customer_id",
+          "data_type": "STRING",
+          "formula": null,
+          "is_calculated": false
+        },
+        {
+          "mstr_id": "A78AA969554C1F4B1A740288A38080BA",
+          "type": "DIMENSION",
+          "name": "Duration Filter",
+          "physical_name": "duration_filter",
+          "data_type": "STRING",
+          "formula": null,
+          "is_calculated": false
+        },
+        {
+          "mstr_id": "52C6F6A6B94124EFED80D48612A66724",
+          "type": "DIMENSION",
+          "name": "Format Month",
+          "physical_name": "format_month",
+          "data_type": "STRING",
+          "formula": null,
+          "is_calculated": false
+        },
+        {
+          "mstr_id": "18DCB1EBA54436D4F90F78A548A5F22E",
+          "type": "DIMENSION",
+          "name": "Identified Call Id",
+          "physical_name": "identified_call_id",
+          "data_type": "STRING",
+          "formula": null,
+          "is_calculated": false
+        },
+        {
+          "mstr_id": "0E312FFA78440E97C7FA11A555B9C9EC",
+          "type": "DIMENSION",
+          "name": "Intent Id",
+          "physical_name": "intent_id",
+          "data_type": "STRING",
+          "formula": null,
+          "is_calculated": false
+        },
+        {
+          "mstr_id": "CBBD75922749E76BB03B2DAC9D9B9DD1",
+          "type": "DIMENSION",
+          "name": "Redirected Call",
+          "physical_name": "redirected_call",
+          "data_type": "STRING",
+          "formula": null,
+          "is_calculated": false
+        },
+        {
+          "mstr_id": "A0DEEADC874AE9A75C0419BDE785F3C3",
+          "type": "DIMENSION",
+          "name": "Segment Customer Type",
+          "physical_name": "segment_customer_type",
+          "data_type": "STRING",
+          "formula": null,
+          "is_calculated": false
+        },
+        {
+          "mstr_id": "9001E680AE47C63315DBEB96AA99DFB3",
+          "type": "DIMENSION",
+          "name": "Self Service Def",
+          "physical_name": "self_service_def",
+          "data_type": "STRING",
+          "formula": null,
+          "is_calculated": false
+        },
+        {
+          "mstr_id": "A044D6C39A45FE19896133820C794F7E",
+          "type": "DIMENSION",
+          "name": "Attention Type",
+          "physical_name": "attention_type",
+          "data_type": "STRING",
+          "formula": null,
+          "is_calculated": false
+        },
+        {
+          "mstr_id": "392A66D2154272A29695CD9795898C8F",
+          "type": "MEASURE",
+          "name": "Duration Call",
+          "physical_name": "duration_call",
+          "data_type": "DECIMAL",
+          "formula": null,
+          "is_calculated": false,
+          "mstr_object_type": "MEASURE"
+        },
+        {
+          "mstr_id": "EA560D1DB743260322326FBF50C0C34B",
+          "type": "MEASURE",
+          "name": "Call Count Number",
+          "physical_name": "call_count_number",
+          "data_type": "INTEGER",
+          "formula": null,
+          "is_calculated": false,
+          "mstr_object_type": "MEASURE"
+        },
+        {
+          "mstr_id": "73CAD891504128C99B00AFB1539D48CA",
+          "type": "MEASURE",
+          "name": "Selfservice",
+          "physical_name": "selfservice",
+          "data_type": "INTEGER",
+          "formula": null,
+          "is_calculated": false,
+          "mstr_object_type": "MEASURE"
+        },
+        {
+          "mstr_id": "74C4E65B504CB7F179737DBD05C5A4B7",
+          "type": "MEASURE",
+          "name": "Identified Call",
+          "physical_name": "identified_call",
+          "data_type": "INTEGER",
+          "formula": null,
+          "is_calculated": false,
+          "mstr_object_type": "MEASURE"
+        },
+        {
+          "mstr_id": "9E221CA1F24CF7EEA72ED7A770F040D4",
+          "type": "MEASURE",
+          "name": "Attention Model Met",
+          "physical_name": "attention_model_met",
+          "data_type": "INTEGER",
+          "formula": null,
+          "is_calculated": false,
+          "mstr_object_type": "MEASURE"
+        },
+        {
+          "mstr_id": "850C3E6F424CB83FD17CA1AD1F6C15DD",
+          "type": "MEASURE",
+          "name": "Attention Gr Cc",
+          "physical_name": "attention_gr_cc",
+          "data_type": "INTEGER",
+          "formula": null,
+          "is_calculated": false,
+          "mstr_object_type": "MEASURE"
+        },
+        {
+          "mstr_id": "8261551795490D4FEBD817A144CA86AC",
+          "type": "MEASURE",
+          "name": "Call To Cc",
+          "physical_name": "call_to_cc",
+          "data_type": "INTEGER",
+          "formula": null,
+          "is_calculated": false,
+          "mstr_object_type": "MEASURE"
+        },
+        {
+          "mstr_id": "C74B213C0241DC32D3EB99AB1D0A6834",
+          "type": "MEASURE",
+          "name": "Call To Gr",
+          "physical_name": "call_to_gr",
+          "data_type": "INTEGER",
+          "formula": null,
+          "is_calculated": false,
+          "mstr_object_type": "MEASURE"
+        },
+        {
+          "mstr_id": "ECD2367D5D423FE93BBAE7B09E41D8EB",
+          "type": "MEASURE",
+          "name": "Continue Flow",
+          "physical_name": "continue_flow",
+          "data_type": "INTEGER",
+          "formula": null,
+          "is_calculated": false,
+          "mstr_object_type": "MEASURE"
+        },
+        {
+          "mstr_id": "87B3A41D034AB87CBBD59CB19BEADA86",
+          "type": "MEASURE",
+          "name": "Hangup Intent",
+          "physical_name": "hangup_intent",
+          "data_type": "INTEGER",
+          "formula": null,
+          "is_calculated": false,
+          "mstr_object_type": "MEASURE"
+        },
+        {
+          "mstr_id": "2C7BA3C8904E3329B6F5EABD3D005750",
+          "type": "MEASURE",
+          "name": "Hangup Flow",
+          "physical_name": "hangup_flow",
+          "data_type": "INTEGER",
+          "formula": null,
+          "is_calculated": false,
+          "mstr_object_type": "MEASURE"
+        },
+        {
+          "mstr_id": "E572509A0A4AFAACD899B0832B17C646",
+          "type": "MEASURE",
+          "name": "Duration Dem Metric",
+          "physical_name": "duration_dem_metric",
+          "data_type": "INTEGER",
+          "formula": null,
+          "is_calculated": false,
+          "mstr_object_type": "MEASURE"
+        },
+        {
+          "mstr_id": "E75078C9604A2128E4C35FB935C4A187",
+          "type": "MEASURE",
+          "name": "Deep Link",
+          "physical_name": "deep_link",
+          "data_type": "INTEGER",
+          "formula": null,
+          "is_calculated": false,
+          "mstr_object_type": "MEASURE"
+        },
+        {
+          "mstr_id": "6231473EBC45C14744C952BB2B21B3D8",
+          "type": "MEASURE",
+          "name": "Lock Acc",
+          "physical_name": "lock_acc",
+          "data_type": "INTEGER",
+          "formula": null,
+          "is_calculated": false,
+          "mstr_object_type": "MEASURE"
+        },
+        {
+          "mstr_id": "C8F3F7B2A2452BFD365451827951C034",
+          "type": "MEASURE",
+          "name": "Hangup Total",
+          "physical_name": "hangup_total",
+          "data_type": "INTEGER",
+          "formula": null,
+          "is_calculated": false,
+          "mstr_object_type": "MEASURE"
+        }
+      ],
+      "sql_semantic_layer": {
+        "WJXBFS1": {
+          "physical_column_source": "call_to_cc",
+          "aggregation_function": "SUM",
+          "is_calculated_metric": true
+        },
+        "CUTOFF_DATE": {
+          "physical_column_source": "cutoff_date",
+          "aggregation_function": "MAX",
+          "is_calculated_metric": true
+        },
+        "WJXBFS2": {
+          "physical_column_source": "identified_call",
+          "aggregation_function": "SUM",
+          "is_calculated_metric": true
+        },
+        "WJXBFS3": {
+          "physical_column_source": "call_to_cc",
+          "aggregation_function": "SUM",
+          "is_calculated_metric": true
+        },
+        "WJXBFS4": {
+          "physical_column_source": "call_to_gr",
+          "aggregation_function": "SUM",
+          "is_calculated_metric": true
+        },
+        "WJXBFS5": {
+          "physical_column_source": "call_count_number",
+          "aggregation_function": "SUM",
+          "is_calculated_metric": true
+        },
+        "WJXBFS6": {
+          "physical_column_source": "continue_flow",
+          "aggregation_function": "SUM",
+          "is_calculated_metric": true
+        },
+        "WJXBFS7": {
+          "physical_column_source": "continue_flow",
+          "aggregation_function": "SUM",
+          "is_calculated_metric": true
+        }
+      },
+      "suggested_quicksight_payload": {
+        "AwsAccountId": "258827140833",
+        "DataSetId": "ds-f2b91f53de497a81deaf4f993901525b",
+        "Name": "Dataset Migrado - cb_pg_engi_kpis_ivr_call",
+        "PhysicalTableMap": {
+          "TablaFisicaMSTR": {
+            "CustomSql": {
+              "DataSourceArn": "arn:aws:quicksight:us-east-1:258827140833:datasource/dbe1e65e-ec67-4b6b-a1a7-702efa423934",
+              "Name": "CustomSQL_MSTR",
+              "SqlQuery": "select \"attention_gr_cc\",\n          \"attention_model\",\n          \"attention_model_met\",\n          \"banking_type\",\n          \"cutoff_date\", \n          (select MAX(cutoff_date) from public.t_engi_kpis_ivr_call) as max_cutoff_date,\n          \"call_count_number\",\n          \"call_line_id\",\n          \"call_to_cc\",\n          \"call_to_gr\",\n          \"cc_redirected_call\",\n          \"continue_flow\",\n          \"deep_link\",\n          \"digital_customer_id\",\n          \"duration_call\",\n          \"duration_dem_metric\",\n          \"duration_filter\",\n          \"format_month\",\n          \"hangup_flow\",\n          \"hangup_intent\",\n          \"identified_call\",\n          \"identified_call_id\",\n          \"intent_id\",\n          \"not_identified_call\",\n          \"redirected_call\",\n          \"segment_customer_type\",\n          \"selfservice\",\n          \"unlock_acc\", \n          \"lock_acc\", \n          \"self_service_def\", \n          \"hangup_total\", \n          \"attention_type\" \nfrom   \"public\".\"t_engi_kpis_ivr_call\"",
+              "Columns": [
+                {
+                  "Name": "attention_model",
+                  "Type": "STRING"
+                },
+                {
+                  "Name": "banking_type",
+                  "Type": "STRING"
+                },
+                {
+                  "Name": "cutoff_date",
+                  "Type": "DATETIME"
+                },
+                {
+                  "Name": "call_line_id",
+                  "Type": "STRING"
+                },
+                {
+                  "Name": "cc_redirected_call",
+                  "Type": "STRING"
+                },
+                {
+                  "Name": "digital_customer_id",
+                  "Type": "STRING"
+                },
+                {
+                  "Name": "duration_filter",
+                  "Type": "STRING"
+                },
+                {
+                  "Name": "format_month",
+                  "Type": "STRING"
+                },
+                {
+                  "Name": "identified_call_id",
+                  "Type": "STRING"
+                },
+                {
+                  "Name": "intent_id",
+                  "Type": "STRING"
+                },
+                {
+                  "Name": "redirected_call",
+                  "Type": "STRING"
+                },
+                {
+                  "Name": "segment_customer_type",
+                  "Type": "STRING"
+                },
+                {
+                  "Name": "self_service_def",
+                  "Type": "STRING"
+                },
+                {
+                  "Name": "attention_type",
+                  "Type": "STRING"
+                },
+                {
+                  "Name": "duration_call",
+                  "Type": "DECIMAL"
+                },
+                {
+                  "Name": "call_count_number",
+                  "Type": "INTEGER"
+                },
+                {
+                  "Name": "selfservice",
+                  "Type": "INTEGER"
+                },
+                {
+                  "Name": "identified_call",
+                  "Type": "INTEGER"
+                },
+                {
+                  "Name": "attention_model_met",
+                  "Type": "INTEGER"
+                },
+                {
+                  "Name": "attention_gr_cc",
+                  "Type": "INTEGER"
+                },
+                {
+                  "Name": "call_to_cc",
+                  "Type": "INTEGER"
+                },
+                {
+                  "Name": "call_to_gr",
+                  "Type": "INTEGER"
+                },
+                {
+                  "Name": "continue_flow",
+                  "Type": "INTEGER"
+                },
+                {
+                  "Name": "hangup_intent",
+                  "Type": "INTEGER"
+                },
+                {
+                  "Name": "hangup_flow",
+                  "Type": "INTEGER"
+                },
+                {
+                  "Name": "duration_dem_metric",
+                  "Type": "INTEGER"
+                },
+                {
+                  "Name": "deep_link",
+                  "Type": "INTEGER"
+                },
+                {
+                  "Name": "lock_acc",
+                  "Type": "INTEGER"
+                },
+                {
+                  "Name": "hangup_total",
+                  "Type": "INTEGER"
+                }
+              ]
+            }
+          }
+        },
+        "LogicalTableMap": {
+          "TablaLogicaMSTR": {
+            "Alias": "Datos_Reporte",
+            "Source": {
+              "PhysicalTableId": "TablaFisicaMSTR"
+            },
+            "DataTransforms": [
+              {
+                "ProjectOperation": {
+                  "ProjectedColumns": [
+                    "attention_model",
+                    "banking_type",
+                    "cutoff_date",
+                    "call_line_id",
+                    "cc_redirected_call",
+                    "digital_customer_id",
+                    "duration_filter",
+                    "format_month",
+                    "identified_call_id",
+                    "intent_id",
+                    "redirected_call",
+                    "segment_customer_type",
+                    "self_service_def",
+                    "attention_type",
+                    "duration_call",
+                    "call_count_number",
+                    "selfservice",
+                    "identified_call",
+                    "attention_model_met",
+                    "attention_gr_cc",
+                    "call_to_cc",
+                    "call_to_gr",
+                    "continue_flow",
+                    "hangup_intent",
+                    "hangup_flow",
+                    "duration_dem_metric",
+                    "deep_link",
+                    "lock_acc",
+                    "hangup_total"
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        "ImportMode": "DIRECT_QUERY"
+      },
+      "is_mstr_cube": false,
+      "resolved_infrastructure": {
+        "mstr_db_instance": "pg-engi-sandbox",
+        "resolved_quicksight_datasource_arn": "arn:aws:quicksight:us-east-1:258827140833:datasource/dbe1e65e-ec67-4b6b-a1a7-702efa423934"
+      },
+      "user_derived_metrics": {
+        "3F8CC214B548364FA14745A48BCA819E": {
+          "metric_id": "3F8CC214B548364FA14745A48BCA819E",
+          "commercial_name": "Duración Llamada",
+          "quicksight_formula": "{Duration Call} / {Duration Dem Metric}"
+        },
+        "58830C34D24F11D809FA77A2A1C1B852": {
+          "metric_id": "58830C34D24F11D809FA77A2A1C1B852",
+          "commercial_name": "%Participación",
+          "quicksight_formula": "sum({call_count_number}) / Sum(sum({call_count_number}))"
+        }
+      }
+    }
+  },
+  "dossier_layout_hierarchy": {
+    "chapters": [
+      {
+        "chapter_key": "W50C717AFADE042E29BA90DC7220A2DCC",
+        "chapter_name": "Informe IVR Diario",
+        "pages_structure": {
+          "Evolución Diario de Llamadas": [
+            {
+              "visual_id": "K66382FD96F4A9261942656A65B2176E0",
+              "title": "Llamadas Entrantes",
+              "visual_type": "TABLE",
+              "dataset_id": "F2B91F53DE497A81DEAF4F993901525B",
+              "page_name": "Evolución Diario de Llamadas",
+              "top": 150,
+              "left": 1180,
+              "width": 225,
+              "height": 272,
+              "x_axis": [],
+              "y_axis": [
+                {
+                  "field_id": "EA560D1DB743260322326FBF50C0C34B",
+                  "field_name": "call_count_number",
+                  "aggregation": null
+                }
+              ],
+              "color_by": [],
+              "filters": [],
+              "additional_metadata": {},
+              "dimensions_used": [],
+              "measures_used": [
+                {
+                  "mstr_id": "EA560D1DB743260322326FBF50C0C34B",
+                  "visual_field_id": "EA560D1DB743260322326FBF50C0C34B",
+                  "commercial_name": "call_count_number",
+                  "data_type": "BOOLEAN",
+                  "migration_blueprint": {
+                    "mstr_definition_type": "STANDARD_MEASURE",
+                    "mstr_dataset_parent_guid": "F2B91F53DE497A81DEAF4F993901525B",
+                    "source_database_origin": {
+                      "origin_table": "t_engi_kpis_ivr_call",
+                      "physical_column_source": "call_count_number",
+                      "is_calculated_field": false,
+                      "sql_function_detected": "SUM"
+                    },
+                    "quicksight_target_mapping": {
+                      "field_id_quicksight": "m_call_count_number",
+                      "default_aggregation_tag": "SUM",
+                      "calculated_expression_syntax": null
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "visual_id": "K3701911F0640BACB4689CE8599FED17E",
+              "title": "Duración Promedio de las llamadas del Cliente E2E (Tiempo en Segundos)",
+              "visual_type": "TABLE",
+              "dataset_id": "F2B91F53DE497A81DEAF4F993901525B",
+              "page_name": "Evolución Diario de Llamadas",
+              "top": 404,
+              "left": 1180,
+              "width": 225,
+              "height": 264,
+              "x_axis": [],
+              "y_axis": [
+                {
+                  "field_id": "3F8CC214B548364FA14745A48BCA819E",
+                  "field_name": "Duración Llamada",
+                  "aggregation": null
+                }
+              ],
+              "color_by": [],
+              "filters": [],
+              "additional_metadata": {},
+              "dimensions_used": [],
+              "measures_used": [
+                {
+                  "mstr_id": "3F8CC214B548364FA14745A48BCA819E",
+                  "visual_field_id": "3F8CC214B548364FA14745A48BCA819E",
+                  "commercial_name": "Duración Llamada",
+                  "data_type": "DECIMAL",
+                  "migration_blueprint": {
+                    "mstr_definition_type": "USER_DERIVED_METRIC",
+                    "mstr_dataset_parent_guid": "F2B91F53DE497A81DEAF4F993901525B",
+                    "source_database_origin": {
+                      "origin_table": "t_engi_kpis_ivr_call",
+                      "physical_column_source": "unknown",
+                      "is_calculated_field": true,
+                      "sql_function_detected": "COUNT"
+                    },
+                    "quicksight_target_mapping": {
+                      "field_id_quicksight": "m_unknown",
+                      "default_aggregation_tag": "COUNT",
+                      "calculated_expression_syntax": null
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "visual_id": "K8FC183CE144279531043359A698E4911",
+              "title": "Evolución Diaria ",
+              "visual_type": "LINE_CHART",
+              "dataset_id": "F2B91F53DE497A81DEAF4F993901525B",
+              "page_name": "Evolución Diario de Llamadas",
+              "top": 150,
+              "left": 0,
+              "width": 1162,
+              "height": 546,
+              "x_axis": [
+                {
+                  "field_id": "00D82551B7458D9B78A4B68B7AC7088E",
+                  "field_name": "cutoff_date",
+                  "aggregation": null
+                }
+              ],
+              "y_axis": [
+                {
+                  "field_id": "EA560D1DB743260322326FBF50C0C34B",
+                  "field_name": "call_count_number",
+                  "aggregation": null
+                },
+                {
+                  "field_id": "C8F3F7B2A2452BFD365451827951C034",
+                  "field_name": "hangup_total",
+                  "aggregation": null
+                },
+                {
+                  "field_id": "8261551795490D4FEBD817A144CA86AC",
+                  "field_name": "call_to_cc",
+                  "aggregation": null
+                },
+                {
+                  "field_id": "C74B213C0241DC32D3EB99AB1D0A6834",
+                  "field_name": "call_to_gr",
+                  "aggregation": null
+                },
+                {
+                  "field_id": "73CAD891504128C99B00AFB1539D48CA",
+                  "field_name": "selfservice",
+                  "aggregation": null
+                }
+              ],
+              "color_by": [],
+              "filters": [],
+              "additional_metadata": {},
+              "dimensions_used": [
+                {
+                  "mstr_id": "00D82551B7458D9B78A4B68B7AC7088E",
+                  "field_id": "00D82551B7458D9B78A4B68B7AC7088E",
+                  "commercial_name": "cutoff_date",
+                  "source_table": "t_engi_kpis_ivr_call",
+                  "physical_column": "cutoff_date",
+                  "data_type": "DATE",
+                  "axis": "COLUMN",
+                  "mstr_source_trace": {
+                    "json_path": "datap[0].maps.amps[?(@.aimp.atid=='00D82551B7458D9B78A4B68B7AC7088E')].afmps[0].col.cln"
+                  }
+                }
+              ],
+              "measures_used": [
+                {
+                  "mstr_id": "EA560D1DB743260322326FBF50C0C34B",
+                  "visual_field_id": "EA560D1DB743260322326FBF50C0C34B",
+                  "commercial_name": "call_count_number",
+                  "data_type": "BOOLEAN",
+                  "migration_blueprint": {
+                    "mstr_definition_type": "STANDARD_MEASURE",
+                    "mstr_dataset_parent_guid": "F2B91F53DE497A81DEAF4F993901525B",
+                    "source_database_origin": {
+                      "origin_table": "t_engi_kpis_ivr_call",
+                      "physical_column_source": "call_count_number",
+                      "is_calculated_field": false,
+                      "sql_function_detected": "SUM"
+                    },
+                    "quicksight_target_mapping": {
+                      "field_id_quicksight": "m_call_count_number",
+                      "default_aggregation_tag": "SUM",
+                      "calculated_expression_syntax": null
+                    }
+                  }
+                },
+                {
+                  "mstr_id": "C8F3F7B2A2452BFD365451827951C034",
+                  "visual_field_id": "C8F3F7B2A2452BFD365451827951C034",
+                  "commercial_name": "hangup_total",
+                  "data_type": "BOOLEAN",
+                  "migration_blueprint": {
+                    "mstr_definition_type": "STANDARD_MEASURE",
+                    "mstr_dataset_parent_guid": "F2B91F53DE497A81DEAF4F993901525B",
+                    "source_database_origin": {
+                      "origin_table": "t_engi_kpis_ivr_call",
+                      "physical_column_source": "hangup_total",
+                      "is_calculated_field": false,
+                      "sql_function_detected": "SUM"
+                    },
+                    "quicksight_target_mapping": {
+                      "field_id_quicksight": "m_hangup_total",
+                      "default_aggregation_tag": "SUM",
+                      "calculated_expression_syntax": null
+                    }
+                  }
+                },
+                {
+                  "mstr_id": "8261551795490D4FEBD817A144CA86AC",
+                  "visual_field_id": "8261551795490D4FEBD817A144CA86AC",
+                  "commercial_name": "call_to_cc",
+                  "data_type": "BOOLEAN",
+                  "migration_blueprint": {
+                    "mstr_definition_type": "STANDARD_MEASURE",
+                    "mstr_dataset_parent_guid": "F2B91F53DE497A81DEAF4F993901525B",
+                    "source_database_origin": {
+                      "origin_table": "t_engi_kpis_ivr_call",
+                      "physical_column_source": "call_to_cc",
+                      "is_calculated_field": false,
+                      "sql_function_detected": "SUM"
+                    },
+                    "quicksight_target_mapping": {
+                      "field_id_quicksight": "m_call_to_cc",
+                      "default_aggregation_tag": "SUM",
+                      "calculated_expression_syntax": null
+                    }
+                  }
+                },
+                {
+                  "mstr_id": "C74B213C0241DC32D3EB99AB1D0A6834",
+                  "visual_field_id": "C74B213C0241DC32D3EB99AB1D0A6834",
+                  "commercial_name": "call_to_gr",
+                  "data_type": "BOOLEAN",
+                  "migration_blueprint": {
+                    "mstr_definition_type": "STANDARD_MEASURE",
+                    "mstr_dataset_parent_guid": "F2B91F53DE497A81DEAF4F993901525B",
+                    "source_database_origin": {
+                      "origin_table": "t_engi_kpis_ivr_call",
+                      "physical_column_source": "call_to_gr",
+                      "is_calculated_field": false,
+                      "sql_function_detected": "SUM"
+                    },
+                    "quicksight_target_mapping": {
+                      "field_id_quicksight": "m_call_to_gr",
+                      "default_aggregation_tag": "SUM",
+                      "calculated_expression_syntax": null
+                    }
+                  }
+                },
+                {
+                  "mstr_id": "73CAD891504128C99B00AFB1539D48CA",
+                  "visual_field_id": "73CAD891504128C99B00AFB1539D48CA",
+                  "commercial_name": "selfservice",
+                  "data_type": "BOOLEAN",
+                  "migration_blueprint": {
+                    "mstr_definition_type": "STANDARD_MEASURE",
+                    "mstr_dataset_parent_guid": "F2B91F53DE497A81DEAF4F993901525B",
+                    "source_database_origin": {
+                      "origin_table": "t_engi_kpis_ivr_call",
+                      "physical_column_source": "selfservice",
+                      "is_calculated_field": false,
+                      "sql_function_detected": "SUM"
+                    },
+                    "quicksight_target_mapping": {
+                      "field_id_quicksight": "m_selfservice",
+                      "default_aggregation_tag": "SUM",
+                      "calculated_expression_syntax": null
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "mstr_id": "095ACAC11A4DC8EC261A6DA07B180877",
+              "visual_id": "W1687D3B124A64CA2B009B6AFED2FAD85",
+              "title": "Tipo de Banca",
+              "visual_type": "FILTER_CONTROL",
+              "dataset_id": "F2B91F53DE497A81DEAF4F993901525B",
+              "source_table": "t_engi_kpis_ivr_call",
+              "physical_column": "banking_type",
+              "data_type": "STRING",
+              "is_multi_select": true,
+              "top": 65,
+              "left": 110,
+              "width": 167,
+              "height": 80
+            },
+            {
+              "mstr_id": "00D82551B7458D9B78A4B68B7AC7088E",
+              "visual_id": "W908803452B5C4CC8AFE013093A167197",
+              "title": "Fecha",
+              "visual_type": "FILTER_CONTROL",
+              "dataset_id": "F2B91F53DE497A81DEAF4F993901525B",
+              "source_table": "t_engi_kpis_ivr_call",
+              "physical_column": "cutoff_date",
+              "data_type": "DATE",
+              "is_multi_select": true,
+              "top": 65,
+              "left": 110,
+              "width": 167,
+              "height": 100
+            },
+            {
+              "mstr_id": "7ECF4C29CE41790A838B41A4EF73AB1E",
+              "visual_id": "WD116398C7D2442E4908E5E2BE556E5AA",
+              "title": "Línea de Llamada",
+              "visual_type": "FILTER_CONTROL",
+              "dataset_id": "F2B91F53DE497A81DEAF4F993901525B",
+              "source_table": "t_engi_kpis_ivr_call",
+              "physical_column": "call_line_id",
+              "data_type": "STRING",
+              "is_multi_select": true,
+              "top": 65,
+              "left": 110,
+              "width": 167,
+              "height": 80
+            },
+            {
+              "mstr_id": "A0DEEADC874AE9A75C0419BDE785F3C3",
+              "visual_id": "WFF921054F3C04347BFEDEBBE061793F1",
+              "title": "Segmento Cliente",
+              "visual_type": "FILTER_CONTROL",
+              "dataset_id": "F2B91F53DE497A81DEAF4F993901525B",
+              "source_table": "t_engi_kpis_ivr_call",
+              "physical_column": "segment_customer_type",
+              "data_type": "STRING",
+              "is_multi_select": true,
+              "top": 65,
+              "left": 110,
+              "width": 167,
+              "height": 80
+            },
+            {
+              "mstr_id": "52C6F6A6B94124EFED80D48612A66724",
+              "visual_id": "W55DFD641D9AD4FA5AF121E7BD31A7D6E",
+              "title": "Mes",
+              "visual_type": "FILTER_CONTROL",
+              "dataset_id": "F2B91F53DE497A81DEAF4F993901525B",
+              "source_table": "t_engi_kpis_ivr_call",
+              "physical_column": "format_month",
+              "data_type": "STRING",
+              "is_multi_select": true,
+              "top": 65,
+              "left": 110,
+              "width": 167,
+              "height": 80
+            },
+            {
+              "mstr_id": "A044D6C39A45FE19896133820C794F7E",
+              "visual_id": "W989D4AC5362A47EFBB47BC258036D8A7",
+              "title": "Tipo de Atención",
+              "visual_type": "FILTER_CONTROL",
+              "dataset_id": "F2B91F53DE497A81DEAF4F993901525B",
+              "source_table": "t_engi_kpis_ivr_call",
+              "physical_column": "attention_type",
+              "data_type": "STRING",
+              "is_multi_select": true,
+              "top": 65,
+              "left": 110,
+              "width": 167,
+              "height": 80
+            },
+            {
+              "visual_id": "IGK301287945B4C5DED590126BBA5479ADC",
+              "title": "Texto Estático",
+              "visual_type": "TEXT_BOX",
+              "text_content": "KPI'S Primarios IVR - Llamadas Entrantes de voz de Colombia⑆\n\n⑆Fecha de corte de información: May 26, 2026⑆\n⑆⑀JTVCJTdCJTIyaW5zZXJ0JTIyJTNBJTIyS1BJJ1MlMjBQcmltYXJpb3MlMjBJVlIlMjAtJTIwTGxhbWFkYXMlMjBFbnRyYW50ZXMlMjBkZSUyMHZveiUyMGRlJTIwQ29sb21iaWElMjIlMkMlMjJhdHRyaWJ1dGVzJTIyJTNBJTdCJTIyc2l6ZSUyMiUzQSUyMnNpemUxNiUyMiUyQyUyMmZvbnQlMjIlM0ElMjJiZW50b25zYW5zYmJ2YW1lZGl1bSUyMiUyQyUyMmNvbG9yJTIyJTNBJTIyJTIzOGJlMWU5JTIyJTdEJTdEJTJDJTdCJTIyaW5zZXJ0JTIyJTNBJTIyJTVDbiU1Q24lMjIlN0QlMkMlN0IlMjJpbnNlcnQlMjIlM0ElMjJGZWNoYSUyMGRlJTIwY29ydGUlMjBkZSUyMGluZm9ybWFjaSVDMyVCM24lM0ElQzIlQTAlN0IlNUJNYXglMjBDdXRvZmYlMjBEYXRlJTVEJTdEJTIyJTJDJTIyYXR0cmlidXRlcyUyMiUzQSU3QiUyMnNpemUlMjIlM0ElMjJzaXplMTElMjIlMkMlMjJmb250JTIyJTNBJTIyYmVudG9uc2Fuc2JidmFtZWRpdW0lMjIlMkMlMjJjb2xvciUyMiUzQSUyMiUyM2ZmZmZmZiUyMiU3RCU3RCUyQyU3QiUyMmluc2VydCUyMiUzQSUyMiU1Q24lMjIlN0QlNUQ=",
+              "top": 0,
+              "left": 311,
+              "width": 1203,
+              "height": 118
+            },
+            {
+              "mstr_id": null,
+              "visual_id": "IGK8D9006BBC5418D8883EA2E9F96792497",
+              "title": "Selector1",
+              "visual_type": "FILTER_CONTROL",
+              "dataset_id": "F2B91F53DE497A81DEAF4F993901525B",
+              "source_table": "t_engi_kpis_ivr_call",
+              "physical_column": "unknown",
+              "data_type": "STRING",
+              "is_multi_select": false,
+              "top": 65,
+              "left": 648,
+              "width": 157,
+              "height": 60
+            }
+          ],
+          "Unknown Page": [
+            {
+              "visual_id": "KFAAEEBACE4404B61F6876593437A1C3C",
+              "title": "[REQUIRES RE-EXPORT] ",
+              "visual_type": "TABLE",
+              "dataset_id": null,
+              "page_name": "Unknown Page",
+              "top": 150,
+              "left": 144,
+              "width": 457,
+              "height": 96,
+              "x_axis": [],
+              "y_axis": [],
+              "color_by": [],
+              "filters": [],
+              "additional_metadata": {},
+              "dimensions_used": [],
+              "measures_used": []
+            },
+            {
+              "visual_id": "K44E371104E47507ED67AA9823EBA482A",
+              "title": "[REQUIRES RE-EXPORT] ",
+              "visual_type": "TABLE",
+              "dataset_id": null,
+              "page_name": "Unknown Page",
+              "top": 168,
+              "left": 144,
+              "width": 457,
+              "height": 96,
+              "x_axis": [],
+              "y_axis": [],
+              "color_by": [],
+              "filters": [],
+              "additional_metadata": {},
+              "dimensions_used": [],
+              "measures_used": []
+            },
+            {
+              "mstr_id": "095ACAC11A4DC8EC261A6DA07B180877",
+              "visual_id": "W1687D3B124A64CA2B009B6AFED2FAD85",
+              "title": "Tipo de Banca",
+              "visual_type": "FILTER_CONTROL",
+              "dataset_id": "F2B91F53DE497A81DEAF4F993901525B",
+              "source_table": "t_engi_kpis_ivr_call",
+              "physical_column": "banking_type",
+              "data_type": "STRING",
+              "is_multi_select": true,
+              "top": 65,
+              "left": 110,
+              "width": 167,
+              "height": 80
+            },
+            {
+              "mstr_id": "00D82551B7458D9B78A4B68B7AC7088E",
+              "visual_id": "W908803452B5C4CC8AFE013093A167197",
+              "title": "Fecha",
+              "visual_type": "FILTER_CONTROL",
+              "dataset_id": "F2B91F53DE497A81DEAF4F993901525B",
+              "source_table": "t_engi_kpis_ivr_call",
+              "physical_column": "cutoff_date",
+              "data_type": "DATE",
+              "is_multi_select": true,
+              "top": 65,
+              "left": 110,
+              "width": 167,
+              "height": 100
+            },
+            {
+              "mstr_id": "7ECF4C29CE41790A838B41A4EF73AB1E",
+              "visual_id": "WD116398C7D2442E4908E5E2BE556E5AA",
+              "title": "Línea de Llamada",
+              "visual_type": "FILTER_CONTROL",
+              "dataset_id": "F2B91F53DE497A81DEAF4F993901525B",
+              "source_table": "t_engi_kpis_ivr_call",
+              "physical_column": "call_line_id",
+              "data_type": "STRING",
+              "is_multi_select": true,
+              "top": 65,
+              "left": 110,
+              "width": 167,
+              "height": 80
+            },
+            {
+              "mstr_id": "A0DEEADC874AE9A75C0419BDE785F3C3",
+              "visual_id": "WFF921054F3C04347BFEDEBBE061793F1",
+              "title": "Segmento Cliente",
+              "visual_type": "FILTER_CONTROL",
+              "dataset_id": "F2B91F53DE497A81DEAF4F993901525B",
+              "source_table": "t_engi_kpis_ivr_call",
+              "physical_column": "segment_customer_type",
+              "data_type": "STRING",
+              "is_multi_select": true,
+              "top": 65,
+              "left": 110,
+              "width": 167,
+              "height": 80
+            },
+            {
+              "mstr_id": "52C6F6A6B94124EFED80D48612A66724",
+              "visual_id": "W55DFD641D9AD4FA5AF121E7BD31A7D6E",
+              "title": "Mes",
+              "visual_type": "FILTER_CONTROL",
+              "dataset_id": "F2B91F53DE497A81DEAF4F993901525B",
+              "source_table": "t_engi_kpis_ivr_call",
+              "physical_column": "format_month",
+              "data_type": "STRING",
+              "is_multi_select": true,
+              "top": 65,
+              "left": 110,
+              "width": 167,
+              "height": 80
+            },
+            {
+              "mstr_id": "A044D6C39A45FE19896133820C794F7E",
+              "visual_id": "W989D4AC5362A47EFBB47BC258036D8A7",
+              "title": "Tipo de Atención",
+              "visual_type": "FILTER_CONTROL",
+              "dataset_id": "F2B91F53DE497A81DEAF4F993901525B",
+              "source_table": "t_engi_kpis_ivr_call",
+              "physical_column": "attention_type",
+              "data_type": "STRING",
+              "is_multi_select": true,
+              "top": 65,
+              "left": 110,
+              "width": 167,
+              "height": 80
+            },
+            {
+              "mstr_id": null,
+              "visual_id": "IGK8D9006BBC5418D8883EA2E9F96792497",
+              "title": "Selector1",
+              "visual_type": "FILTER_CONTROL",
+              "dataset_id": "F2B91F53DE497A81DEAF4F993901525B",
+              "source_table": "t_engi_kpis_ivr_call",
+              "physical_column": "unknown",
+              "data_type": "STRING",
+              "is_multi_select": false,
+              "top": 65,
+              "left": 648,
+              "width": 157,
+              "height": 60
+            }
+          ]
+        }
+      },
+      {
+        "chapter_key": "K36",
+        "chapter_name": "Informe IVR Mensual",
+        "pages_structure": {
+          "Evolución Mensual de Llamadas": [
+            {
+              "visual_id": "K83AE2473CE431FEC48C71F84DEB55767",
+              "title": "Duración Promedio de las llamadas del Cliente E2E (Tiempo en Segundos)",
+              "visual_type": "BAR_CHART",
+              "dataset_id": "F2B91F53DE497A81DEAF4F993901525B",
+              "page_name": "Evolución Mensual de Llamadas",
+              "top": 150,
+              "left": 0,
+              "width": 1400,
+              "height": 113,
+              "x_axis": [
+                {
+                  "field_id": "52C6F6A6B94124EFED80D48612A66724",
+                  "field_name": "format_month",
+                  "aggregation": null
+                }
+              ],
+              "y_axis": [
+                {
+                  "field_id": "3F8CC214B548364FA14745A48BCA819E",
+                  "field_name": "Duración Llamada",
+                  "aggregation": null
+                }
+              ],
+              "color_by": [],
+              "filters": [],
+              "additional_metadata": {},
+              "dimensions_used": [
+                {
+                  "mstr_id": "52C6F6A6B94124EFED80D48612A66724",
+                  "field_id": "52C6F6A6B94124EFED80D48612A66724",
+                  "commercial_name": "format_month",
+                  "source_table": "t_engi_kpis_ivr_call",
+                  "physical_column": "format_month",
+                  "data_type": "STRING",
+                  "axis": "COLUMN",
+                  "mstr_source_trace": {
+                    "json_path": "datap[0].maps.amps[?(@.aimp.atid=='52C6F6A6B94124EFED80D48612A66724')].afmps[0].col.cln"
+                  }
+                }
+              ],
+              "measures_used": [
+                {
+                  "mstr_id": "3F8CC214B548364FA14745A48BCA819E",
+                  "visual_field_id": "3F8CC214B548364FA14745A48BCA819E",
+                  "commercial_name": "Duración Llamada",
+                  "data_type": "DECIMAL",
+                  "migration_blueprint": {
+                    "mstr_definition_type": "USER_DERIVED_METRIC",
+                    "mstr_dataset_parent_guid": "F2B91F53DE497A81DEAF4F993901525B",
+                    "source_database_origin": {
+                      "origin_table": "t_engi_kpis_ivr_call",
+                      "physical_column_source": "unknown",
+                      "is_calculated_field": true,
+                      "sql_function_detected": "COUNT"
+                    },
+                    "quicksight_target_mapping": {
+                      "field_id_quicksight": "m_unknown",
+                      "default_aggregation_tag": "COUNT",
+                      "calculated_expression_syntax": null
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "visual_id": "K7B68C289494FA796AA2E52A4FCFB1915",
+              "title": "Evolución Mensual de Llamadas",
+              "visual_type": "LINE_CHART",
+              "dataset_id": "F2B91F53DE497A81DEAF4F993901525B",
+              "page_name": "Evolución Mensual de Llamadas",
+              "top": 244,
+              "left": 0,
+              "width": 1406,
+              "height": 424,
+              "x_axis": [
+                {
+                  "field_id": "52C6F6A6B94124EFED80D48612A66724",
+                  "field_name": "format_month",
+                  "aggregation": null
+                }
+              ],
+              "y_axis": [
+                {
+                  "field_id": "EA560D1DB743260322326FBF50C0C34B",
+                  "field_name": "call_count_number",
+                  "aggregation": null
+                },
+                {
+                  "field_id": "C8F3F7B2A2452BFD365451827951C034",
+                  "field_name": "hangup_total",
+                  "aggregation": null
+                },
+                {
+                  "field_id": "8261551795490D4FEBD817A144CA86AC",
+                  "field_name": "call_to_cc",
+                  "aggregation": null
+                },
+                {
+                  "field_id": "C74B213C0241DC32D3EB99AB1D0A6834",
+                  "field_name": "call_to_gr",
+                  "aggregation": null
+                },
+                {
+                  "field_id": "73CAD891504128C99B00AFB1539D48CA",
+                  "field_name": "selfservice",
+                  "aggregation": null
+                }
+              ],
+              "color_by": [],
+              "filters": [],
+              "additional_metadata": {},
+              "dimensions_used": [
+                {
+                  "mstr_id": "52C6F6A6B94124EFED80D48612A66724",
+                  "field_id": "52C6F6A6B94124EFED80D48612A66724",
+                  "commercial_name": "format_month",
+                  "source_table": "t_engi_kpis_ivr_call",
+                  "physical_column": "format_month",
+                  "data_type": "STRING",
+                  "axis": "COLUMN",
+                  "mstr_source_trace": {
+                    "json_path": "datap[0].maps.amps[?(@.aimp.atid=='52C6F6A6B94124EFED80D48612A66724')].afmps[0].col.cln"
+                  }
+                }
+              ],
+              "measures_used": [
+                {
+                  "mstr_id": "EA560D1DB743260322326FBF50C0C34B",
+                  "visual_field_id": "EA560D1DB743260322326FBF50C0C34B",
+                  "commercial_name": "call_count_number",
+                  "data_type": "BOOLEAN",
+                  "migration_blueprint": {
+                    "mstr_definition_type": "STANDARD_MEASURE",
+                    "mstr_dataset_parent_guid": "F2B91F53DE497A81DEAF4F993901525B",
+                    "source_database_origin": {
+                      "origin_table": "t_engi_kpis_ivr_call",
+                      "physical_column_source": "call_count_number",
+                      "is_calculated_field": false,
+                      "sql_function_detected": "SUM"
+                    },
+                    "quicksight_target_mapping": {
+                      "field_id_quicksight": "m_call_count_number",
+                      "default_aggregation_tag": "SUM",
+                      "calculated_expression_syntax": null
+                    }
+                  }
+                },
+                {
+                  "mstr_id": "C8F3F7B2A2452BFD365451827951C034",
+                  "visual_field_id": "C8F3F7B2A2452BFD365451827951C034",
+                  "commercial_name": "hangup_total",
+                  "data_type": "BOOLEAN",
+                  "migration_blueprint": {
+                    "mstr_definition_type": "STANDARD_MEASURE",
+                    "mstr_dataset_parent_guid": "F2B91F53DE497A81DEAF4F993901525B",
+                    "source_database_origin": {
+                      "origin_table": "t_engi_kpis_ivr_call",
+                      "physical_column_source": "hangup_total",
+                      "is_calculated_field": false,
+                      "sql_function_detected": "SUM"
+                    },
+                    "quicksight_target_mapping": {
+                      "field_id_quicksight": "m_hangup_total",
+                      "default_aggregation_tag": "SUM",
+                      "calculated_expression_syntax": null
+                    }
+                  }
+                },
+                {
+                  "mstr_id": "8261551795490D4FEBD817A144CA86AC",
+                  "visual_field_id": "8261551795490D4FEBD817A144CA86AC",
+                  "commercial_name": "call_to_cc",
+                  "data_type": "BOOLEAN",
+                  "migration_blueprint": {
+                    "mstr_definition_type": "STANDARD_MEASURE",
+                    "mstr_dataset_parent_guid": "F2B91F53DE497A81DEAF4F993901525B",
+                    "source_database_origin": {
+                      "origin_table": "t_engi_kpis_ivr_call",
+                      "physical_column_source": "call_to_cc",
+                      "is_calculated_field": false,
+                      "sql_function_detected": "SUM"
+                    },
+                    "quicksight_target_mapping": {
+                      "field_id_quicksight": "m_call_to_cc",
+                      "default_aggregation_tag": "SUM",
+                      "calculated_expression_syntax": null
+                    }
+                  }
+                },
+                {
+                  "mstr_id": "C74B213C0241DC32D3EB99AB1D0A6834",
+                  "visual_field_id": "C74B213C0241DC32D3EB99AB1D0A6834",
+                  "commercial_name": "call_to_gr",
+                  "data_type": "BOOLEAN",
+                  "migration_blueprint": {
+                    "mstr_definition_type": "STANDARD_MEASURE",
+                    "mstr_dataset_parent_guid": "F2B91F53DE497A81DEAF4F993901525B",
+                    "source_database_origin": {
+                      "origin_table": "t_engi_kpis_ivr_call",
+                      "physical_column_source": "call_to_gr",
+                      "is_calculated_field": false,
+                      "sql_function_detected": "SUM"
+                    },
+                    "quicksight_target_mapping": {
+                      "field_id_quicksight": "m_call_to_gr",
+                      "default_aggregation_tag": "SUM",
+                      "calculated_expression_syntax": null
+                    }
+                  }
+                },
+                {
+                  "mstr_id": "73CAD891504128C99B00AFB1539D48CA",
+                  "visual_field_id": "73CAD891504128C99B00AFB1539D48CA",
+                  "commercial_name": "selfservice",
+                  "data_type": "BOOLEAN",
+                  "migration_blueprint": {
+                    "mstr_definition_type": "STANDARD_MEASURE",
+                    "mstr_dataset_parent_guid": "F2B91F53DE497A81DEAF4F993901525B",
+                    "source_database_origin": {
+                      "origin_table": "t_engi_kpis_ivr_call",
+                      "physical_column_source": "selfservice",
+                      "is_calculated_field": false,
+                      "sql_function_detected": "SUM"
+                    },
+                    "quicksight_target_mapping": {
+                      "field_id_quicksight": "m_selfservice",
+                      "default_aggregation_tag": "SUM",
+                      "calculated_expression_syntax": null
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "mstr_id": "52C6F6A6B94124EFED80D48612A66724",
+              "visual_id": "W2E97B14885DA4B1697AACA91D4379662",
+              "title": "Mes",
+              "visual_type": "FILTER_CONTROL",
+              "dataset_id": "F2B91F53DE497A81DEAF4F993901525B",
+              "source_table": "t_engi_kpis_ivr_call",
+              "physical_column": "format_month",
+              "data_type": "STRING",
+              "is_multi_select": true,
+              "top": 65,
+              "left": 110,
+              "width": 167,
+              "height": 80
+            },
+            {
+              "mstr_id": "7ECF4C29CE41790A838B41A4EF73AB1E",
+              "visual_id": "W50D8AFB3486D46098324880380DA89CB",
+              "title": "Línea de Llamada",
+              "visual_type": "FILTER_CONTROL",
+              "dataset_id": "F2B91F53DE497A81DEAF4F993901525B",
+              "source_table": "t_engi_kpis_ivr_call",
+              "physical_column": "call_line_id",
+              "data_type": "STRING",
+              "is_multi_select": true,
+              "top": 65,
+              "left": 110,
+              "width": 167,
+              "height": 80
+            },
+            {
+              "mstr_id": "A0DEEADC874AE9A75C0419BDE785F3C3",
+              "visual_id": "W4A9AD91DA49A4B8F9F72FB801BD1DE72",
+              "title": "Segmento Cliente",
+              "visual_type": "FILTER_CONTROL",
+              "dataset_id": "F2B91F53DE497A81DEAF4F993901525B",
+              "source_table": "t_engi_kpis_ivr_call",
+              "physical_column": "segment_customer_type",
+              "data_type": "STRING",
+              "is_multi_select": true,
+              "top": 65,
+              "left": 110,
+              "width": 167,
+              "height": 80
+            },
+            {
+              "mstr_id": "095ACAC11A4DC8EC261A6DA07B180877",
+              "visual_id": "WA7606C01F3A14025B6A9138378712EBE",
+              "title": "Tipo de Banca",
+              "visual_type": "FILTER_CONTROL",
+              "dataset_id": "F2B91F53DE497A81DEAF4F993901525B",
+              "source_table": "t_engi_kpis_ivr_call",
+              "physical_column": "banking_type",
+              "data_type": "STRING",
+              "is_multi_select": true,
+              "top": 65,
+              "left": 110,
+              "width": 167,
+              "height": 80
+            },
+            {
+              "mstr_id": "A044D6C39A45FE19896133820C794F7E",
+              "visual_id": "WFC245912AF6E429AB3ED6F0B622B497B",
+              "title": "Tipo de Atención",
+              "visual_type": "FILTER_CONTROL",
+              "dataset_id": "F2B91F53DE497A81DEAF4F993901525B",
+              "source_table": "t_engi_kpis_ivr_call",
+              "physical_column": "attention_type",
+              "data_type": "STRING",
+              "is_multi_select": true,
+              "top": 65,
+              "left": 110,
+              "width": 167,
+              "height": 80
+            },
+            {
+              "mstr_id": null,
+              "visual_id": "K55",
+              "title": "Selector1",
+              "visual_type": "FILTER_CONTROL",
+              "dataset_id": "F2B91F53DE497A81DEAF4F993901525B",
+              "source_table": "t_engi_kpis_ivr_call",
+              "physical_column": "unknown",
+              "data_type": "STRING",
+              "is_multi_select": false,
+              "top": 65,
+              "left": 648,
+              "width": 157,
+              "height": 60
+            },
+            {
+              "visual_id": "WDB8F0742F77A465FB2CB878BD516FF8E",
+              "title": "Texto Estático",
+              "visual_type": "TEXT_BOX",
+              "text_content": "KPI'S Primarios IVR - Llamadas Entrantes de voz de Colombia⑆\n\n⑆Fecha de corte de información: May 26, 2026⑆\n⑆⑀JTVCJTdCJTIyaW5zZXJ0JTIyJTNBJTIyS1BJJ1MlMjBQcmltYXJpb3MlMjBJVlIlMjAtJTIwTGxhbWFkYXMlMjBFbnRyYW50ZXMlMjBkZSUyMHZveiUyMGRlJTIwQ29sb21iaWElMjIlMkMlMjJhdHRyaWJ1dGVzJTIyJTNBJTdCJTIyc2l6ZSUyMiUzQSUyMnNpemUxNiUyMiUyQyUyMmZvbnQlMjIlM0ElMjJiZW50b25zYW5zYmJ2YW1lZGl1bSUyMiUyQyUyMmNvbG9yJTIyJTNBJTIyJTIzOGJlMWU5JTIyJTdEJTdEJTJDJTdCJTIyaW5zZXJ0JTIyJTNBJTIyJTVDbiU1Q24lMjIlN0QlMkMlN0IlMjJpbnNlcnQlMjIlM0ElMjJGZWNoYSUyMGRlJTIwY29ydGUlMjBkZSUyMGluZm9ybWFjaSVDMyVCM24lM0ElQzIlQTAlN0IlNUJNYXglMjBDdXRvZmYlMjBEYXRlJTVEJTdEJTIyJTJDJTIyYXR0cmlidXRlcyUyMiUzQSU3QiUyMnNpemUlMjIlM0ElMjJzaXplMTElMjIlMkMlMjJmb250JTIyJTNBJTIyYmVudG9uc2Fuc2JidmFtZWRpdW0lMjIlMkMlMjJjb2xvciUyMiUzQSUyMiUyM2ZmZmZmZiUyMiU3RCU3RCUyQyU3QiUyMmluc2VydCUyMiUzQSUyMiU1Q24lMjIlN0QlNUQ=",
+              "top": 0,
+              "left": 311,
+              "width": 1203,
+              "height": 118
+            },
+            {
+              "visual_id": "W3A92361EA8AA4EFB8896F13BCEB084F0",
+              "title": "Texto Estático",
+              "visual_type": "TEXT_BOX",
+              "text_content": "Texto 6",
+              "top": 136,
+              "left": 1737,
+              "width": 0,
+              "height": 112
+            }
+          ],
+          "Funnel IVR": [
+            {
+              "visual_id": "WA8622DA589BB4298BDDCF42D0A311E22",
+              "title": "Detalle de Autogestión",
+              "visual_type": "BAR_CHART",
+              "dataset_id": "F2B91F53DE497A81DEAF4F993901525B",
+              "page_name": "Funnel IVR",
+              "top": 150,
+              "left": 0,
+              "width": 1406,
+              "height": 669,
+              "x_axis": [
+                {
+                  "field_id": "9001E680AE47C63315DBEB96AA99DFB3",
+                  "field_name": "self_service_def",
+                  "aggregation": null
+                }
+              ],
+              "y_axis": [
+                {
+                  "field_id": "73CAD891504128C99B00AFB1539D48CA",
+                  "field_name": "selfservice",
+                  "aggregation": null
+                }
+              ],
+              "color_by": [
+                {
+                  "field_id": "9001E680AE47C63315DBEB96AA99DFB3",
+                  "field_name": "self_service_def",
+                  "aggregation": null
+                }
+              ],
+              "filters": [
+                {
+                  "filter_type": "VISUAL_LEVEL_CUSTOM",
+                  "expression_raw": "({Self Service Def} <> No Es Autogestión)"
+                }
+              ],
+              "additional_metadata": {},
+              "dimensions_used": [
+                {
+                  "mstr_id": "9001E680AE47C63315DBEB96AA99DFB3",
+                  "field_id": "9001E680AE47C63315DBEB96AA99DFB3",
+                  "commercial_name": "self_service_def",
+                  "source_table": "t_engi_kpis_ivr_call",
+                  "physical_column": "self_service_def",
+                  "data_type": "STRING",
+                  "axis": "ROW",
+                  "mstr_source_trace": {
+                    "json_path": "datap[0].maps.amps[?(@.aimp.atid=='9001E680AE47C63315DBEB96AA99DFB3')].afmps[0].col.cln"
+                  }
+                }
+              ],
+              "measures_used": [
+                {
+                  "mstr_id": "73CAD891504128C99B00AFB1539D48CA",
+                  "visual_field_id": "73CAD891504128C99B00AFB1539D48CA",
+                  "commercial_name": "selfservice",
+                  "data_type": "BOOLEAN",
+                  "migration_blueprint": {
+                    "mstr_definition_type": "STANDARD_MEASURE",
+                    "mstr_dataset_parent_guid": "F2B91F53DE497A81DEAF4F993901525B",
+                    "source_database_origin": {
+                      "origin_table": "t_engi_kpis_ivr_call",
+                      "physical_column_source": "selfservice",
+                      "is_calculated_field": false,
+                      "sql_function_detected": "SUM"
+                    },
+                    "quicksight_target_mapping": {
+                      "field_id_quicksight": "m_selfservice",
+                      "default_aggregation_tag": "SUM",
+                      "calculated_expression_syntax": null
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "visual_id": "W6929912198D941EAB59E28D95442DF50",
+              "title": "Funnel IVR",
+              "visual_type": "BAR_CHART",
+              "dataset_id": "F2B91F53DE497A81DEAF4F993901525B",
+              "page_name": "Funnel IVR",
+              "top": 150,
+              "left": 0,
+              "width": 1164,
+              "height": 546,
+              "x_axis": [],
+              "y_axis": [
+                {
+                  "field_id": "EA560D1DB743260322326FBF50C0C34B",
+                  "field_name": "call_count_number",
+                  "aggregation": null
+                },
+                {
+                  "field_id": "74C4E65B504CB7F179737DBD05C5A4B7",
+                  "field_name": "identified_call",
+                  "aggregation": null
+                },
+                {
+                  "field_id": "ECD2367D5D423FE93BBAE7B09E41D8EB",
+                  "field_name": "continue_flow",
+                  "aggregation": null
+                },
+                {
+                  "field_id": "9E221CA1F24CF7EEA72ED7A770F040D4",
+                  "field_name": "attention_model_met",
+                  "aggregation": null
+                },
+                {
+                  "field_id": "8261551795490D4FEBD817A144CA86AC",
+                  "field_name": "call_to_cc",
+                  "aggregation": null
+                },
+                {
+                  "field_id": "C74B213C0241DC32D3EB99AB1D0A6834",
+                  "field_name": "call_to_gr",
+                  "aggregation": null
+                },
+                {
+                  "field_id": "73CAD891504128C99B00AFB1539D48CA",
+                  "field_name": "selfservice",
+                  "aggregation": null
+                }
+              ],
+              "color_by": [],
+              "filters": [],
+              "additional_metadata": {},
+              "dimensions_used": [],
+              "measures_used": [
+                {
+                  "mstr_id": "EA560D1DB743260322326FBF50C0C34B",
+                  "visual_field_id": "EA560D1DB743260322326FBF50C0C34B",
+                  "commercial_name": "call_count_number",
+                  "data_type": "BOOLEAN",
+                  "migration_blueprint": {
+                    "mstr_definition_type": "STANDARD_MEASURE",
+                    "mstr_dataset_parent_guid": "F2B91F53DE497A81DEAF4F993901525B",
+                    "source_database_origin": {
+                      "origin_table": "t_engi_kpis_ivr_call",
+                      "physical_column_source": "call_count_number",
+                      "is_calculated_field": false,
+                      "sql_function_detected": "SUM"
+                    },
+                    "quicksight_target_mapping": {
+                      "field_id_quicksight": "m_call_count_number",
+                      "default_aggregation_tag": "SUM",
+                      "calculated_expression_syntax": null
+                    }
+                  }
+                },
+                {
+                  "mstr_id": "74C4E65B504CB7F179737DBD05C5A4B7",
+                  "visual_field_id": "74C4E65B504CB7F179737DBD05C5A4B7",
+                  "commercial_name": "identified_call",
+                  "data_type": "BOOLEAN",
+                  "migration_blueprint": {
+                    "mstr_definition_type": "STANDARD_MEASURE",
+                    "mstr_dataset_parent_guid": "F2B91F53DE497A81DEAF4F993901525B",
+                    "source_database_origin": {
+                      "origin_table": "t_engi_kpis_ivr_call",
+                      "physical_column_source": "identified_call",
+                      "is_calculated_field": false,
+                      "sql_function_detected": "SUM"
+                    },
+                    "quicksight_target_mapping": {
+                      "field_id_quicksight": "m_identified_call",
+                      "default_aggregation_tag": "SUM",
+                      "calculated_expression_syntax": null
+                    }
+                  }
+                },
+                {
+                  "mstr_id": "ECD2367D5D423FE93BBAE7B09E41D8EB",
+                  "visual_field_id": "ECD2367D5D423FE93BBAE7B09E41D8EB",
+                  "commercial_name": "continue_flow",
+                  "data_type": "BOOLEAN",
+                  "migration_blueprint": {
+                    "mstr_definition_type": "STANDARD_MEASURE",
+                    "mstr_dataset_parent_guid": "F2B91F53DE497A81DEAF4F993901525B",
+                    "source_database_origin": {
+                      "origin_table": "t_engi_kpis_ivr_call",
+                      "physical_column_source": "continue_flow",
+                      "is_calculated_field": false,
+                      "sql_function_detected": "SUM"
+                    },
+                    "quicksight_target_mapping": {
+                      "field_id_quicksight": "m_continue_flow",
+                      "default_aggregation_tag": "SUM",
+                      "calculated_expression_syntax": null
+                    }
+                  }
+                },
+                {
+                  "mstr_id": "9E221CA1F24CF7EEA72ED7A770F040D4",
+                  "visual_field_id": "9E221CA1F24CF7EEA72ED7A770F040D4",
+                  "commercial_name": "attention_model_met",
+                  "data_type": "BOOLEAN",
+                  "migration_blueprint": {
+                    "mstr_definition_type": "STANDARD_MEASURE",
+                    "mstr_dataset_parent_guid": "F2B91F53DE497A81DEAF4F993901525B",
+                    "source_database_origin": {
+                      "origin_table": "t_engi_kpis_ivr_call",
+                      "physical_column_source": "attention_model_met",
+                      "is_calculated_field": false,
+                      "sql_function_detected": "SUM"
+                    },
+                    "quicksight_target_mapping": {
+                      "field_id_quicksight": "m_attention_model_met",
+                      "default_aggregation_tag": "SUM",
+                      "calculated_expression_syntax": null
+                    }
+                  }
+                },
+                {
+                  "mstr_id": "8261551795490D4FEBD817A144CA86AC",
+                  "visual_field_id": "8261551795490D4FEBD817A144CA86AC",
+                  "commercial_name": "call_to_cc",
+                  "data_type": "BOOLEAN",
+                  "migration_blueprint": {
+                    "mstr_definition_type": "STANDARD_MEASURE",
+                    "mstr_dataset_parent_guid": "F2B91F53DE497A81DEAF4F993901525B",
+                    "source_database_origin": {
+                      "origin_table": "t_engi_kpis_ivr_call",
+                      "physical_column_source": "call_to_cc",
+                      "is_calculated_field": false,
+                      "sql_function_detected": "SUM"
+                    },
+                    "quicksight_target_mapping": {
+                      "field_id_quicksight": "m_call_to_cc",
+                      "default_aggregation_tag": "SUM",
+                      "calculated_expression_syntax": null
+                    }
+                  }
+                },
+                {
+                  "mstr_id": "C74B213C0241DC32D3EB99AB1D0A6834",
+                  "visual_field_id": "C74B213C0241DC32D3EB99AB1D0A6834",
+                  "commercial_name": "call_to_gr",
+                  "data_type": "BOOLEAN",
+                  "migration_blueprint": {
+                    "mstr_definition_type": "STANDARD_MEASURE",
+                    "mstr_dataset_parent_guid": "F2B91F53DE497A81DEAF4F993901525B",
+                    "source_database_origin": {
+                      "origin_table": "t_engi_kpis_ivr_call",
+                      "physical_column_source": "call_to_gr",
+                      "is_calculated_field": false,
+                      "sql_function_detected": "SUM"
+                    },
+                    "quicksight_target_mapping": {
+                      "field_id_quicksight": "m_call_to_gr",
+                      "default_aggregation_tag": "SUM",
+                      "calculated_expression_syntax": null
+                    }
+                  }
+                },
+                {
+                  "mstr_id": "73CAD891504128C99B00AFB1539D48CA",
+                  "visual_field_id": "73CAD891504128C99B00AFB1539D48CA",
+                  "commercial_name": "selfservice",
+                  "data_type": "BOOLEAN",
+                  "migration_blueprint": {
+                    "mstr_definition_type": "STANDARD_MEASURE",
+                    "mstr_dataset_parent_guid": "F2B91F53DE497A81DEAF4F993901525B",
+                    "source_database_origin": {
+                      "origin_table": "t_engi_kpis_ivr_call",
+                      "physical_column_source": "selfservice",
+                      "is_calculated_field": false,
+                      "sql_function_detected": "SUM"
+                    },
+                    "quicksight_target_mapping": {
+                      "field_id_quicksight": "m_selfservice",
+                      "default_aggregation_tag": "SUM",
+                      "calculated_expression_syntax": null
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "mstr_id": "52C6F6A6B94124EFED80D48612A66724",
+              "visual_id": "W2E97B14885DA4B1697AACA91D4379662",
+              "title": "Mes",
+              "visual_type": "FILTER_CONTROL",
+              "dataset_id": "F2B91F53DE497A81DEAF4F993901525B",
+              "source_table": "t_engi_kpis_ivr_call",
+              "physical_column": "format_month",
+              "data_type": "STRING",
+              "is_multi_select": true,
+              "top": 65,
+              "left": 110,
+              "width": 167,
+              "height": 80
+            },
+            {
+              "mstr_id": "7ECF4C29CE41790A838B41A4EF73AB1E",
+              "visual_id": "W50D8AFB3486D46098324880380DA89CB",
+              "title": "Línea de Llamada",
+              "visual_type": "FILTER_CONTROL",
+              "dataset_id": "F2B91F53DE497A81DEAF4F993901525B",
+              "source_table": "t_engi_kpis_ivr_call",
+              "physical_column": "call_line_id",
+              "data_type": "STRING",
+              "is_multi_select": true,
+              "top": 65,
+              "left": 110,
+              "width": 167,
+              "height": 80
+            },
+            {
+              "mstr_id": "A0DEEADC874AE9A75C0419BDE785F3C3",
+              "visual_id": "W4A9AD91DA49A4B8F9F72FB801BD1DE72",
+              "title": "Segmento Cliente",
+              "visual_type": "FILTER_CONTROL",
+              "dataset_id": "F2B91F53DE497A81DEAF4F993901525B",
+              "source_table": "t_engi_kpis_ivr_call",
+              "physical_column": "segment_customer_type",
+              "data_type": "STRING",
+              "is_multi_select": true,
+              "top": 65,
+              "left": 110,
+              "width": 167,
+              "height": 80
+            },
+            {
+              "mstr_id": "095ACAC11A4DC8EC261A6DA07B180877",
+              "visual_id": "WA7606C01F3A14025B6A9138378712EBE",
+              "title": "Tipo de Banca",
+              "visual_type": "FILTER_CONTROL",
+              "dataset_id": "F2B91F53DE497A81DEAF4F993901525B",
+              "source_table": "t_engi_kpis_ivr_call",
+              "physical_column": "banking_type",
+              "data_type": "STRING",
+              "is_multi_select": true,
+              "top": 65,
+              "left": 110,
+              "width": 167,
+              "height": 80
+            },
+            {
+              "mstr_id": "A044D6C39A45FE19896133820C794F7E",
+              "visual_id": "WFC245912AF6E429AB3ED6F0B622B497B",
+              "title": "Tipo de Atención",
+              "visual_type": "FILTER_CONTROL",
+              "dataset_id": "F2B91F53DE497A81DEAF4F993901525B",
+              "source_table": "t_engi_kpis_ivr_call",
+              "physical_column": "attention_type",
+              "data_type": "STRING",
+              "is_multi_select": true,
+              "top": 65,
+              "left": 110,
+              "width": 167,
+              "height": 80
+            },
+            {
+              "mstr_id": null,
+              "visual_id": "K55",
+              "title": "Selector1",
+              "visual_type": "FILTER_CONTROL",
+              "dataset_id": "F2B91F53DE497A81DEAF4F993901525B",
+              "source_table": "t_engi_kpis_ivr_call",
+              "physical_column": "unknown",
+              "data_type": "STRING",
+              "is_multi_select": false,
+              "top": 65,
+              "left": 648,
+              "width": 157,
+              "height": 60
+            },
+            {
+              "visual_id": "IGKC23E77F3A34BFF24BCB7BA92D6B2F343",
+              "title": "Texto Estático",
+              "visual_type": "TEXT_BOX",
+              "text_content": "KPI'S Primarios IVR - Llamadas Entrantes de voz de Colombia⑆\n\n⑆Fecha de corte de información: May 26, 2026⑆\n⑆⑀JTVCJTdCJTIyaW5zZXJ0JTIyJTNBJTIyS1BJJ1MlMjBQcmltYXJpb3MlMjBJVlIlMjAtJTIwTGxhbWFkYXMlMjBFbnRyYW50ZXMlMjBkZSUyMHZveiUyMGRlJTIwQ29sb21iaWElMjIlMkMlMjJhdHRyaWJ1dGVzJTIyJTNBJTdCJTIyc2l6ZSUyMiUzQSUyMnNpemUxNiUyMiUyQyUyMmZvbnQlMjIlM0ElMjJiZW50b25zYW5zYmJ2YW1lZGl1bSUyMiUyQyUyMmNvbG9yJTIyJTNBJTIyJTIzOGJlMWU5JTIyJTdEJTdEJTJDJTdCJTIyaW5zZXJ0JTIyJTNBJTIyJTVDbiU1Q24lMjIlN0QlMkMlN0IlMjJpbnNlcnQlMjIlM0ElMjJGZWNoYSUyMGRlJTIwY29ydGUlMjBkZSUyMGluZm9ybWFjaSVDMyVCM24lM0ElQzIlQTAlN0IlNUJNYXglMjBDdXRvZmYlMjBEYXRlJTVEJTdEJTIyJTJDJTIyYXR0cmlidXRlcyUyMiUzQSU3QiUyMnNpemUlMjIlM0ElMjJzaXplMTElMjIlMkMlMjJmb250JTIyJTNBJTIyYmVudG9uc2Fuc2JidmFtZWRpdW0lMjIlMkMlMjJjb2xvciUyMiUzQSUyMiUyM2ZmZmZmZiUyMiU3RCU3RCUyQyU3QiUyMmluc2VydCUyMiUzQSUyMiU1Q24lMjIlN0QlNUQ=",
+              "top": 0,
+              "left": 311,
+              "width": 1203,
+              "height": 118
+            },
+            {
+              "visual_id": "WDF720439FF5847578AD371E42C02299E",
+              "title": "Texto Estático",
+              "visual_type": "TEXT_BOX",
+              "text_content": "Hacer click para mas información de autogestión",
+              "top": 706,
+              "left": 1464,
+              "width": 277,
+              "height": 34
+            },
+            {
+              "visual_id": "W885F4EC329654E9AA78659265F727F29",
+              "title": "Texto Estático",
+              "visual_type": "TEXT_BOX",
+              "text_content": "← Cuelgues en la intención: 1,656,835\n\n\n← Cuelgues + retenciones en IVR:\n 2,193,904",
+              "top": 311,
+              "left": 1464,
+              "width": 277,
+              "height": 166
+            },
+            {
+              "visual_id": "WC554D090775B4D76B45A586F064D9FC5",
+              "title": "Texto Estático",
+              "visual_type": "TEXT_BOX",
+              "text_content": "Text 4",
+              "top": 136,
+              "left": 1464,
+              "width": 237,
+              "height": 125
+            },
+            {
+              "visual_id": "W75DEF8E5DFDD44D1AE7C54BC02DEF699",
+              "title": "Texto Estático",
+              "visual_type": "TEXT_BOX",
+              "text_content": "Text 9",
+              "top": 488,
+              "left": 1463,
+              "width": 248,
+              "height": 72
+            },
+            {
+              "visual_id": "WCAA9183F57974F21908A1C19D591BF67",
+              "title": "Texto Estático",
+              "visual_type": "TEXT_BOX",
+              "text_content": "←  Autogestión:\nDeep link: 252,938 \nDesbloqueos: 4,138\nBloqueos: 11,204",
+              "top": 581,
+              "left": 1464,
+              "width": 276,
+              "height": 116
+            }
+          ],
+          "Funnel IVR - Segmento": [
+            {
+              "visual_id": "WC2DEB5CE18134B678E2153D55CB3110C",
+              "title": "Funnel IVR - segmento",
+              "visual_type": "TABLE",
+              "dataset_id": "F2B91F53DE497A81DEAF4F993901525B",
+              "page_name": "Funnel IVR - Segmento",
+              "top": 150,
+              "left": 0,
+              "width": 1406,
+              "height": 546,
+              "x_axis": [
+                {
+                  "field_id": "A0DEEADC874AE9A75C0419BDE785F3C3",
+                  "field_name": "segment_customer_type",
+                  "aggregation": null
+                }
+              ],
+              "y_axis": [
+                {
+                  "field_id": "EA560D1DB743260322326FBF50C0C34B",
+                  "field_name": "call_count_number",
+                  "aggregation": null
+                },
+                {
+                  "field_id": "74C4E65B504CB7F179737DBD05C5A4B7",
+                  "field_name": "identified_call",
+                  "aggregation": null
+                },
+                {
+                  "field_id": "ECD2367D5D423FE93BBAE7B09E41D8EB",
+                  "field_name": "continue_flow",
+                  "aggregation": null
+                },
+                {
+                  "field_id": "8261551795490D4FEBD817A144CA86AC",
+                  "field_name": "call_to_cc",
+                  "aggregation": null
+                },
+                {
+                  "field_id": "C74B213C0241DC32D3EB99AB1D0A6834",
+                  "field_name": "call_to_gr",
+                  "aggregation": null
+                },
+                {
+                  "field_id": "73CAD891504128C99B00AFB1539D48CA",
+                  "field_name": "selfservice",
+                  "aggregation": null
+                }
+              ],
+              "color_by": [],
+              "filters": [],
+              "additional_metadata": {},
+              "dimensions_used": [
+                {
+                  "mstr_id": "A0DEEADC874AE9A75C0419BDE785F3C3",
+                  "field_id": "A0DEEADC874AE9A75C0419BDE785F3C3",
+                  "commercial_name": "segment_customer_type",
+                  "source_table": "t_engi_kpis_ivr_call",
+                  "physical_column": "segment_customer_type",
+                  "data_type": "STRING",
+                  "axis": "ROW",
+                  "mstr_source_trace": {
+                    "json_path": "datap[0].maps.amps[?(@.aimp.atid=='A0DEEADC874AE9A75C0419BDE785F3C3')].afmps[0].col.cln"
+                  }
+                }
+              ],
+              "measures_used": [
+                {
+                  "mstr_id": "EA560D1DB743260322326FBF50C0C34B",
+                  "visual_field_id": "EA560D1DB743260322326FBF50C0C34B",
+                  "commercial_name": "call_count_number",
+                  "data_type": "BOOLEAN",
+                  "migration_blueprint": {
+                    "mstr_definition_type": "STANDARD_MEASURE",
+                    "mstr_dataset_parent_guid": "F2B91F53DE497A81DEAF4F993901525B",
+                    "source_database_origin": {
+                      "origin_table": "t_engi_kpis_ivr_call",
+                      "physical_column_source": "call_count_number",
+                      "is_calculated_field": false,
+                      "sql_function_detected": "SUM"
+                    },
+                    "quicksight_target_mapping": {
+                      "field_id_quicksight": "m_call_count_number",
+                      "default_aggregation_tag": "SUM",
+                      "calculated_expression_syntax": null
+                    }
+                  }
+                },
+                {
+                  "mstr_id": "74C4E65B504CB7F179737DBD05C5A4B7",
+                  "visual_field_id": "74C4E65B504CB7F179737DBD05C5A4B7",
+                  "commercial_name": "identified_call",
+                  "data_type": "BOOLEAN",
+                  "migration_blueprint": {
+                    "mstr_definition_type": "STANDARD_MEASURE",
+                    "mstr_dataset_parent_guid": "F2B91F53DE497A81DEAF4F993901525B",
+                    "source_database_origin": {
+                      "origin_table": "t_engi_kpis_ivr_call",
+                      "physical_column_source": "identified_call",
+                      "is_calculated_field": false,
+                      "sql_function_detected": "SUM"
+                    },
+                    "quicksight_target_mapping": {
+                      "field_id_quicksight": "m_identified_call",
+                      "default_aggregation_tag": "SUM",
+                      "calculated_expression_syntax": null
+                    }
+                  }
+                },
+                {
+                  "mstr_id": "ECD2367D5D423FE93BBAE7B09E41D8EB",
+                  "visual_field_id": "ECD2367D5D423FE93BBAE7B09E41D8EB",
+                  "commercial_name": "continue_flow",
+                  "data_type": "BOOLEAN",
+                  "migration_blueprint": {
+                    "mstr_definition_type": "STANDARD_MEASURE",
+                    "mstr_dataset_parent_guid": "F2B91F53DE497A81DEAF4F993901525B",
+                    "source_database_origin": {
+                      "origin_table": "t_engi_kpis_ivr_call",
+                      "physical_column_source": "continue_flow",
+                      "is_calculated_field": false,
+                      "sql_function_detected": "SUM"
+                    },
+                    "quicksight_target_mapping": {
+                      "field_id_quicksight": "m_continue_flow",
+                      "default_aggregation_tag": "SUM",
+                      "calculated_expression_syntax": null
+                    }
+                  }
+                },
+                {
+                  "mstr_id": "8261551795490D4FEBD817A144CA86AC",
+                  "visual_field_id": "8261551795490D4FEBD817A144CA86AC",
+                  "commercial_name": "call_to_cc",
+                  "data_type": "BOOLEAN",
+                  "migration_blueprint": {
+                    "mstr_definition_type": "STANDARD_MEASURE",
+                    "mstr_dataset_parent_guid": "F2B91F53DE497A81DEAF4F993901525B",
+                    "source_database_origin": {
+                      "origin_table": "t_engi_kpis_ivr_call",
+                      "physical_column_source": "call_to_cc",
+                      "is_calculated_field": false,
+                      "sql_function_detected": "SUM"
+                    },
+                    "quicksight_target_mapping": {
+                      "field_id_quicksight": "m_call_to_cc",
+                      "default_aggregation_tag": "SUM",
+                      "calculated_expression_syntax": null
+                    }
+                  }
+                },
+                {
+                  "mstr_id": "C74B213C0241DC32D3EB99AB1D0A6834",
+                  "visual_field_id": "C74B213C0241DC32D3EB99AB1D0A6834",
+                  "commercial_name": "call_to_gr",
+                  "data_type": "BOOLEAN",
+                  "migration_blueprint": {
+                    "mstr_definition_type": "STANDARD_MEASURE",
+                    "mstr_dataset_parent_guid": "F2B91F53DE497A81DEAF4F993901525B",
+                    "source_database_origin": {
+                      "origin_table": "t_engi_kpis_ivr_call",
+                      "physical_column_source": "call_to_gr",
+                      "is_calculated_field": false,
+                      "sql_function_detected": "SUM"
+                    },
+                    "quicksight_target_mapping": {
+                      "field_id_quicksight": "m_call_to_gr",
+                      "default_aggregation_tag": "SUM",
+                      "calculated_expression_syntax": null
+                    }
+                  }
+                },
+                {
+                  "mstr_id": "73CAD891504128C99B00AFB1539D48CA",
+                  "visual_field_id": "73CAD891504128C99B00AFB1539D48CA",
+                  "commercial_name": "selfservice",
+                  "data_type": "BOOLEAN",
+                  "migration_blueprint": {
+                    "mstr_definition_type": "STANDARD_MEASURE",
+                    "mstr_dataset_parent_guid": "F2B91F53DE497A81DEAF4F993901525B",
+                    "source_database_origin": {
+                      "origin_table": "t_engi_kpis_ivr_call",
+                      "physical_column_source": "selfservice",
+                      "is_calculated_field": false,
+                      "sql_function_detected": "SUM"
+                    },
+                    "quicksight_target_mapping": {
+                      "field_id_quicksight": "m_selfservice",
+                      "default_aggregation_tag": "SUM",
+                      "calculated_expression_syntax": null
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "mstr_id": "52C6F6A6B94124EFED80D48612A66724",
+              "visual_id": "W2E97B14885DA4B1697AACA91D4379662",
+              "title": "Mes",
+              "visual_type": "FILTER_CONTROL",
+              "dataset_id": "F2B91F53DE497A81DEAF4F993901525B",
+              "source_table": "t_engi_kpis_ivr_call",
+              "physical_column": "format_month",
+              "data_type": "STRING",
+              "is_multi_select": true,
+              "top": 65,
+              "left": 110,
+              "width": 167,
+              "height": 80
+            },
+            {
+              "mstr_id": "7ECF4C29CE41790A838B41A4EF73AB1E",
+              "visual_id": "W50D8AFB3486D46098324880380DA89CB",
+              "title": "Línea de Llamada",
+              "visual_type": "FILTER_CONTROL",
+              "dataset_id": "F2B91F53DE497A81DEAF4F993901525B",
+              "source_table": "t_engi_kpis_ivr_call",
+              "physical_column": "call_line_id",
+              "data_type": "STRING",
+              "is_multi_select": true,
+              "top": 65,
+              "left": 110,
+              "width": 167,
+              "height": 80
+            },
+            {
+              "mstr_id": "A0DEEADC874AE9A75C0419BDE785F3C3",
+              "visual_id": "W4A9AD91DA49A4B8F9F72FB801BD1DE72",
+              "title": "Segmento Cliente",
+              "visual_type": "FILTER_CONTROL",
+              "dataset_id": "F2B91F53DE497A81DEAF4F993901525B",
+              "source_table": "t_engi_kpis_ivr_call",
+              "physical_column": "segment_customer_type",
+              "data_type": "STRING",
+              "is_multi_select": true,
+              "top": 65,
+              "left": 110,
+              "width": 167,
+              "height": 80
+            },
+            {
+              "mstr_id": "095ACAC11A4DC8EC261A6DA07B180877",
+              "visual_id": "WA7606C01F3A14025B6A9138378712EBE",
+              "title": "Tipo de Banca",
+              "visual_type": "FILTER_CONTROL",
+              "dataset_id": "F2B91F53DE497A81DEAF4F993901525B",
+              "source_table": "t_engi_kpis_ivr_call",
+              "physical_column": "banking_type",
+              "data_type": "STRING",
+              "is_multi_select": true,
+              "top": 65,
+              "left": 110,
+              "width": 167,
+              "height": 80
+            },
+            {
+              "mstr_id": "A044D6C39A45FE19896133820C794F7E",
+              "visual_id": "WFC245912AF6E429AB3ED6F0B622B497B",
+              "title": "Tipo de Atención",
+              "visual_type": "FILTER_CONTROL",
+              "dataset_id": "F2B91F53DE497A81DEAF4F993901525B",
+              "source_table": "t_engi_kpis_ivr_call",
+              "physical_column": "attention_type",
+              "data_type": "STRING",
+              "is_multi_select": true,
+              "top": 65,
+              "left": 110,
+              "width": 167,
+              "height": 80
+            },
+            {
+              "mstr_id": null,
+              "visual_id": "K55",
+              "title": "Selector1",
+              "visual_type": "FILTER_CONTROL",
+              "dataset_id": "F2B91F53DE497A81DEAF4F993901525B",
+              "source_table": "t_engi_kpis_ivr_call",
+              "physical_column": "unknown",
+              "data_type": "STRING",
+              "is_multi_select": false,
+              "top": 65,
+              "left": 648,
+              "width": 157,
+              "height": 60
+            },
+            {
+              "visual_id": "IGK8FA76143BA452984CFD8E5B8C15D90AE",
+              "title": "Texto Estático",
+              "visual_type": "TEXT_BOX",
+              "text_content": "KPI'S Primarios IVR - Llamadas Entrantes de voz de Colombia⑆\n\n⑆Fecha de corte de información: May 26, 2026⑆\n⑆⑀JTVCJTdCJTIyaW5zZXJ0JTIyJTNBJTIyS1BJJ1MlMjBQcmltYXJpb3MlMjBJVlIlMjAtJTIwTGxhbWFkYXMlMjBFbnRyYW50ZXMlMjBkZSUyMHZveiUyMGRlJTIwQ29sb21iaWElMjIlMkMlMjJhdHRyaWJ1dGVzJTIyJTNBJTdCJTIyc2l6ZSUyMiUzQSUyMnNpemUxNiUyMiUyQyUyMmZvbnQlMjIlM0ElMjJiZW50b25zYW5zYmJ2YW1lZGl1bSUyMiUyQyUyMmNvbG9yJTIyJTNBJTIyJTIzOGJlMWU5JTIyJTdEJTdEJTJDJTdCJTIyaW5zZXJ0JTIyJTNBJTIyJTVDbiU1Q24lMjIlN0QlMkMlN0IlMjJpbnNlcnQlMjIlM0ElMjJGZWNoYSUyMGRlJTIwY29ydGUlMjBkZSUyMGluZm9ybWFjaSVDMyVCM24lM0ElQzIlQTAlN0IlNUJNYXglMjBDdXRvZmYlMjBEYXRlJTVEJTdEJTIyJTJDJTIyYXR0cmlidXRlcyUyMiUzQSU3QiUyMnNpemUlMjIlM0ElMjJzaXplMTElMjIlMkMlMjJmb250JTIyJTNBJTIyYmVudG9uc2Fuc2JidmFtZWRpdW0lMjIlMkMlMjJjb2xvciUyMiUzQSUyMiUyM2ZmZmZmZiUyMiU3RCU3RCUyQyU3QiUyMmluc2VydCUyMiUzQSUyMiU1Q24lMjIlN0QlNUQ=",
+              "top": 0,
+              "left": 311,
+              "width": 1203,
+              "height": 118
+            }
+          ],
+          "Modelo de Atención": [
+            {
+              "visual_id": "WA12788EE870E4DE79DB98D429606220B",
+              "title": "Llamadas de Clientes Digitales",
+              "visual_type": "DONUT_CHART",
+              "dataset_id": "F2B91F53DE497A81DEAF4F993901525B",
+              "page_name": "Modelo de Atención",
+              "top": 444,
+              "left": 0,
+              "width": 868,
+              "height": 296,
+              "x_axis": [
+                {
+                  "field_id": "4E3A8B5D0441E44DF9FC558B42C78C9D",
+                  "field_name": "digital_customer_id",
+                  "aggregation": null
+                }
+              ],
+              "y_axis": [
+                {
+                  "field_id": "EA560D1DB743260322326FBF50C0C34B",
+                  "field_name": "call_count_number",
+                  "aggregation": null
+                }
+              ],
+              "color_by": [
+                {
+                  "field_id": "4E3A8B5D0441E44DF9FC558B42C78C9D",
+                  "field_name": "digital_customer_id",
+                  "aggregation": null
+                }
+              ],
+              "filters": [
+                {
+                  "filter_type": "VISUAL_LEVEL_CUSTOM",
+                  "expression_raw": "({Banking Type} <> Error en la Identificación)"
+                }
+              ],
+              "additional_metadata": {},
+              "dimensions_used": [
+                {
+                  "mstr_id": "4E3A8B5D0441E44DF9FC558B42C78C9D",
+                  "field_id": "4E3A8B5D0441E44DF9FC558B42C78C9D",
+                  "commercial_name": "digital_customer_id",
+                  "source_table": "t_engi_kpis_ivr_call",
+                  "physical_column": "digital_customer_id",
+                  "data_type": "STRING",
+                  "axis": "ROW",
+                  "mstr_source_trace": {
+                    "json_path": "datap[0].maps.amps[?(@.aimp.atid=='4E3A8B5D0441E44DF9FC558B42C78C9D')].afmps[0].col.cln"
+                  }
+                }
+              ],
+              "measures_used": [
+                {
+                  "mstr_id": "EA560D1DB743260322326FBF50C0C34B",
+                  "visual_field_id": "EA560D1DB743260322326FBF50C0C34B",
+                  "commercial_name": "call_count_number",
+                  "data_type": "BOOLEAN",
+                  "migration_blueprint": {
+                    "mstr_definition_type": "STANDARD_MEASURE",
+                    "mstr_dataset_parent_guid": "F2B91F53DE497A81DEAF4F993901525B",
+                    "source_database_origin": {
+                      "origin_table": "t_engi_kpis_ivr_call",
+                      "physical_column_source": "call_count_number",
+                      "is_calculated_field": false,
+                      "sql_function_detected": "SUM"
+                    },
+                    "quicksight_target_mapping": {
+                      "field_id_quicksight": "m_call_count_number",
+                      "default_aggregation_tag": "SUM",
+                      "calculated_expression_syntax": null
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "visual_id": "WA19CC09190A64832901C7C807088439D",
+              "title": "Distribución por Modelo de Atención",
+              "visual_type": "DONUT_CHART",
+              "dataset_id": "F2B91F53DE497A81DEAF4F993901525B",
+              "page_name": "Modelo de Atención",
+              "top": 150,
+              "left": 0,
+              "width": 868,
+              "height": 295,
+              "x_axis": [
+                {
+                  "field_id": "86C5B32776445B2FA5BA2BB3CAEB1BF2",
+                  "field_name": "attention_model",
+                  "aggregation": null
+                }
+              ],
+              "y_axis": [
+                {
+                  "field_id": "9E221CA1F24CF7EEA72ED7A770F040D4",
+                  "field_name": "attention_model_met",
+                  "aggregation": null
+                }
+              ],
+              "color_by": [
+                {
+                  "field_id": "86C5B32776445B2FA5BA2BB3CAEB1BF2",
+                  "field_name": "attention_model",
+                  "aggregation": null
+                }
+              ],
+              "filters": [],
+              "additional_metadata": {},
+              "dimensions_used": [
+                {
+                  "mstr_id": "86C5B32776445B2FA5BA2BB3CAEB1BF2",
+                  "field_id": "86C5B32776445B2FA5BA2BB3CAEB1BF2",
+                  "commercial_name": "attention_model",
+                  "source_table": "t_engi_kpis_ivr_call",
+                  "physical_column": "attention_model",
+                  "data_type": "STRING",
+                  "axis": "ROW",
+                  "mstr_source_trace": {
+                    "json_path": "datap[0].maps.amps[?(@.aimp.atid=='86C5B32776445B2FA5BA2BB3CAEB1BF2')].afmps[0].col.cln"
+                  }
+                }
+              ],
+              "measures_used": [
+                {
+                  "mstr_id": "9E221CA1F24CF7EEA72ED7A770F040D4",
+                  "visual_field_id": "9E221CA1F24CF7EEA72ED7A770F040D4",
+                  "commercial_name": "attention_model_met",
+                  "data_type": "BOOLEAN",
+                  "migration_blueprint": {
+                    "mstr_definition_type": "STANDARD_MEASURE",
+                    "mstr_dataset_parent_guid": "F2B91F53DE497A81DEAF4F993901525B",
+                    "source_database_origin": {
+                      "origin_table": "t_engi_kpis_ivr_call",
+                      "physical_column_source": "attention_model_met",
+                      "is_calculated_field": false,
+                      "sql_function_detected": "SUM"
+                    },
+                    "quicksight_target_mapping": {
+                      "field_id_quicksight": "m_attention_model_met",
+                      "default_aggregation_tag": "SUM",
+                      "calculated_expression_syntax": null
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "visual_id": "W4DD401A1740A4E5DBC36E3C7107DA330",
+              "title": "Distribución por Canales Asistidos",
+              "visual_type": "DONUT_CHART",
+              "dataset_id": "F2B91F53DE497A81DEAF4F993901525B",
+              "page_name": "Modelo de Atención",
+              "top": 150,
+              "left": 890,
+              "width": 851,
+              "height": 295,
+              "x_axis": [
+                {
+                  "field_id": "86C5B32776445B2FA5BA2BB3CAEB1BF2",
+                  "field_name": "attention_model",
+                  "aggregation": null
+                }
+              ],
+              "y_axis": [
+                {
+                  "field_id": "850C3E6F424CB83FD17CA1AD1F6C15DD",
+                  "field_name": "attention_gr_cc",
+                  "aggregation": null
+                }
+              ],
+              "color_by": [
+                {
+                  "field_id": "86C5B32776445B2FA5BA2BB3CAEB1BF2",
+                  "field_name": "attention_model",
+                  "aggregation": null
+                }
+              ],
+              "filters": [],
+              "additional_metadata": {},
+              "dimensions_used": [
+                {
+                  "mstr_id": "86C5B32776445B2FA5BA2BB3CAEB1BF2",
+                  "field_id": "86C5B32776445B2FA5BA2BB3CAEB1BF2",
+                  "commercial_name": "attention_model",
+                  "source_table": "t_engi_kpis_ivr_call",
+                  "physical_column": "attention_model",
+                  "data_type": "STRING",
+                  "axis": "ROW",
+                  "mstr_source_trace": {
+                    "json_path": "datap[0].maps.amps[?(@.aimp.atid=='86C5B32776445B2FA5BA2BB3CAEB1BF2')].afmps[0].col.cln"
+                  }
+                }
+              ],
+              "measures_used": [
+                {
+                  "mstr_id": "850C3E6F424CB83FD17CA1AD1F6C15DD",
+                  "visual_field_id": "850C3E6F424CB83FD17CA1AD1F6C15DD",
+                  "commercial_name": "attention_gr_cc",
+                  "data_type": "BOOLEAN",
+                  "migration_blueprint": {
+                    "mstr_definition_type": "STANDARD_MEASURE",
+                    "mstr_dataset_parent_guid": "F2B91F53DE497A81DEAF4F993901525B",
+                    "source_database_origin": {
+                      "origin_table": "t_engi_kpis_ivr_call",
+                      "physical_column_source": "attention_gr_cc",
+                      "is_calculated_field": false,
+                      "sql_function_detected": "SUM"
+                    },
+                    "quicksight_target_mapping": {
+                      "field_id_quicksight": "m_attention_gr_cc",
+                      "default_aggregation_tag": "SUM",
+                      "calculated_expression_syntax": null
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "visual_id": "WC61BDD0FE5FE41839D1F418D7B14C8DB",
+              "title": "Desborde de Llamadas CC",
+              "visual_type": "DONUT_CHART",
+              "dataset_id": "F2B91F53DE497A81DEAF4F993901525B",
+              "page_name": "Modelo de Atención",
+              "top": 444,
+              "left": 890,
+              "width": 851,
+              "height": 296,
+              "x_axis": [
+                {
+                  "field_id": "D8EE532B414388F087B098983962E39B",
+                  "field_name": "cc_redirected_call",
+                  "aggregation": null
+                }
+              ],
+              "y_axis": [
+                {
+                  "field_id": "8261551795490D4FEBD817A144CA86AC",
+                  "field_name": "call_to_cc",
+                  "aggregation": null
+                }
+              ],
+              "color_by": [
+                {
+                  "field_id": "D8EE532B414388F087B098983962E39B",
+                  "field_name": "cc_redirected_call",
+                  "aggregation": null
+                }
+              ],
+              "filters": [],
+              "additional_metadata": {},
+              "dimensions_used": [
+                {
+                  "mstr_id": "D8EE532B414388F087B098983962E39B",
+                  "field_id": "D8EE532B414388F087B098983962E39B",
+                  "commercial_name": "cc_redirected_call",
+                  "source_table": "t_engi_kpis_ivr_call",
+                  "physical_column": "cc_redirected_call",
+                  "data_type": "STRING",
+                  "axis": "ROW",
+                  "mstr_source_trace": {
+                    "json_path": "datap[0].maps.amps[?(@.aimp.atid=='D8EE532B414388F087B098983962E39B')].afmps[0].col.cln"
+                  }
+                }
+              ],
+              "measures_used": [
+                {
+                  "mstr_id": "8261551795490D4FEBD817A144CA86AC",
+                  "visual_field_id": "8261551795490D4FEBD817A144CA86AC",
+                  "commercial_name": "call_to_cc",
+                  "data_type": "BOOLEAN",
+                  "migration_blueprint": {
+                    "mstr_definition_type": "STANDARD_MEASURE",
+                    "mstr_dataset_parent_guid": "F2B91F53DE497A81DEAF4F993901525B",
+                    "source_database_origin": {
+                      "origin_table": "t_engi_kpis_ivr_call",
+                      "physical_column_source": "call_to_cc",
+                      "is_calculated_field": false,
+                      "sql_function_detected": "SUM"
+                    },
+                    "quicksight_target_mapping": {
+                      "field_id_quicksight": "m_call_to_cc",
+                      "default_aggregation_tag": "SUM",
+                      "calculated_expression_syntax": null
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "mstr_id": "52C6F6A6B94124EFED80D48612A66724",
+              "visual_id": "W2E97B14885DA4B1697AACA91D4379662",
+              "title": "Mes",
+              "visual_type": "FILTER_CONTROL",
+              "dataset_id": "F2B91F53DE497A81DEAF4F993901525B",
+              "source_table": "t_engi_kpis_ivr_call",
+              "physical_column": "format_month",
+              "data_type": "STRING",
+              "is_multi_select": true,
+              "top": 65,
+              "left": 110,
+              "width": 167,
+              "height": 80
+            },
+            {
+              "mstr_id": "7ECF4C29CE41790A838B41A4EF73AB1E",
+              "visual_id": "W50D8AFB3486D46098324880380DA89CB",
+              "title": "Línea de Llamada",
+              "visual_type": "FILTER_CONTROL",
+              "dataset_id": "F2B91F53DE497A81DEAF4F993901525B",
+              "source_table": "t_engi_kpis_ivr_call",
+              "physical_column": "call_line_id",
+              "data_type": "STRING",
+              "is_multi_select": true,
+              "top": 65,
+              "left": 110,
+              "width": 167,
+              "height": 80
+            },
+            {
+              "mstr_id": "A0DEEADC874AE9A75C0419BDE785F3C3",
+              "visual_id": "W4A9AD91DA49A4B8F9F72FB801BD1DE72",
+              "title": "Segmento Cliente",
+              "visual_type": "FILTER_CONTROL",
+              "dataset_id": "F2B91F53DE497A81DEAF4F993901525B",
+              "source_table": "t_engi_kpis_ivr_call",
+              "physical_column": "segment_customer_type",
+              "data_type": "STRING",
+              "is_multi_select": true,
+              "top": 65,
+              "left": 110,
+              "width": 167,
+              "height": 80
+            },
+            {
+              "mstr_id": "095ACAC11A4DC8EC261A6DA07B180877",
+              "visual_id": "WA7606C01F3A14025B6A9138378712EBE",
+              "title": "Tipo de Banca",
+              "visual_type": "FILTER_CONTROL",
+              "dataset_id": "F2B91F53DE497A81DEAF4F993901525B",
+              "source_table": "t_engi_kpis_ivr_call",
+              "physical_column": "banking_type",
+              "data_type": "STRING",
+              "is_multi_select": true,
+              "top": 65,
+              "left": 110,
+              "width": 167,
+              "height": 80
+            },
+            {
+              "mstr_id": "A044D6C39A45FE19896133820C794F7E",
+              "visual_id": "WFC245912AF6E429AB3ED6F0B622B497B",
+              "title": "Tipo de Atención",
+              "visual_type": "FILTER_CONTROL",
+              "dataset_id": "F2B91F53DE497A81DEAF4F993901525B",
+              "source_table": "t_engi_kpis_ivr_call",
+              "physical_column": "attention_type",
+              "data_type": "STRING",
+              "is_multi_select": true,
+              "top": 65,
+              "left": 110,
+              "width": 167,
+              "height": 80
+            },
+            {
+              "mstr_id": null,
+              "visual_id": "K55",
+              "title": "Selector1",
+              "visual_type": "FILTER_CONTROL",
+              "dataset_id": "F2B91F53DE497A81DEAF4F993901525B",
+              "source_table": "t_engi_kpis_ivr_call",
+              "physical_column": "unknown",
+              "data_type": "STRING",
+              "is_multi_select": false,
+              "top": 65,
+              "left": 648,
+              "width": 157,
+              "height": 60
+            },
+            {
+              "visual_id": "IGKD42FD244644445DE5263E58E9255F86D",
+              "title": "Texto Estático",
+              "visual_type": "TEXT_BOX",
+              "text_content": "Texto enriquecido 1",
+              "top": 0,
+              "left": 251,
+              "width": 968,
+              "height": 105
+            }
+          ],
+          "Intención": [
+            {
+              "visual_id": "WAC0C645F676C4CBC878A9612AB1EA55E",
+              "title": "Intención de la llamada",
+              "visual_type": "TABLE",
+              "dataset_id": "F2B91F53DE497A81DEAF4F993901525B",
+              "page_name": "Intención",
+              "top": 220,
+              "left": 0,
+              "width": 1406,
+              "height": 448,
+              "x_axis": [
+                {
+                  "field_id": "0E312FFA78440E97C7FA11A555B9C9EC",
+                  "field_name": "intent_id",
+                  "aggregation": null
+                }
+              ],
+              "y_axis": [
+                {
+                  "field_id": "EA560D1DB743260322326FBF50C0C34B",
+                  "field_name": "call_count_number",
+                  "aggregation": null
+                },
+                {
+                  "field_id": "58830C34D24F11D809FA77A2A1C1B852",
+                  "field_name": "%Participación",
+                  "aggregation": null
+                }
+              ],
+              "color_by": [],
+              "filters": [
+                {
+                  "filter_type": "VISUAL_LEVEL_CUSTOM",
+                  "expression_raw": "({Banking Type} <> Error en la Identificación)"
+                }
+              ],
+              "additional_metadata": {},
+              "dimensions_used": [
+                {
+                  "mstr_id": "0E312FFA78440E97C7FA11A555B9C9EC",
+                  "field_id": "0E312FFA78440E97C7FA11A555B9C9EC",
+                  "commercial_name": "intent_id",
+                  "source_table": "t_engi_kpis_ivr_call",
+                  "physical_column": "intent_id",
+                  "data_type": "STRING",
+                  "axis": "ROW",
+                  "mstr_source_trace": {
+                    "json_path": "datap[0].maps.amps[?(@.aimp.atid=='0E312FFA78440E97C7FA11A555B9C9EC')].afmps[0].col.cln"
+                  }
+                }
+              ],
+              "measures_used": [
+                {
+                  "mstr_id": "EA560D1DB743260322326FBF50C0C34B",
+                  "visual_field_id": "EA560D1DB743260322326FBF50C0C34B",
+                  "commercial_name": "call_count_number",
+                  "data_type": "BOOLEAN",
+                  "migration_blueprint": {
+                    "mstr_definition_type": "STANDARD_MEASURE",
+                    "mstr_dataset_parent_guid": "F2B91F53DE497A81DEAF4F993901525B",
+                    "source_database_origin": {
+                      "origin_table": "t_engi_kpis_ivr_call",
+                      "physical_column_source": "call_count_number",
+                      "is_calculated_field": false,
+                      "sql_function_detected": "SUM"
+                    },
+                    "quicksight_target_mapping": {
+                      "field_id_quicksight": "m_call_count_number",
+                      "default_aggregation_tag": "SUM",
+                      "calculated_expression_syntax": null
+                    }
+                  }
+                },
+                {
+                  "mstr_id": "58830C34D24F11D809FA77A2A1C1B852",
+                  "visual_field_id": "58830C34D24F11D809FA77A2A1C1B852",
+                  "commercial_name": "%Participación",
+                  "data_type": "DECIMAL",
+                  "migration_blueprint": {
+                    "mstr_definition_type": "USER_DERIVED_METRIC",
+                    "mstr_dataset_parent_guid": "F2B91F53DE497A81DEAF4F993901525B",
+                    "source_database_origin": {
+                      "origin_table": "t_engi_kpis_ivr_call",
+                      "physical_column_source": "unknown",
+                      "is_calculated_field": true,
+                      "sql_function_detected": "COUNT"
+                    },
+                    "quicksight_target_mapping": {
+                      "field_id_quicksight": "m_unknown",
+                      "default_aggregation_tag": "COUNT",
+                      "calculated_expression_syntax": null
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "mstr_id": "52C6F6A6B94124EFED80D48612A66724",
+              "visual_id": "W2E97B14885DA4B1697AACA91D4379662",
+              "title": "Mes",
+              "visual_type": "FILTER_CONTROL",
+              "dataset_id": "F2B91F53DE497A81DEAF4F993901525B",
+              "source_table": "t_engi_kpis_ivr_call",
+              "physical_column": "format_month",
+              "data_type": "STRING",
+              "is_multi_select": true,
+              "top": 65,
+              "left": 110,
+              "width": 167,
+              "height": 80
+            },
+            {
+              "mstr_id": "7ECF4C29CE41790A838B41A4EF73AB1E",
+              "visual_id": "W50D8AFB3486D46098324880380DA89CB",
+              "title": "Línea de Llamada",
+              "visual_type": "FILTER_CONTROL",
+              "dataset_id": "F2B91F53DE497A81DEAF4F993901525B",
+              "source_table": "t_engi_kpis_ivr_call",
+              "physical_column": "call_line_id",
+              "data_type": "STRING",
+              "is_multi_select": true,
+              "top": 65,
+              "left": 110,
+              "width": 167,
+              "height": 80
+            },
+            {
+              "mstr_id": "A0DEEADC874AE9A75C0419BDE785F3C3",
+              "visual_id": "W4A9AD91DA49A4B8F9F72FB801BD1DE72",
+              "title": "Segmento Cliente",
+              "visual_type": "FILTER_CONTROL",
+              "dataset_id": "F2B91F53DE497A81DEAF4F993901525B",
+              "source_table": "t_engi_kpis_ivr_call",
+              "physical_column": "segment_customer_type",
+              "data_type": "STRING",
+              "is_multi_select": true,
+              "top": 65,
+              "left": 110,
+              "width": 167,
+              "height": 80
+            },
+            {
+              "mstr_id": "095ACAC11A4DC8EC261A6DA07B180877",
+              "visual_id": "WA7606C01F3A14025B6A9138378712EBE",
+              "title": "Tipo de Banca",
+              "visual_type": "FILTER_CONTROL",
+              "dataset_id": "F2B91F53DE497A81DEAF4F993901525B",
+              "source_table": "t_engi_kpis_ivr_call",
+              "physical_column": "banking_type",
+              "data_type": "STRING",
+              "is_multi_select": true,
+              "top": 65,
+              "left": 110,
+              "width": 167,
+              "height": 80
+            },
+            {
+              "mstr_id": "A044D6C39A45FE19896133820C794F7E",
+              "visual_id": "WFC245912AF6E429AB3ED6F0B622B497B",
+              "title": "Tipo de Atención",
+              "visual_type": "FILTER_CONTROL",
+              "dataset_id": "F2B91F53DE497A81DEAF4F993901525B",
+              "source_table": "t_engi_kpis_ivr_call",
+              "physical_column": "attention_type",
+              "data_type": "STRING",
+              "is_multi_select": true,
+              "top": 65,
+              "left": 110,
+              "width": 167,
+              "height": 80
+            },
+            {
+              "mstr_id": "0E312FFA78440E97C7FA11A555B9C9EC",
+              "visual_id": "WCFD0EF42798F474C8FFDAA687A6E8F14",
+              "title": "Intención",
+              "visual_type": "FILTER_CONTROL",
+              "dataset_id": "F2B91F53DE497A81DEAF4F993901525B",
+              "source_table": "t_engi_kpis_ivr_call",
+              "physical_column": "intent_id",
+              "data_type": "STRING",
+              "is_multi_select": true,
+              "top": 135,
+              "left": 0,
+              "width": 1742,
+              "height": 102
+            },
+            {
+              "mstr_id": null,
+              "visual_id": "K55",
+              "title": "Selector1",
+              "visual_type": "FILTER_CONTROL",
+              "dataset_id": "F2B91F53DE497A81DEAF4F993901525B",
+              "source_table": "t_engi_kpis_ivr_call",
+              "physical_column": "unknown",
+              "data_type": "STRING",
+              "is_multi_select": false,
+              "top": 65,
+              "left": 648,
+              "width": 157,
+              "height": 60
+            },
+            {
+              "visual_id": "IGKC9A9F757164557DF57CA1992C07F0F3B",
+              "title": "Texto Estático",
+              "visual_type": "TEXT_BOX",
+              "text_content": "KPI'S Primarios IVR - Llamadas Entrantes de voz de Colombia⑆\n\n⑆Fecha de corte de información: May 26, 2026⑆\n⑆⑀JTVCJTdCJTIyaW5zZXJ0JTIyJTNBJTIyS1BJJ1MlMjBQcmltYXJpb3MlMjBJVlIlMjAtJTIwTGxhbWFkYXMlMjBFbnRyYW50ZXMlMjBkZSUyMHZveiUyMGRlJTIwQ29sb21iaWElMjIlMkMlMjJhdHRyaWJ1dGVzJTIyJTNBJTdCJTIyc2l6ZSUyMiUzQSUyMnNpemUxNiUyMiUyQyUyMmZvbnQlMjIlM0ElMjJiZW50b25zYW5zYmJ2YW1lZGl1bSUyMiUyQyUyMmNvbG9yJTIyJTNBJTIyJTIzOGJlMWU5JTIyJTdEJTdEJTJDJTdCJTIyaW5zZXJ0JTIyJTNBJTIyJTVDbiU1Q24lMjIlN0QlMkMlN0IlMjJpbnNlcnQlMjIlM0ElMjJGZWNoYSUyMGRlJTIwY29ydGUlMjBkZSUyMGluZm9ybWFjaSVDMyVCM24lM0ElQzIlQTAlN0IlNUJNYXglMjBDdXRvZmYlMjBEYXRlJTVEJTdEJTIyJTJDJTIyYXR0cmlidXRlcyUyMiUzQSU3QiUyMnNpemUlMjIlM0ElMjJzaXplMTElMjIlMkMlMjJmb250JTIyJTNBJTIyYmVudG9uc2Fuc2JidmFtZWRpdW0lMjIlMkMlMjJjb2xvciUyMiUzQSUyMiUyM2ZmZmZmZiUyMiU3RCU3RCUyQyU3QiUyMmluc2VydCUyMiUzQSUyMiU1Q24lMjIlN0QlNUQ=",
+              "top": 0,
+              "left": 311,
+              "width": 1203,
+              "height": 118
+            }
+          ],
+          "Unknown Page": [
+            {
+              "visual_id": "K51",
+              "title": "[REQUIRES RE-EXPORT] ",
+              "visual_type": "TABLE",
+              "dataset_id": null,
+              "page_name": "Unknown Page",
+              "top": 150,
+              "left": 144,
+              "width": 457,
+              "height": 96,
+              "x_axis": [],
+              "y_axis": [],
+              "color_by": [],
+              "filters": [],
+              "additional_metadata": {},
+              "dimensions_used": [],
+              "measures_used": []
+            },
+            {
+              "visual_id": "K48",
+              "title": "[REQUIRES RE-EXPORT] ",
+              "visual_type": "TABLE",
+              "dataset_id": null,
+              "page_name": "Unknown Page",
+              "top": 168,
+              "left": 144,
+              "width": 457,
+              "height": 96,
+              "x_axis": [],
+              "y_axis": [],
+              "color_by": [],
+              "filters": [],
+              "additional_metadata": {},
+              "dimensions_used": [],
+              "measures_used": []
+            },
+            {
+              "mstr_id": "52C6F6A6B94124EFED80D48612A66724",
+              "visual_id": "W2E97B14885DA4B1697AACA91D4379662",
+              "title": "Mes",
+              "visual_type": "FILTER_CONTROL",
+              "dataset_id": "F2B91F53DE497A81DEAF4F993901525B",
+              "source_table": "t_engi_kpis_ivr_call",
+              "physical_column": "format_month",
+              "data_type": "STRING",
+              "is_multi_select": true,
+              "top": 65,
+              "left": 110,
+              "width": 167,
+              "height": 80
+            },
+            {
+              "mstr_id": "7ECF4C29CE41790A838B41A4EF73AB1E",
+              "visual_id": "W50D8AFB3486D46098324880380DA89CB",
+              "title": "Línea de Llamada",
+              "visual_type": "FILTER_CONTROL",
+              "dataset_id": "F2B91F53DE497A81DEAF4F993901525B",
+              "source_table": "t_engi_kpis_ivr_call",
+              "physical_column": "call_line_id",
+              "data_type": "STRING",
+              "is_multi_select": true,
+              "top": 65,
+              "left": 110,
+              "width": 167,
+              "height": 80
+            },
+            {
+              "mstr_id": "A0DEEADC874AE9A75C0419BDE785F3C3",
+              "visual_id": "W4A9AD91DA49A4B8F9F72FB801BD1DE72",
+              "title": "Segmento Cliente",
+              "visual_type": "FILTER_CONTROL",
+              "dataset_id": "F2B91F53DE497A81DEAF4F993901525B",
+              "source_table": "t_engi_kpis_ivr_call",
+              "physical_column": "segment_customer_type",
+              "data_type": "STRING",
+              "is_multi_select": true,
+              "top": 65,
+              "left": 110,
+              "width": 167,
+              "height": 80
+            },
+            {
+              "mstr_id": "095ACAC11A4DC8EC261A6DA07B180877",
+              "visual_id": "WA7606C01F3A14025B6A9138378712EBE",
+              "title": "Tipo de Banca",
+              "visual_type": "FILTER_CONTROL",
+              "dataset_id": "F2B91F53DE497A81DEAF4F993901525B",
+              "source_table": "t_engi_kpis_ivr_call",
+              "physical_column": "banking_type",
+              "data_type": "STRING",
+              "is_multi_select": true,
+              "top": 65,
+              "left": 110,
+              "width": 167,
+              "height": 80
+            },
+            {
+              "mstr_id": "A044D6C39A45FE19896133820C794F7E",
+              "visual_id": "WFC245912AF6E429AB3ED6F0B622B497B",
+              "title": "Tipo de Atención",
+              "visual_type": "FILTER_CONTROL",
+              "dataset_id": "F2B91F53DE497A81DEAF4F993901525B",
+              "source_table": "t_engi_kpis_ivr_call",
+              "physical_column": "attention_type",
+              "data_type": "STRING",
+              "is_multi_select": true,
+              "top": 65,
+              "left": 110,
+              "width": 167,
+              "height": 80
+            },
+            {
+              "mstr_id": null,
+              "visual_id": "K55",
+              "title": "Selector1",
+              "visual_type": "FILTER_CONTROL",
+              "dataset_id": "F2B91F53DE497A81DEAF4F993901525B",
+              "source_table": "t_engi_kpis_ivr_call",
+              "physical_column": "unknown",
+              "data_type": "STRING",
+              "is_multi_select": false,
+              "top": 65,
+              "left": 648,
+              "width": 157,
+              "height": 60
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "aurora_rds_available_tables": [
+    "t_engi_alpha_errors_canales_v2",
+    "t_engi_alpha_errors_kusu_his",
+    "cb_pg_engi_kpis_ivr_call",
+    "pg_ncib_acquiring360_aws",
+    "report_pqrs"
+  ]
+}

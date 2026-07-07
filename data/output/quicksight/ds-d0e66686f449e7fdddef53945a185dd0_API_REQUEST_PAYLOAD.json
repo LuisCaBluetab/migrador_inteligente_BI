@@ -1,0 +1,173 @@
+{
+  "AwsAccountId": "258827140833",
+  "DataSetId": "ds-d0e66686f449e7fdddef53945a185dd0",
+  "Name": "Geographies - Client 360 - acquiring_services",
+  "PhysicalTableMap": {
+    "TablaFisicaMSTR": {
+      "CustomSql": {
+        "DataSourceArn": "arn:aws:quicksight:us-east-1:258827140833:datasource/dbe1e65e-ec67-4b6b-a1a7-702efa423934",
+        "Name": "CustomSQL_MSTR",
+        "SqlQuery": "SELECT * FROM public.pg_ncib_acquiring360",
+        "Columns": [
+          {
+            "Name": "months",
+            "Type": "DATETIME"
+          },
+          {
+            "Name": "MEDIO DE VENTA",
+            "Type": "STRING"
+          },
+          {
+            "Name": "company_id",
+            "Type": "INTEGER"
+          },
+          {
+            "Name": "clientes",
+            "Type": "STRING"
+          },
+          {
+            "Name": "final_type",
+            "Type": "STRING"
+          },
+          {
+            "Name": "Brand",
+            "Type": "STRING"
+          },
+          {
+            "Name": "tipo_nacion",
+            "Type": "STRING"
+          },
+          {
+            "Name": "tipo_red",
+            "Type": "STRING"
+          },
+          {
+            "Name": "tipo_propi",
+            "Type": "STRING"
+          },
+          {
+            "Name": "avg(fee_per)",
+            "Type": "DECIMAL"
+          },
+          {
+            "Name": "sum(operation_amount)",
+            "Type": "INTEGER"
+          },
+          {
+            "Name": "sum(acquirement_alliance_fee_amount)",
+            "Type": "STRING"
+          },
+          {
+            "Name": "avg(percent)",
+            "Type": "STRING"
+          },
+          {
+            "Name": "ticket_medio",
+            "Type": "STRING"
+          },
+          {
+            "Name": "count(commerce_id)",
+            "Type": "INTEGER"
+          }
+        ]
+      }
+    }
+  },
+  "LogicalTableMap": {
+    "TablaLogicaMSTR": {
+      "Alias": "Datos_Reporte",
+      "Source": {
+        "PhysicalTableId": "TablaFisicaMSTR"
+      },
+      "DataTransforms": [
+        {
+          "CreateColumnsOperation": {
+            "Columns": [
+              {
+                "ColumnName": "Avg (Avg(fee Per))",
+                "ColumnId": "calc_07fe319dbe41",
+                "Expression": "avg({avg(fee_per)})"
+              },
+              {
+                "ColumnName": "Max (Months)",
+                "ColumnId": "calc_2151669b424b",
+                "Expression": "max({months})"
+              }
+            ]
+          }
+        },
+        {
+          "ProjectOperation": {
+            "ProjectedColumns": [
+              "months",
+              "MEDIO DE VENTA",
+              "company_id",
+              "clientes",
+              "final_type",
+              "Brand",
+              "tipo_nacion",
+              "tipo_red",
+              "tipo_propi",
+              "avg(fee_per)",
+              "sum(operation_amount)",
+              "sum(acquirement_alliance_fee_amount)",
+              "avg(percent)",
+              "ticket_medio",
+              "count(commerce_id)",
+              "Avg (Avg(fee Per))",
+              "Max (Months)"
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "ImportMode": "SPICE",
+  "Permissions": [
+    {
+      "Principal": "arn:aws:quicksight:us-east-1:258827140833:user/default/AWSReservedSSO_PowerUserAccess_8d5513c8215c6d44/emiliano.rodriguez@bluetab.net",
+      "Actions": [
+        "quicksight:DescribeDataSet",
+        "quicksight:DescribeDataSetPermissions",
+        "quicksight:PassDataSet",
+        "quicksight:DescribeIngestion",
+        "quicksight:ListIngestions",
+        "quicksight:UpdateDataSet",
+        "quicksight:DeleteDataSet",
+        "quicksight:CreateIngestion",
+        "quicksight:CancelIngestion",
+        "quicksight:UpdateDataSetPermissions"
+      ]
+    },
+    {
+      "Principal": "arn:aws:quicksight:us-east-1:258827140833:user/default/AWSReservedSSO_PowerUserAccess_8d5513c8215c6d44/luis.sanchez@bluetab.net",
+      "Actions": [
+        "quicksight:DescribeDataSet",
+        "quicksight:DescribeDataSetPermissions",
+        "quicksight:PassDataSet",
+        "quicksight:DescribeIngestion",
+        "quicksight:ListIngestions",
+        "quicksight:UpdateDataSet",
+        "quicksight:DeleteDataSet",
+        "quicksight:CreateIngestion",
+        "quicksight:CancelIngestion",
+        "quicksight:UpdateDataSetPermissions"
+      ]
+    },
+    {
+      "Principal": "arn:aws:quicksight:us-east-1:258827140833:user/default/AWSReservedSSO_PowerUserAccess_8d5513c8215c6d44/cesar.apaico@bluetab.net",
+      "Actions": [
+        "quicksight:DescribeDataSet",
+        "quicksight:DescribeDataSetPermissions",
+        "quicksight:PassDataSet",
+        "quicksight:DescribeIngestion",
+        "quicksight:ListIngestions",
+        "quicksight:UpdateDataSet",
+        "quicksight:DeleteDataSet",
+        "quicksight:CreateIngestion",
+        "quicksight:CancelIngestion",
+        "quicksight:UpdateDataSetPermissions"
+      ]
+    }
+  ]
+}

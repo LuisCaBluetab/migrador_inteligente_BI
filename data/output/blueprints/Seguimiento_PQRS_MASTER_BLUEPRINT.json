@@ -1,0 +1,3432 @@
+{
+  "blueprint_version": "6.0_Dossier_Hierarchy_Unified",
+  "mstr_object_type": "DOSSIER",
+  "report_id": "96DA4746F04D080E7E80B5AC5B9E28CC",
+  "report_name": "Seguimiento_PQRS",
+  "infrastructure_validation_summary": {
+    "target_aws_default_schema": "bbva_poc_migration",
+    "required_tables_in_aws_catalog": [
+      "report_pqrs"
+    ],
+    "pre_flight_telemetry_check": {
+      "status": "SUCCESSFUL",
+      "validated_at": "2026-06-22 19:04:04",
+      "missing_tables_in_aws_inventory": [],
+      "cube_assessment_alerts": "Verified."
+    }
+  },
+  "resolved_multi_source_datasets_mapping": {
+    "FD665749D14E16ADDDF48BA15EED1EF6": {
+      "mstr_db_instance": "pg-eng1-sandbox",
+      "resolved_quicksight_datasource_arn": "arn:aws:quicksight:us-east-1:258827140833:datasource/dbe1e65e-ec67-4b6b-a1a7-702efa423934"
+    }
+  },
+  "report_datasets_pool": {
+    "FD665749D14E16ADDDF48BA15EED1EF6": {
+      "source_info": {
+        "mstr_id": "FD665749D14E16ADDDF48BA15EED1EF6",
+        "name": "t_eng1_report_pqrs",
+        "type": "INTELLIGENT_CUBE",
+        "raw_sql": "SELECT * FROM public.report_pqrs",
+        "source_schema": "public",
+        "source_table": "report_pqrs",
+        "sql_generation_required": false
+      },
+      "fields": [
+        {
+          "mstr_id": "63DB7DF2E84ED1019F748A826D2E994B",
+          "type": "DIMENSION",
+          "name": "Threadid",
+          "physical_name": "threadID",
+          "data_type": "STRING",
+          "formula": null,
+          "is_calculated": false
+        },
+        {
+          "mstr_id": "DC81BA05C14C6DCD09933285D0FE3EDD",
+          "type": "DIMENSION",
+          "name": "Caseid",
+          "physical_name": "caseId",
+          "data_type": "DECIMAL",
+          "formula": null,
+          "is_calculated": false
+        },
+        {
+          "mstr_id": "678F7A8F3542F43D47A1EC8C236300F3",
+          "type": "DIMENSION",
+          "name": "Chatbotid",
+          "physical_name": "chatbotId",
+          "data_type": "STRING",
+          "formula": null,
+          "is_calculated": false
+        },
+        {
+          "mstr_id": "751E8228CE47ADABB7EAE3B5BE40FFD4",
+          "type": "DIMENSION",
+          "name": "Timestart",
+          "physical_name": "timestart",
+          "data_type": "STRING",
+          "formula": null,
+          "is_calculated": false
+        },
+        {
+          "mstr_id": "7DE271074140F6C50D4AA19CD775E6EC",
+          "type": "DIMENSION",
+          "name": "Userid",
+          "physical_name": "userId",
+          "data_type": "INTEGER",
+          "formula": null,
+          "is_calculated": false
+        },
+        {
+          "mstr_id": "6656F6CD9C4481D0105B24B49F37E03A",
+          "type": "DIMENSION",
+          "name": "Fecha Dia",
+          "physical_name": "fecha_dia",
+          "data_type": "DATETIME",
+          "formula": null,
+          "is_calculated": false
+        },
+        {
+          "mstr_id": "4219652BDD43B691FE5F958782AC8458",
+          "type": "DIMENSION",
+          "name": "Nombre",
+          "physical_name": "nombre",
+          "data_type": "STRING",
+          "formula": null,
+          "is_calculated": false
+        },
+        {
+          "mstr_id": "C1E492A5684818E1606ADC97AB8CDB04",
+          "type": "DIMENSION",
+          "name": "Area",
+          "physical_name": "area",
+          "data_type": "STRING",
+          "formula": null,
+          "is_calculated": false
+        },
+        {
+          "mstr_id": "C00D31C4F84D497BC8C3AEA71FAD666A",
+          "type": "DIMENSION",
+          "name": "Interactionid",
+          "physical_name": "interactionId",
+          "data_type": "STRING",
+          "formula": null,
+          "is_calculated": false
+        },
+        {
+          "mstr_id": "A2C7C5715C41225008F95AB0B46163B4",
+          "type": "DIMENSION",
+          "name": "Role",
+          "physical_name": "role",
+          "data_type": "STRING",
+          "formula": null,
+          "is_calculated": false
+        },
+        {
+          "mstr_id": "B497602A5C409E1FC2CBDEA8806DBB7E",
+          "type": "DIMENSION",
+          "name": "Userevaluation",
+          "physical_name": "userEvaluation",
+          "data_type": "STRING",
+          "formula": null,
+          "is_calculated": false
+        },
+        {
+          "mstr_id": "8EED851D544511321BE14B83F3A7950E",
+          "type": "DIMENSION",
+          "name": "Usercomment",
+          "physical_name": "userComment",
+          "data_type": "STRING",
+          "formula": null,
+          "is_calculated": false
+        },
+        {
+          "mstr_id": "DABD289F604357F16D8C3995B47B42D0",
+          "type": "DIMENSION",
+          "name": "Timestamp",
+          "physical_name": "timestamp",
+          "data_type": "STRING",
+          "formula": null,
+          "is_calculated": false
+        },
+        {
+          "mstr_id": "0872B9512F48D911452148BEE8776D3C",
+          "type": "DIMENSION",
+          "name": "Endtime",
+          "physical_name": "endtime",
+          "data_type": "STRING",
+          "formula": null,
+          "is_calculated": false
+        },
+        {
+          "mstr_id": "25E6086F6E41E1EA0EDCDAA300F234DE",
+          "type": "DIMENSION",
+          "name": "Doc Sales",
+          "physical_name": "doc_sales",
+          "data_type": "STRING",
+          "formula": null,
+          "is_calculated": false
+        },
+        {
+          "mstr_id": "E355F1E2EE445FD1BF81CFB0F2B7B133",
+          "type": "DIMENSION",
+          "name": "Isdocument",
+          "physical_name": "isDocument",
+          "data_type": "STRING",
+          "formula": null,
+          "is_calculated": false
+        },
+        {
+          "mstr_id": "B2A04174174C17F8F26A4DA2F525F911",
+          "type": "DIMENSION",
+          "name": "Typologyname",
+          "physical_name": "typologyName",
+          "data_type": "STRING",
+          "formula": null,
+          "is_calculated": false
+        },
+        {
+          "mstr_id": "B122C847D5432B251240688AC35C8C33",
+          "type": "DIMENSION",
+          "name": "Requiresconcept",
+          "physical_name": "requiresConcept",
+          "data_type": "STRING",
+          "formula": null,
+          "is_calculated": false
+        },
+        {
+          "mstr_id": "EC81E45DA049AF7AD30DAB8725774B51",
+          "type": "DIMENSION",
+          "name": "Rango Tiempo",
+          "physical_name": "rango_tiempo",
+          "data_type": "INTEGER",
+          "formula": null,
+          "is_calculated": false
+        },
+        {
+          "mstr_id": "72A1F472924056BA162316967AB71D39",
+          "type": "DIMENSION",
+          "name": "Id Norm",
+          "physical_name": "id_norm",
+          "data_type": "INTEGER",
+          "formula": null,
+          "is_calculated": false
+        },
+        {
+          "mstr_id": "B6AA12E7F341C673109EC1882247C881",
+          "type": "DIMENSION",
+          "name": "Pqr Specific Topic Type",
+          "physical_name": "pqr_specific_topic_type",
+          "data_type": "STRING",
+          "formula": null,
+          "is_calculated": false
+        },
+        {
+          "mstr_id": "B6D5EC90104C1A3BDAA652A5E84E3155",
+          "type": "DIMENSION",
+          "name": "Tiempos Minimos",
+          "physical_name": "tiempos_minimos",
+          "data_type": "INTEGER",
+          "formula": null,
+          "is_calculated": false
+        },
+        {
+          "mstr_id": "3A1E07102841F52532D401B5D10268CD",
+          "type": "MEASURE",
+          "name": "Dur Total Chat",
+          "physical_name": "dur_total_chat",
+          "data_type": "DECIMAL",
+          "formula": null,
+          "is_calculated": false
+        },
+        {
+          "mstr_id": "B8154E460841245EDB58339F575A017F",
+          "type": "MEASURE",
+          "name": "Dur Total Caso",
+          "physical_name": "dur_total_caso",
+          "data_type": "DECIMAL",
+          "formula": null,
+          "is_calculated": false
+        },
+        {
+          "mstr_id": "71066BFEB649EDFFDD790B9CB2730F8E",
+          "type": "MEASURE",
+          "name": "Dur Interaccion",
+          "physical_name": "dur_interaccion",
+          "data_type": "DECIMAL",
+          "formula": null,
+          "is_calculated": false
+        },
+        {
+          "mstr_id": "328474F8244B55E5F87B3999A5EC3980",
+          "type": "DIMENSION",
+          "name": "Fecha Dia 1",
+          "physical_name": "Fecha Dia 1",
+          "data_type": "DATETIME",
+          "formula": "parseDate(toString({fecha_dia}), 'yyyy-MM-dd HH:mm:ss')",
+          "is_calculated": true,
+          "mstr_object_type": "CALCULATED_DIMENSION",
+          "mstr_original_formula": "ToDateTime([Fecha Dia]@ID)"
+        },
+        {
+          "mstr_id": "DDAC76126541DB7C3A499BA4E4ADE984",
+          "type": "DIMENSION",
+          "name": "Mes",
+          "physical_name": "Mes",
+          "data_type": "DATETIME",
+          "formula": "truncDate('MM', parseDate(toString({fecha_dia}), 'yyyy-MM-dd HH:mm:ss'))",
+          "is_calculated": true,
+          "mstr_object_type": "CALCULATED_DIMENSION",
+          "mstr_original_formula": "Month([Fecha Dia 1]@ID)"
+        },
+        {
+          "mstr_id": "96C67B6AE74DDCF0A810878762FB53E8",
+          "type": "DIMENSION",
+          "name": "Dur Total Caso",
+          "physical_name": "Dur Total Caso",
+          "data_type": "DECIMAL",
+          "formula": "({dur_total_caso} / 60)",
+          "is_calculated": true,
+          "mstr_object_type": "CALCULATED_DIMENSION",
+          "mstr_original_formula": "[Dur Total Caso] / 60"
+        },
+        {
+          "mstr_id": "8EB3F0C1854B1D794ABE5DA040FA747D",
+          "type": "MEASURE",
+          "name": "Número de casos",
+          "physical_name": "Número de casos",
+          "data_type": "DECIMAL",
+          "formula": "count({caseId})",
+          "is_calculated": true,
+          "mstr_object_type": "CALCULATED_MEASURE",
+          "mstr_original_formula": "Count<UseLookupForAttributes=True >(Caseid@ID){~+}"
+        },
+        {
+          "mstr_id": "C329FD7E3B40BCFD85538793FFCC9E3A",
+          "type": "MEASURE",
+          "name": "Agente",
+          "physical_name": "Agente",
+          "data_type": "DECIMAL",
+          "formula": "countIf({caseId}, {isDocument} = 'Sí')",
+          "is_calculated": true,
+          "mstr_object_type": "CALCULATED_MEASURE",
+          "mstr_original_formula": "Count<UseLookupForAttributes=True >(Caseid){~+}<E0EA28AF1A5A40B599EC11CD277162C6>"
+        },
+        {
+          "mstr_id": "FEA7421212416DA4E859CE9311E5E23B",
+          "type": "MEASURE",
+          "name": "Salesforce",
+          "physical_name": "Salesforce",
+          "data_type": "DECIMAL",
+          "formula": "countIf({caseId}, {doc_sales} = 'si')",
+          "is_calculated": true,
+          "mstr_object_type": "CALCULATED_MEASURE",
+          "mstr_original_formula": "Count<UseLookupForAttributes=True >(Caseid@ID){~+}<29462398774945A3A49A96A562E43203>"
+        },
+        {
+          "mstr_id": "584C9BC52541EDF4E05C6D859C0C79F4",
+          "type": "MEASURE",
+          "name": "Creacion documento",
+          "physical_name": "Creacion documento",
+          "data_type": "DECIMAL",
+          "formula": "countIf({caseId}, {isDocument} = 'Sí')",
+          "is_calculated": true,
+          "mstr_object_type": "CALCULATED_MEASURE",
+          "mstr_original_formula": "Count<UseLookupForAttributes=True >(Caseid@ID){~+}<64067B60E1AA4977824DFCFE0E09BF20>"
+        },
+        {
+          "mstr_id": "B6E699C80D4EE849649885B1D567294F",
+          "type": "MEASURE",
+          "name": "Con tipologia",
+          "physical_name": "Con tipologia",
+          "data_type": "DECIMAL",
+          "formula": "countIf({caseId}, {typologyName} = '')",
+          "is_calculated": true,
+          "mstr_object_type": "CALCULATED_MEASURE",
+          "mstr_original_formula": "Count<UseLookupForAttributes=True >(Caseid@ID){~+}<2A018A9BADBE417CB31A5E447BC27B0E>"
+        },
+        {
+          "mstr_id": "381298F3D14BA67A27BD949E38811D1D",
+          "type": "MEASURE",
+          "name": "N° interacciones",
+          "physical_name": "N° interacciones",
+          "data_type": "DECIMAL",
+          "formula": "countIf({interactionId}, {role} = 'agent')",
+          "is_calculated": true,
+          "mstr_object_type": "CALCULATED_MEASURE",
+          "mstr_original_formula": "Count<UseLookupForAttributes=True >(Interactionid@ID){~+}<553C961521D146E8A211C335E37C0843>"
+        },
+        {
+          "mstr_id": "211E9DE42A4BFA7D991EADAC1DB721CB",
+          "type": "MEASURE",
+          "name": "Evaluaciones",
+          "physical_name": "Evaluaciones",
+          "data_type": "DECIMAL",
+          "formula": "countIf({interactionId}, in({userEvaluation}, ['positive', 'negative']))",
+          "is_calculated": true,
+          "mstr_object_type": "CALCULATED_MEASURE",
+          "mstr_original_formula": "Count<UseLookupForAttributes=True >(Interactionid@ID){~+}<7997905256DB4154B7361192685FAD36>"
+        },
+        {
+          "mstr_id": "A2116822CA4ECE958DEEC9AB268A2FED",
+          "type": "MEASURE",
+          "name": "N° casos no cerrados en Salesforce",
+          "physical_name": "N° casos no cerrados en Salesforce",
+          "data_type": "DECIMAL",
+          "formula": "(count({caseId}) - countIf({caseId}, {doc_sales} = 'si'))",
+          "is_calculated": true,
+          "mstr_object_type": "CALCULATED_MEASURE",
+          "mstr_original_formula": "[Número de casos] - Salesforce"
+        },
+        {
+          "mstr_id": "124A4063FF4C5AAA51BEBDAAAF3C2008",
+          "type": "MEASURE",
+          "name": "Avg Interaccion",
+          "physical_name": "Avg Interaccion",
+          "data_type": "DECIMAL",
+          "formula": "avg({dur_interaccion})",
+          "is_calculated": true,
+          "mstr_object_type": "CALCULATED_MEASURE",
+          "mstr_original_formula": "Avg<UseLookupForAttributes=False >([Dur Interaccion]){~+}"
+        },
+        {
+          "mstr_id": "1998ED3D74456BB491EA89A7C4DDB96D",
+          "type": "MEASURE",
+          "name": "Sum Dur Chat",
+          "physical_name": "Sum Dur Chat",
+          "data_type": "DECIMAL",
+          "formula": "sum({dur_total_chat})",
+          "is_calculated": true,
+          "mstr_object_type": "CALCULATED_MEASURE",
+          "mstr_original_formula": "Sum<UseLookupForAttributes=False >([Dur Total Chat]){~+}"
+        },
+        {
+          "mstr_id": "CE257293244707B541C46B9EC6C19012",
+          "type": "MEASURE",
+          "name": "AVG chat",
+          "physical_name": "AVG chat",
+          "data_type": "DECIMAL",
+          "formula": "(sum({dur_total_chat}) / count({caseId}))",
+          "is_calculated": true,
+          "mstr_object_type": "CALCULATED_MEASURE",
+          "mstr_original_formula": "[Sum Dur Chat] / [Número de casos]"
+        },
+        {
+          "mstr_id": "A962EDC0AB49C7731183D0B967F0997C",
+          "type": "MEASURE",
+          "name": "Sum caso dur",
+          "physical_name": "Sum caso dur",
+          "data_type": "DECIMAL",
+          "formula": "sum({dur_total_caso})",
+          "is_calculated": true,
+          "mstr_object_type": "CALCULATED_MEASURE",
+          "mstr_original_formula": "Sum<UseLookupForAttributes=False >([Dur Total Caso]){~+}"
+        },
+        {
+          "mstr_id": "FE8530F93648D6ADA9E314A41096AAC1",
+          "type": "MEASURE",
+          "name": "AVG time cierre",
+          "physical_name": "AVG time cierre",
+          "data_type": "DECIMAL",
+          "formula": "(sum({dur_total_caso}) / count({caseId}))",
+          "is_calculated": true,
+          "mstr_object_type": "CALCULATED_MEASURE",
+          "mstr_original_formula": "[Sum caso dur] / [Número de casos]"
+        },
+        {
+          "mstr_id": "17FA26CD0F457844A4D23A9DA21C524B",
+          "type": "MEASURE",
+          "name": "N° casos consultados y cerrados en salesforce",
+          "physical_name": "N° casos consultados y cerrados en salesforce",
+          "data_type": "DECIMAL",
+          "formula": "countIf({caseId}, {doc_sales} = 'si')",
+          "is_calculated": true,
+          "mstr_object_type": "CALCULATED_MEASURE",
+          "mstr_original_formula": "Count<UseLookupForAttributes=True >(Caseid@ID){~+}<DA2016D67DC945A0885B718FA86C78C1>"
+        },
+        {
+          "mstr_id": "D1AC122A954F2C25DC05ABBB8BA7C042",
+          "type": "MEASURE",
+          "name": "N° tipologias",
+          "physical_name": "N° tipologias",
+          "data_type": "DECIMAL",
+          "formula": "count({pqr_specific_topic_type})",
+          "is_calculated": true,
+          "mstr_object_type": "CALCULATED_MEASURE",
+          "mstr_original_formula": "Count<UseLookupForAttributes=True >([Pqr Specific Topic Type]@ID){~+}"
+        },
+        {
+          "mstr_id": "1DE99118024377B5675AAA82C4BE47A0",
+          "type": "MEASURE",
+          "name": "N° personas",
+          "physical_name": "N° personas",
+          "data_type": "DECIMAL",
+          "formula": "count({nombre})",
+          "is_calculated": true,
+          "mstr_object_type": "CALCULATED_MEASURE",
+          "mstr_original_formula": "Count<UseLookupForAttributes=True >(Nombre){~+}"
+        },
+        {
+          "mstr_id": "2A384AD242451541E53A6FAFA8CC7272",
+          "type": "MEASURE",
+          "name": "Porcentaje de efectividad",
+          "physical_name": "Porcentaje de efectividad",
+          "data_type": "DECIMAL",
+          "formula": "(countIf({caseId}, {doc_sales} = 'si') / count({caseId}))",
+          "is_calculated": true,
+          "mstr_object_type": "CALCULATED_MEASURE",
+          "mstr_original_formula": "[N° casos consultados y cerrados en salesforce] / [Número de casos]"
+        }
+      ],
+      "visual_metrics": [],
+      "sql_semantic_layer": {
+        "WJXBFS1": {
+          "physical_column_source": "dur_total_caso",
+          "aggregation_function": "SUM",
+          "is_calculated_metric": true
+        }
+      },
+      "suggested_quicksight_payload": {
+        "AwsAccountId": "258827140833",
+        "DataSetId": "fd665749d14e16adddf48ba15eed1ef6",
+        "Name": "t_eng1_report_pqrs",
+        "PhysicalTableMap": {
+          "TablaFisicaMSTR": {
+            "CustomSql": {
+              "DataSourceArn": "arn:aws:quicksight:us-east-1:258827140833:datasource/dbe1e65e-ec67-4b6b-a1a7-702efa423934",
+              "Name": "CustomSQL_MSTR",
+              "SqlQuery": "SELECT * FROM public.report_pqrs",
+              "Columns": [
+                {
+                  "Name": "threadID",
+                  "Type": "STRING"
+                },
+                {
+                  "Name": "caseId",
+                  "Type": "DECIMAL"
+                },
+                {
+                  "Name": "chatbotId",
+                  "Type": "STRING"
+                },
+                {
+                  "Name": "timestart",
+                  "Type": "STRING"
+                },
+                {
+                  "Name": "userId",
+                  "Type": "INTEGER"
+                },
+                {
+                  "Name": "fecha_dia",
+                  "Type": "DATETIME"
+                },
+                {
+                  "Name": "nombre",
+                  "Type": "STRING"
+                },
+                {
+                  "Name": "area",
+                  "Type": "STRING"
+                },
+                {
+                  "Name": "interactionId",
+                  "Type": "STRING"
+                },
+                {
+                  "Name": "role",
+                  "Type": "STRING"
+                },
+                {
+                  "Name": "userEvaluation",
+                  "Type": "STRING"
+                },
+                {
+                  "Name": "userComment",
+                  "Type": "STRING"
+                },
+                {
+                  "Name": "timestamp",
+                  "Type": "STRING"
+                },
+                {
+                  "Name": "endtime",
+                  "Type": "STRING"
+                },
+                {
+                  "Name": "doc_sales",
+                  "Type": "STRING"
+                },
+                {
+                  "Name": "isDocument",
+                  "Type": "STRING"
+                },
+                {
+                  "Name": "typologyName",
+                  "Type": "STRING"
+                },
+                {
+                  "Name": "requiresConcept",
+                  "Type": "STRING"
+                },
+                {
+                  "Name": "rango_tiempo",
+                  "Type": "INTEGER"
+                },
+                {
+                  "Name": "id_norm",
+                  "Type": "INTEGER"
+                },
+                {
+                  "Name": "pqr_specific_topic_type",
+                  "Type": "STRING"
+                },
+                {
+                  "Name": "tiempos_minimos",
+                  "Type": "INTEGER"
+                },
+                {
+                  "Name": "dur_total_chat",
+                  "Type": "DECIMAL"
+                },
+                {
+                  "Name": "dur_total_caso",
+                  "Type": "DECIMAL"
+                },
+                {
+                  "Name": "dur_interaccion",
+                  "Type": "DECIMAL"
+                }
+              ]
+            }
+          }
+        },
+        "LogicalTableMap": {
+          "TablaLogicaMSTR": {
+            "Alias": "Datos_Reporte",
+            "Source": {
+              "PhysicalTableId": "TablaFisicaMSTR"
+            },
+            "DataTransforms": [
+              {
+                "CreateColumnsOperation": {
+                  "Columns": [
+                    {
+                      "ColumnName": "Fecha Dia 1",
+                      "ColumnId": "calc_18638931",
+                      "Expression": "parseDate(toString({fecha_dia}), 'yyyy-MM-dd HH:mm:ss')"
+                    },
+                    {
+                      "ColumnName": "Mes",
+                      "ColumnId": "calc_38ba4b1a",
+                      "Expression": "truncDate('MM', parseDate(toString({fecha_dia}), 'yyyy-MM-dd HH:mm:ss'))"
+                    },
+                    {
+                      "ColumnName": "Dur Total Caso",
+                      "ColumnId": "calc_2848282c",
+                      "Expression": "({dur_total_caso} / 60)"
+                    }
+                  ]
+                }
+              },
+              {
+                "ProjectOperation": {
+                  "ProjectedColumns": [
+                    "threadID",
+                    "caseId",
+                    "chatbotId",
+                    "timestart",
+                    "userId",
+                    "fecha_dia",
+                    "nombre",
+                    "area",
+                    "interactionId",
+                    "role",
+                    "userEvaluation",
+                    "userComment",
+                    "timestamp",
+                    "endtime",
+                    "doc_sales",
+                    "isDocument",
+                    "typologyName",
+                    "requiresConcept",
+                    "rango_tiempo",
+                    "id_norm",
+                    "pqr_specific_topic_type",
+                    "tiempos_minimos",
+                    "dur_total_chat",
+                    "dur_total_caso",
+                    "dur_interaccion",
+                    "Fecha Dia 1",
+                    "Mes",
+                    "Dur Total Caso"
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        "ImportMode": "SPICE"
+      },
+      "is_mstr_cube": true,
+      "resolved_infrastructure": {
+        "mstr_db_instance": "pg-eng1-sandbox",
+        "resolved_quicksight_datasource_arn": "arn:aws:quicksight:us-east-1:258827140833:datasource/dbe1e65e-ec67-4b6b-a1a7-702efa423934"
+      },
+      "user_derived_metrics": {
+        "8EB3F0C1854B1D794ABE5DA040FA747D": {
+          "metric_id": "8EB3F0C1854B1D794ABE5DA040FA747D",
+          "commercial_name": "Número de casos",
+          "quicksight_formula": "count({caseId})"
+        },
+        "C329FD7E3B40BCFD85538793FFCC9E3A": {
+          "metric_id": "C329FD7E3B40BCFD85538793FFCC9E3A",
+          "commercial_name": "Agente",
+          "quicksight_formula": "countIf({caseId}, {isDocument} = 'Sí')"
+        },
+        "FEA7421212416DA4E859CE9311E5E23B": {
+          "metric_id": "FEA7421212416DA4E859CE9311E5E23B",
+          "commercial_name": "Salesforce",
+          "quicksight_formula": "countIf({caseId}, {doc_sales} = 'si')"
+        },
+        "584C9BC52541EDF4E05C6D859C0C79F4": {
+          "metric_id": "584C9BC52541EDF4E05C6D859C0C79F4",
+          "commercial_name": "Creacion documento",
+          "quicksight_formula": "countIf({caseId}, {isDocument} = 'Sí')"
+        },
+        "B6E699C80D4EE849649885B1D567294F": {
+          "metric_id": "B6E699C80D4EE849649885B1D567294F",
+          "commercial_name": "Con tipologia",
+          "quicksight_formula": "countIf({caseId}, {typologyName} = '')"
+        },
+        "381298F3D14BA67A27BD949E38811D1D": {
+          "metric_id": "381298F3D14BA67A27BD949E38811D1D",
+          "commercial_name": "N° interacciones",
+          "quicksight_formula": "countIf({interactionId}, {role} = 'agent')"
+        },
+        "211E9DE42A4BFA7D991EADAC1DB721CB": {
+          "metric_id": "211E9DE42A4BFA7D991EADAC1DB721CB",
+          "commercial_name": "Evaluaciones",
+          "quicksight_formula": "countIf({interactionId}, in({userEvaluation}, ['positive', 'negative']))"
+        },
+        "A2116822CA4ECE958DEEC9AB268A2FED": {
+          "metric_id": "A2116822CA4ECE958DEEC9AB268A2FED",
+          "commercial_name": "N° casos no cerrados en Salesforce",
+          "quicksight_formula": "(count({caseId}) - countIf({caseId}, {doc_sales} = 'si'))"
+        },
+        "124A4063FF4C5AAA51BEBDAAAF3C2008": {
+          "metric_id": "124A4063FF4C5AAA51BEBDAAAF3C2008",
+          "commercial_name": "Avg Interaccion",
+          "quicksight_formula": "avg({dur_interaccion})"
+        },
+        "1998ED3D74456BB491EA89A7C4DDB96D": {
+          "metric_id": "1998ED3D74456BB491EA89A7C4DDB96D",
+          "commercial_name": "Sum Dur Chat",
+          "quicksight_formula": "sum({dur_total_chat})"
+        },
+        "CE257293244707B541C46B9EC6C19012": {
+          "metric_id": "CE257293244707B541C46B9EC6C19012",
+          "commercial_name": "AVG chat",
+          "quicksight_formula": "(sum({dur_total_chat}) / count({caseId}))"
+        },
+        "A962EDC0AB49C7731183D0B967F0997C": {
+          "metric_id": "A962EDC0AB49C7731183D0B967F0997C",
+          "commercial_name": "Sum caso dur",
+          "quicksight_formula": "sum({dur_total_caso})"
+        },
+        "FE8530F93648D6ADA9E314A41096AAC1": {
+          "metric_id": "FE8530F93648D6ADA9E314A41096AAC1",
+          "commercial_name": "AVG time cierre",
+          "quicksight_formula": "(sum({dur_total_caso}) / count({caseId}))"
+        },
+        "17FA26CD0F457844A4D23A9DA21C524B": {
+          "metric_id": "17FA26CD0F457844A4D23A9DA21C524B",
+          "commercial_name": "N° casos consultados y cerrados en salesforce",
+          "quicksight_formula": "countIf({caseId}, {doc_sales} = 'si')"
+        },
+        "D1AC122A954F2C25DC05ABBB8BA7C042": {
+          "metric_id": "D1AC122A954F2C25DC05ABBB8BA7C042",
+          "commercial_name": "N° tipologias",
+          "quicksight_formula": "count({pqr_specific_topic_type})"
+        },
+        "1DE99118024377B5675AAA82C4BE47A0": {
+          "metric_id": "1DE99118024377B5675AAA82C4BE47A0",
+          "commercial_name": "N° personas",
+          "quicksight_formula": "count({nombre})"
+        },
+        "2A384AD242451541E53A6FAFA8CC7272": {
+          "metric_id": "2A384AD242451541E53A6FAFA8CC7272",
+          "commercial_name": "Porcentaje de efectividad",
+          "quicksight_formula": "(countIf({caseId}, {doc_sales} = 'si') / count({caseId}))"
+        }
+      }
+    }
+  },
+  "semantic_symbol_table": {
+    "C1E492A5684818E1606ADC97AB8CDB04": {
+      "mstr_id": "C1E492A5684818E1606ADC97AB8CDB04",
+      "type": "DIMENSION",
+      "name": "Area",
+      "is_derived": false,
+      "raw_formula": null,
+      "quicksight_formula": null,
+      "dependencies_guids": [],
+      "is_aggregated": false,
+      "physical_name": "area"
+    },
+    "DC81BA05C14C6DCD09933285D0FE3EDD": {
+      "mstr_id": "DC81BA05C14C6DCD09933285D0FE3EDD",
+      "type": "DIMENSION",
+      "name": "Caseid",
+      "is_derived": false,
+      "raw_formula": null,
+      "quicksight_formula": null,
+      "dependencies_guids": [],
+      "is_aggregated": false,
+      "physical_name": "caseId"
+    },
+    "5472203860493C73BB635F908906B145": {
+      "mstr_id": "5472203860493C73BB635F908906B145",
+      "type": "DIMENSION",
+      "name": "Casos Cerr",
+      "is_derived": false,
+      "raw_formula": null,
+      "quicksight_formula": null,
+      "dependencies_guids": [],
+      "is_aggregated": false,
+      "physical_name": "casos_cerr"
+    },
+    "678F7A8F3542F43D47A1EC8C236300F3": {
+      "mstr_id": "678F7A8F3542F43D47A1EC8C236300F3",
+      "type": "DIMENSION",
+      "name": "Chatbotid",
+      "is_derived": false,
+      "raw_formula": null,
+      "quicksight_formula": null,
+      "dependencies_guids": [],
+      "is_aggregated": false,
+      "physical_name": "chatbotId"
+    },
+    "25E6086F6E41E1EA0EDCDAA300F234DE": {
+      "mstr_id": "25E6086F6E41E1EA0EDCDAA300F234DE",
+      "type": "DIMENSION",
+      "name": "Doc Sales",
+      "is_derived": false,
+      "raw_formula": null,
+      "quicksight_formula": null,
+      "dependencies_guids": [],
+      "is_aggregated": false,
+      "physical_name": "doc_sales"
+    },
+    "0872B9512F48D911452148BEE8776D3C": {
+      "mstr_id": "0872B9512F48D911452148BEE8776D3C",
+      "type": "DIMENSION",
+      "name": "Endtime",
+      "is_derived": false,
+      "raw_formula": null,
+      "quicksight_formula": null,
+      "dependencies_guids": [],
+      "is_aggregated": false,
+      "physical_name": "endtime"
+    },
+    "6656F6CD9C4481D0105B24B49F37E03A": {
+      "mstr_id": "6656F6CD9C4481D0105B24B49F37E03A",
+      "type": "DIMENSION",
+      "name": "Fecha Dia",
+      "is_derived": false,
+      "raw_formula": null,
+      "quicksight_formula": null,
+      "dependencies_guids": [],
+      "is_aggregated": false,
+      "physical_name": "fecha_dia"
+    },
+    "72A1F472924056BA162316967AB71D39": {
+      "mstr_id": "72A1F472924056BA162316967AB71D39",
+      "type": "DIMENSION",
+      "name": "Id Norm",
+      "is_derived": false,
+      "raw_formula": null,
+      "quicksight_formula": null,
+      "dependencies_guids": [],
+      "is_aggregated": false,
+      "physical_name": "id_norm"
+    },
+    "C00D31C4F84D497BC8C3AEA71FAD666A": {
+      "mstr_id": "C00D31C4F84D497BC8C3AEA71FAD666A",
+      "type": "DIMENSION",
+      "name": "Interactionid",
+      "is_derived": false,
+      "raw_formula": null,
+      "quicksight_formula": null,
+      "dependencies_guids": [],
+      "is_aggregated": false,
+      "physical_name": "interactionId"
+    },
+    "E355F1E2EE445FD1BF81CFB0F2B7B133": {
+      "mstr_id": "E355F1E2EE445FD1BF81CFB0F2B7B133",
+      "type": "DIMENSION",
+      "name": "Isdocument",
+      "is_derived": false,
+      "raw_formula": null,
+      "quicksight_formula": null,
+      "dependencies_guids": [],
+      "is_aggregated": false,
+      "physical_name": "isDocument"
+    },
+    "4219652BDD43B691FE5F958782AC8458": {
+      "mstr_id": "4219652BDD43B691FE5F958782AC8458",
+      "type": "DIMENSION",
+      "name": "Nombre",
+      "is_derived": false,
+      "raw_formula": null,
+      "quicksight_formula": null,
+      "dependencies_guids": [],
+      "is_aggregated": false,
+      "physical_name": "nombre"
+    },
+    "B6AA12E7F341C673109EC1882247C881": {
+      "mstr_id": "B6AA12E7F341C673109EC1882247C881",
+      "type": "DIMENSION",
+      "name": "Pqr Specific Topic Type",
+      "is_derived": false,
+      "raw_formula": null,
+      "quicksight_formula": null,
+      "dependencies_guids": [],
+      "is_aggregated": false,
+      "physical_name": "pqr_specific_topic_type"
+    },
+    "EC81E45DA049AF7AD30DAB8725774B51": {
+      "mstr_id": "EC81E45DA049AF7AD30DAB8725774B51",
+      "type": "DIMENSION",
+      "name": "Rango Tiempo",
+      "is_derived": false,
+      "raw_formula": null,
+      "quicksight_formula": null,
+      "dependencies_guids": [],
+      "is_aggregated": false,
+      "physical_name": "rango_tiempo"
+    },
+    "B122C847D5432B251240688AC35C8C33": {
+      "mstr_id": "B122C847D5432B251240688AC35C8C33",
+      "type": "DIMENSION",
+      "name": "Requiresconcept",
+      "is_derived": false,
+      "raw_formula": null,
+      "quicksight_formula": null,
+      "dependencies_guids": [],
+      "is_aggregated": false,
+      "physical_name": "requiresConcept"
+    },
+    "A2C7C5715C41225008F95AB0B46163B4": {
+      "mstr_id": "A2C7C5715C41225008F95AB0B46163B4",
+      "type": "DIMENSION",
+      "name": "Role",
+      "is_derived": false,
+      "raw_formula": null,
+      "quicksight_formula": null,
+      "dependencies_guids": [],
+      "is_aggregated": false,
+      "physical_name": "role"
+    },
+    "63DB7DF2E84ED1019F748A826D2E994B": {
+      "mstr_id": "63DB7DF2E84ED1019F748A826D2E994B",
+      "type": "DIMENSION",
+      "name": "Threadid",
+      "is_derived": false,
+      "raw_formula": null,
+      "quicksight_formula": null,
+      "dependencies_guids": [],
+      "is_aggregated": false,
+      "physical_name": "threadID"
+    },
+    "B6D5EC90104C1A3BDAA652A5E84E3155": {
+      "mstr_id": "B6D5EC90104C1A3BDAA652A5E84E3155",
+      "type": "DIMENSION",
+      "name": "Tiempos Minimos",
+      "is_derived": false,
+      "raw_formula": null,
+      "quicksight_formula": null,
+      "dependencies_guids": [],
+      "is_aggregated": false,
+      "physical_name": "tiempos_minimos"
+    },
+    "DABD289F604357F16D8C3995B47B42D0": {
+      "mstr_id": "DABD289F604357F16D8C3995B47B42D0",
+      "type": "DIMENSION",
+      "name": "Timestamp",
+      "is_derived": false,
+      "raw_formula": null,
+      "quicksight_formula": null,
+      "dependencies_guids": [],
+      "is_aggregated": false,
+      "physical_name": "timestamp"
+    },
+    "751E8228CE47ADABB7EAE3B5BE40FFD4": {
+      "mstr_id": "751E8228CE47ADABB7EAE3B5BE40FFD4",
+      "type": "DIMENSION",
+      "name": "Timestart",
+      "is_derived": false,
+      "raw_formula": null,
+      "quicksight_formula": null,
+      "dependencies_guids": [],
+      "is_aggregated": false,
+      "physical_name": "timestart"
+    },
+    "B2A04174174C17F8F26A4DA2F525F911": {
+      "mstr_id": "B2A04174174C17F8F26A4DA2F525F911",
+      "type": "DIMENSION",
+      "name": "Tipologia",
+      "is_derived": false,
+      "raw_formula": null,
+      "quicksight_formula": null,
+      "dependencies_guids": [],
+      "is_aggregated": false,
+      "physical_name": "typologyName"
+    },
+    "8EED851D544511321BE14B83F3A7950E": {
+      "mstr_id": "8EED851D544511321BE14B83F3A7950E",
+      "type": "DIMENSION",
+      "name": "Usercomment",
+      "is_derived": false,
+      "raw_formula": null,
+      "quicksight_formula": null,
+      "dependencies_guids": [],
+      "is_aggregated": false,
+      "physical_name": "userComment"
+    },
+    "B497602A5C409E1FC2CBDEA8806DBB7E": {
+      "mstr_id": "B497602A5C409E1FC2CBDEA8806DBB7E",
+      "type": "DIMENSION",
+      "name": "Userevaluation",
+      "is_derived": false,
+      "raw_formula": null,
+      "quicksight_formula": null,
+      "dependencies_guids": [],
+      "is_aggregated": false,
+      "physical_name": "userEvaluation"
+    },
+    "7DE271074140F6C50D4AA19CD775E6EC": {
+      "mstr_id": "7DE271074140F6C50D4AA19CD775E6EC",
+      "type": "DIMENSION",
+      "name": "Userid",
+      "is_derived": false,
+      "raw_formula": null,
+      "quicksight_formula": null,
+      "dependencies_guids": [],
+      "is_aggregated": false,
+      "physical_name": "userId"
+    },
+    "328474F8244B55E5F87B3999A5EC3980": {
+      "mstr_id": "328474F8244B55E5F87B3999A5EC3980",
+      "type": "DIMENSION",
+      "name": "Fecha Dia 1",
+      "is_derived": true,
+      "raw_formula": "ToDateTime([Fecha Dia]@ID)",
+      "quicksight_formula": "parseDate(toString({fecha_dia}), 'yyyy-MM-dd HH:mm:ss')",
+      "dependencies_guids": [
+        "6656F6CD9C4481D0105B24B49F37E03A"
+      ],
+      "is_aggregated": false,
+      "base_col": "{fecha_dia}"
+    },
+    "DDAC76126541DB7C3A499BA4E4ADE984": {
+      "mstr_id": "DDAC76126541DB7C3A499BA4E4ADE984",
+      "type": "DIMENSION",
+      "name": "Mes",
+      "is_derived": true,
+      "raw_formula": "Month([Fecha Dia 1]@ID)",
+      "quicksight_formula": "truncDate('MM', parseDate(toString({fecha_dia}), 'yyyy-MM-dd HH:mm:ss'))",
+      "dependencies_guids": [
+        "328474F8244B55E5F87B3999A5EC3980"
+      ],
+      "is_aggregated": false,
+      "base_col": "{fecha_dia}"
+    },
+    "96C67B6AE74DDCF0A810878762FB53E8": {
+      "mstr_id": "96C67B6AE74DDCF0A810878762FB53E8",
+      "type": "DIMENSION",
+      "name": "Dur Total Caso",
+      "is_derived": true,
+      "raw_formula": "[Dur Total Caso] / 60",
+      "quicksight_formula": "({dur_total_caso} / 60)",
+      "dependencies_guids": [
+        "B8154E460841245EDB58339F575A017F"
+      ],
+      "is_aggregated": false,
+      "physical_name": "dur_total_caso",
+      "base_col": "{dur_total_caso}"
+    },
+    "71066BFEB649EDFFDD790B9CB2730F8E": {
+      "mstr_id": "71066BFEB649EDFFDD790B9CB2730F8E",
+      "type": "MEASURE",
+      "name": "Dur Interaccion",
+      "is_derived": false,
+      "raw_formula": null,
+      "quicksight_formula": null,
+      "dependencies_guids": [],
+      "is_aggregated": false,
+      "physical_name": "dur_interaccion"
+    },
+    "B8154E460841245EDB58339F575A017F": {
+      "mstr_id": "B8154E460841245EDB58339F575A017F",
+      "type": "MEASURE",
+      "name": "Dur Total Caso",
+      "is_derived": false,
+      "raw_formula": null,
+      "quicksight_formula": null,
+      "dependencies_guids": [],
+      "is_aggregated": false,
+      "physical_name": "dur_total_caso"
+    },
+    "3A1E07102841F52532D401B5D10268CD": {
+      "mstr_id": "3A1E07102841F52532D401B5D10268CD",
+      "type": "MEASURE",
+      "name": "Dur Total Chat",
+      "is_derived": false,
+      "raw_formula": null,
+      "quicksight_formula": null,
+      "dependencies_guids": [],
+      "is_aggregated": false,
+      "physical_name": "dur_total_chat"
+    },
+    "9617515F804F45725FE8D4A0505CB908": {
+      "mstr_id": "9617515F804F45725FE8D4A0505CB908",
+      "type": "MEASURE",
+      "name": "Row Count - report_pqrs",
+      "is_derived": false,
+      "raw_formula": null,
+      "quicksight_formula": null,
+      "dependencies_guids": [],
+      "is_aggregated": false
+    },
+    "8EB3F0C1854B1D794ABE5DA040FA747D": {
+      "mstr_id": "8EB3F0C1854B1D794ABE5DA040FA747D",
+      "type": "MEASURE",
+      "name": "Número de casos",
+      "is_derived": true,
+      "raw_formula": "Count<UseLookupForAttributes=True >(Caseid@ID){~+}",
+      "quicksight_formula": "count({caseId})",
+      "dependencies_guids": [
+        "DC81BA05C14C6DCD09933285D0FE3EDD"
+      ],
+      "is_aggregated": true,
+      "base_col": "{caseId}"
+    },
+    "C329FD7E3B40BCFD85538793FFCC9E3A": {
+      "mstr_id": "C329FD7E3B40BCFD85538793FFCC9E3A",
+      "type": "MEASURE",
+      "name": "Agente",
+      "is_derived": true,
+      "raw_formula": "Count<UseLookupForAttributes=True >(Caseid){~+}<E0EA28AF1A5A40B599EC11CD277162C6>",
+      "quicksight_formula": "countIf({caseId}, {isDocument} = 'Sí')",
+      "dependencies_guids": [
+        "DC81BA05C14C6DCD09933285D0FE3EDD"
+      ],
+      "is_aggregated": true,
+      "base_col": "{caseId}"
+    },
+    "FEA7421212416DA4E859CE9311E5E23B": {
+      "mstr_id": "FEA7421212416DA4E859CE9311E5E23B",
+      "type": "MEASURE",
+      "name": "Salesforce",
+      "is_derived": true,
+      "raw_formula": "Count<UseLookupForAttributes=True >(Caseid@ID){~+}<29462398774945A3A49A96A562E43203>",
+      "quicksight_formula": "countIf({caseId}, {doc_sales} = 'si')",
+      "dependencies_guids": [
+        "DC81BA05C14C6DCD09933285D0FE3EDD"
+      ],
+      "is_aggregated": true,
+      "base_col": "{caseId}"
+    },
+    "584C9BC52541EDF4E05C6D859C0C79F4": {
+      "mstr_id": "584C9BC52541EDF4E05C6D859C0C79F4",
+      "type": "MEASURE",
+      "name": "Creacion documento",
+      "is_derived": true,
+      "raw_formula": "Count<UseLookupForAttributes=True >(Caseid@ID){~+}<64067B60E1AA4977824DFCFE0E09BF20>",
+      "quicksight_formula": "countIf({caseId}, {isDocument} = 'Sí')",
+      "dependencies_guids": [
+        "DC81BA05C14C6DCD09933285D0FE3EDD"
+      ],
+      "is_aggregated": true,
+      "base_col": "{caseId}"
+    },
+    "B6E699C80D4EE849649885B1D567294F": {
+      "mstr_id": "B6E699C80D4EE849649885B1D567294F",
+      "type": "MEASURE",
+      "name": "Con tipologia",
+      "is_derived": true,
+      "raw_formula": "Count<UseLookupForAttributes=True >(Caseid@ID){~+}<2A018A9BADBE417CB31A5E447BC27B0E>",
+      "quicksight_formula": "countIf({caseId}, {typologyName} = '')",
+      "dependencies_guids": [
+        "DC81BA05C14C6DCD09933285D0FE3EDD"
+      ],
+      "is_aggregated": true,
+      "base_col": "{caseId}"
+    },
+    "381298F3D14BA67A27BD949E38811D1D": {
+      "mstr_id": "381298F3D14BA67A27BD949E38811D1D",
+      "type": "MEASURE",
+      "name": "N° interacciones",
+      "is_derived": true,
+      "raw_formula": "Count<UseLookupForAttributes=True >(Interactionid@ID){~+}<553C961521D146E8A211C335E37C0843>",
+      "quicksight_formula": "countIf({interactionId}, {role} = 'agent')",
+      "dependencies_guids": [
+        "C00D31C4F84D497BC8C3AEA71FAD666A"
+      ],
+      "is_aggregated": true,
+      "base_col": "{interactionId}"
+    },
+    "211E9DE42A4BFA7D991EADAC1DB721CB": {
+      "mstr_id": "211E9DE42A4BFA7D991EADAC1DB721CB",
+      "type": "MEASURE",
+      "name": "Evaluaciones",
+      "is_derived": true,
+      "raw_formula": "Count<UseLookupForAttributes=True >(Interactionid@ID){~+}<7997905256DB4154B7361192685FAD36>",
+      "quicksight_formula": "countIf({interactionId}, in({userEvaluation}, ['positive', 'negative']))",
+      "dependencies_guids": [
+        "C00D31C4F84D497BC8C3AEA71FAD666A"
+      ],
+      "is_aggregated": true,
+      "base_col": "{interactionId}"
+    },
+    "A2116822CA4ECE958DEEC9AB268A2FED": {
+      "mstr_id": "A2116822CA4ECE958DEEC9AB268A2FED",
+      "type": "MEASURE",
+      "name": "N° casos no cerrados en Salesforce",
+      "is_derived": true,
+      "raw_formula": "[Número de casos] - Salesforce",
+      "quicksight_formula": "(count({caseId}) - countIf({caseId}, {doc_sales} = 'si'))",
+      "dependencies_guids": [
+        "8EB3F0C1854B1D794ABE5DA040FA747D",
+        "FEA7421212416DA4E859CE9311E5E23B"
+      ],
+      "is_aggregated": true,
+      "base_col": "{caseId}"
+    },
+    "124A4063FF4C5AAA51BEBDAAAF3C2008": {
+      "mstr_id": "124A4063FF4C5AAA51BEBDAAAF3C2008",
+      "type": "MEASURE",
+      "name": "Avg Interaccion",
+      "is_derived": true,
+      "raw_formula": "Avg<UseLookupForAttributes=False >([Dur Interaccion]){~+}",
+      "quicksight_formula": "avg({dur_interaccion})",
+      "dependencies_guids": [
+        "71066BFEB649EDFFDD790B9CB2730F8E"
+      ],
+      "is_aggregated": true,
+      "base_col": "{dur_interaccion}"
+    },
+    "1998ED3D74456BB491EA89A7C4DDB96D": {
+      "mstr_id": "1998ED3D74456BB491EA89A7C4DDB96D",
+      "type": "MEASURE",
+      "name": "Sum Dur Chat",
+      "is_derived": true,
+      "raw_formula": "Sum<UseLookupForAttributes=False >([Dur Total Chat]){~+}",
+      "quicksight_formula": "sum({dur_total_chat})",
+      "dependencies_guids": [
+        "3A1E07102841F52532D401B5D10268CD"
+      ],
+      "is_aggregated": true,
+      "base_col": "{dur_total_chat}"
+    },
+    "CE257293244707B541C46B9EC6C19012": {
+      "mstr_id": "CE257293244707B541C46B9EC6C19012",
+      "type": "MEASURE",
+      "name": "AVG chat",
+      "is_derived": true,
+      "raw_formula": "[Sum Dur Chat] / [Número de casos]",
+      "quicksight_formula": "(sum({dur_total_chat}) / count({caseId}))",
+      "dependencies_guids": [
+        "8EB3F0C1854B1D794ABE5DA040FA747D",
+        "1998ED3D74456BB491EA89A7C4DDB96D"
+      ],
+      "is_aggregated": true,
+      "base_col": "{dur_total_chat}"
+    },
+    "A962EDC0AB49C7731183D0B967F0997C": {
+      "mstr_id": "A962EDC0AB49C7731183D0B967F0997C",
+      "type": "MEASURE",
+      "name": "Sum caso dur",
+      "is_derived": true,
+      "raw_formula": "Sum<UseLookupForAttributes=False >([Dur Total Caso]){~+}",
+      "quicksight_formula": "sum({dur_total_caso})",
+      "dependencies_guids": [
+        "B8154E460841245EDB58339F575A017F"
+      ],
+      "is_aggregated": true,
+      "base_col": "{dur_total_caso}"
+    },
+    "FE8530F93648D6ADA9E314A41096AAC1": {
+      "mstr_id": "FE8530F93648D6ADA9E314A41096AAC1",
+      "type": "MEASURE",
+      "name": "AVG time cierre",
+      "is_derived": true,
+      "raw_formula": "[Sum caso dur] / [Número de casos]",
+      "quicksight_formula": "(sum({dur_total_caso}) / count({caseId}))",
+      "dependencies_guids": [
+        "8EB3F0C1854B1D794ABE5DA040FA747D",
+        "A962EDC0AB49C7731183D0B967F0997C"
+      ],
+      "is_aggregated": true,
+      "base_col": "{dur_total_caso}"
+    },
+    "17FA26CD0F457844A4D23A9DA21C524B": {
+      "mstr_id": "17FA26CD0F457844A4D23A9DA21C524B",
+      "type": "MEASURE",
+      "name": "N° casos consultados y cerrados en salesforce",
+      "is_derived": true,
+      "raw_formula": "Count<UseLookupForAttributes=True >(Caseid@ID){~+}<DA2016D67DC945A0885B718FA86C78C1>",
+      "quicksight_formula": "countIf({caseId}, {doc_sales} = 'si')",
+      "dependencies_guids": [
+        "DC81BA05C14C6DCD09933285D0FE3EDD"
+      ],
+      "is_aggregated": true,
+      "base_col": "{caseId}"
+    },
+    "D1AC122A954F2C25DC05ABBB8BA7C042": {
+      "mstr_id": "D1AC122A954F2C25DC05ABBB8BA7C042",
+      "type": "MEASURE",
+      "name": "N° tipologias",
+      "is_derived": true,
+      "raw_formula": "Count<UseLookupForAttributes=True >([Pqr Specific Topic Type]@ID){~+}",
+      "quicksight_formula": "count({pqr_specific_topic_type})",
+      "dependencies_guids": [
+        "B6AA12E7F341C673109EC1882247C881"
+      ],
+      "is_aggregated": true,
+      "base_col": "{pqr_specific_topic_type}"
+    },
+    "1DE99118024377B5675AAA82C4BE47A0": {
+      "mstr_id": "1DE99118024377B5675AAA82C4BE47A0",
+      "type": "MEASURE",
+      "name": "N° personas",
+      "is_derived": true,
+      "raw_formula": "Count<UseLookupForAttributes=True >(Nombre){~+}",
+      "quicksight_formula": "count({nombre})",
+      "dependencies_guids": [
+        "4219652BDD43B691FE5F958782AC8458"
+      ],
+      "is_aggregated": true,
+      "base_col": "{nombre}"
+    },
+    "2A384AD242451541E53A6FAFA8CC7272": {
+      "mstr_id": "2A384AD242451541E53A6FAFA8CC7272",
+      "type": "MEASURE",
+      "name": "Porcentaje de efectividad",
+      "is_derived": true,
+      "raw_formula": "[N° casos consultados y cerrados en salesforce] / [Número de casos]",
+      "quicksight_formula": "(countIf({caseId}, {doc_sales} = 'si') / count({caseId}))",
+      "dependencies_guids": [
+        "8EB3F0C1854B1D794ABE5DA040FA747D",
+        "17FA26CD0F457844A4D23A9DA21C524B"
+      ],
+      "is_aggregated": true,
+      "base_col": "{caseId}"
+    }
+  },
+  "dossier_layout_hierarchy": {
+    "chapters": [
+      {
+        "chapter_key": "K36",
+        "chapter_name": "Chapter 1",
+        "pages_structure": {
+          "Casos y tiempo": [
+            {
+              "visual_id": "K16D95836D74897B54E5586994DB7308B",
+              "title": "Sabana",
+              "visual_type": "TABLE",
+              "dataset_id": "FD665749D14E16ADDDF48BA15EED1EF6",
+              "page_name": "Casos y tiempo",
+              "top": 169,
+              "left": 0,
+              "width": 1506,
+              "height": 514,
+              "x_axis": [
+                {
+                  "field_id": "7DE271074140F6C50D4AA19CD775E6EC",
+                  "field_name": "userId",
+                  "aggregation": null
+                },
+                {
+                  "field_id": "DC81BA05C14C6DCD09933285D0FE3EDD",
+                  "field_name": "caseId",
+                  "aggregation": null
+                },
+                {
+                  "field_id": "C1E492A5684818E1606ADC97AB8CDB04",
+                  "field_name": "area",
+                  "aggregation": null
+                },
+                {
+                  "field_id": "B6AA12E7F341C673109EC1882247C881",
+                  "field_name": "pqr_specific_topic_type",
+                  "aggregation": null
+                },
+                {
+                  "field_id": "B2A04174174C17F8F26A4DA2F525F911",
+                  "field_name": "typologyName",
+                  "aggregation": null
+                }
+              ],
+              "y_axis": [
+                {
+                  "field_id": "B8154E460841245EDB58339F575A017F",
+                  "field_name": "dur_total_caso",
+                  "aggregation": null
+                },
+                {
+                  "field_id": "381298F3D14BA67A27BD949E38811D1D",
+                  "field_name": "N° interacciones",
+                  "aggregation": null
+                }
+              ],
+              "color_by": [],
+              "filters": [
+                {
+                  "filter_type": "VISUAL_LEVEL_CUSTOM",
+                  "expression_raw": "({Doc Sales} = si)"
+                }
+              ],
+              "additional_metadata": {},
+              "dimensions_used": [
+                {
+                  "mstr_id": "7DE271074140F6C50D4AA19CD775E6EC",
+                  "field_id": "7DE271074140F6C50D4AA19CD775E6EC",
+                  "commercial_name": "userId",
+                  "source_table": "report_pqrs",
+                  "physical_column": "userId",
+                  "data_type": "STRING",
+                  "axis": "ROW",
+                  "mstr_source_trace": {
+                    "json_path": "datap[0].maps.amps[?(@.aimp.atid=='7DE271074140F6C50D4AA19CD775E6EC')].afmps[0].col.cln"
+                  }
+                },
+                {
+                  "mstr_id": "DC81BA05C14C6DCD09933285D0FE3EDD",
+                  "field_id": "DC81BA05C14C6DCD09933285D0FE3EDD",
+                  "commercial_name": "caseId",
+                  "source_table": "report_pqrs",
+                  "physical_column": "caseId",
+                  "data_type": "STRING",
+                  "axis": "ROW",
+                  "mstr_source_trace": {
+                    "json_path": "datap[0].maps.amps[?(@.aimp.atid=='DC81BA05C14C6DCD09933285D0FE3EDD')].afmps[0].col.cln"
+                  }
+                },
+                {
+                  "mstr_id": "C1E492A5684818E1606ADC97AB8CDB04",
+                  "field_id": "C1E492A5684818E1606ADC97AB8CDB04",
+                  "commercial_name": "area",
+                  "source_table": "report_pqrs",
+                  "physical_column": "area",
+                  "data_type": "STRING",
+                  "axis": "ROW",
+                  "mstr_source_trace": {
+                    "json_path": "datap[0].maps.amps[?(@.aimp.atid=='C1E492A5684818E1606ADC97AB8CDB04')].afmps[0].col.cln"
+                  }
+                },
+                {
+                  "mstr_id": "B6AA12E7F341C673109EC1882247C881",
+                  "field_id": "B6AA12E7F341C673109EC1882247C881",
+                  "commercial_name": "pqr_specific_topic_type",
+                  "source_table": "report_pqrs",
+                  "physical_column": "pqr_specific_topic_type",
+                  "data_type": "STRING",
+                  "axis": "ROW",
+                  "mstr_source_trace": {
+                    "json_path": "datap[0].maps.amps[?(@.aimp.atid=='B6AA12E7F341C673109EC1882247C881')].afmps[0].col.cln"
+                  }
+                },
+                {
+                  "mstr_id": "B2A04174174C17F8F26A4DA2F525F911",
+                  "field_id": "B2A04174174C17F8F26A4DA2F525F911",
+                  "commercial_name": "typologyName",
+                  "source_table": "report_pqrs",
+                  "physical_column": "typologyName",
+                  "data_type": "STRING",
+                  "axis": "ROW",
+                  "mstr_source_trace": {
+                    "json_path": "datap[0].maps.amps[?(@.aimp.atid=='B2A04174174C17F8F26A4DA2F525F911')].afmps[0].col.cln"
+                  }
+                }
+              ],
+              "measures_used": [
+                {
+                  "mstr_id": "B8154E460841245EDB58339F575A017F",
+                  "visual_field_id": "B8154E460841245EDB58339F575A017F",
+                  "commercial_name": "dur_total_caso",
+                  "data_type": "INTEGER",
+                  "migration_blueprint": {
+                    "mstr_definition_type": "INTELLIGENT_CUBE_LEAF",
+                    "mstr_dataset_parent_guid": "FD665749D14E16ADDDF48BA15EED1EF6",
+                    "source_database_origin": {
+                      "origin_table": "report_pqrs",
+                      "physical_column_source": "dur_total_caso",
+                      "is_calculated_field": false,
+                      "sql_function_detected": "SUM"
+                    },
+                    "quicksight_target_mapping": {
+                      "field_id_quicksight": "m_dur_total_caso",
+                      "default_aggregation_tag": "SUM",
+                      "calculated_expression_syntax": null
+                    }
+                  }
+                },
+                {
+                  "mstr_id": "381298F3D14BA67A27BD949E38811D1D",
+                  "visual_field_id": "381298F3D14BA67A27BD949E38811D1D",
+                  "commercial_name": "N° interacciones",
+                  "data_type": "DECIMAL",
+                  "migration_blueprint": {
+                    "mstr_definition_type": "USER_DERIVED_METRIC",
+                    "mstr_dataset_parent_guid": "FD665749D14E16ADDDF48BA15EED1EF6",
+                    "source_database_origin": {
+                      "origin_table": "report_pqrs",
+                      "physical_column_source": "unknown",
+                      "is_calculated_field": true,
+                      "sql_function_detected": "COUNT"
+                    },
+                    "quicksight_target_mapping": {
+                      "field_id_quicksight": "m_unknown",
+                      "default_aggregation_tag": "COUNT",
+                      "calculated_expression_syntax": null
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "visual_id": "W26D9041FB388413D80BFAF9B40C47E47",
+              "title": "Texto Estático",
+              "visual_type": "TEXT_BOX",
+              "text_content": "Seguimiento agente PQRS",
+              "top": 0,
+              "left": 426,
+              "width": 575,
+              "height": 28
+            },
+            {
+              "mstr_id": "C1E492A5684818E1606ADC97AB8CDB04",
+              "visual_id": "IGKEAB7DE2E944A7305F16C14B9AB49AD92",
+              "title": "Area",
+              "visual_type": "FILTER_CONTROL",
+              "dataset_id": "FD665749D14E16ADDDF48BA15EED1EF6",
+              "source_table": "report_pqrs",
+              "physical_column": "area",
+              "data_type": "STRING",
+              "is_multi_select": true,
+              "top": 110,
+              "left": 42,
+              "width": 715,
+              "height": 47
+            },
+            {
+              "mstr_id": "7DE271074140F6C50D4AA19CD775E6EC",
+              "visual_id": "W212D6333A59F4DAD995A8233D4882F5A",
+              "title": "Userid",
+              "visual_type": "FILTER_CONTROL",
+              "dataset_id": "FD665749D14E16ADDDF48BA15EED1EF6",
+              "source_table": "report_pqrs",
+              "physical_column": "userId",
+              "data_type": "STRING",
+              "is_multi_select": true,
+              "top": 65,
+              "left": 909,
+              "width": 542,
+              "height": 48
+            },
+            {
+              "mstr_id": "DC81BA05C14C6DCD09933285D0FE3EDD",
+              "visual_id": "W295B2D34FEC44CC0B5492C9A65AF81EC",
+              "title": "Caseid",
+              "visual_type": "FILTER_CONTROL",
+              "dataset_id": "FD665749D14E16ADDDF48BA15EED1EF6",
+              "source_table": "report_pqrs",
+              "physical_column": "caseId",
+              "data_type": "STRING",
+              "is_multi_select": true,
+              "top": 109,
+              "left": 909,
+              "width": 542,
+              "height": 48
+            },
+            {
+              "mstr_id": "328474F8244B55E5F87B3999A5EC3980",
+              "visual_id": "W3F949CD8A1F946B68A280E3B113791FB",
+              "title": "Fecha Dia 1",
+              "visual_type": "FILTER_CONTROL",
+              "dataset_id": "FD665749D14E16ADDDF48BA15EED1EF6",
+              "source_table": "report_pqrs",
+              "physical_column": "fecha_dia",
+              "data_type": "STRING",
+              "is_multi_select": true,
+              "top": 65,
+              "left": 210,
+              "width": 802,
+              "height": 43
+            },
+            {
+              "mstr_id": null,
+              "visual_id": "K55",
+              "title": "Selector1",
+              "visual_type": "FILTER_CONTROL",
+              "dataset_id": "FD665749D14E16ADDDF48BA15EED1EF6",
+              "source_table": "report_pqrs",
+              "physical_column": "unknown",
+              "data_type": "STRING",
+              "is_multi_select": false,
+              "top": 65,
+              "left": 648,
+              "width": 157,
+              "height": 60
+            }
+          ],
+          "Metricas generales": [
+            {
+              "visual_id": "K52",
+              "title": "Casos consultados: Volumen diario por área",
+              "visual_type": "BAR_CHART",
+              "dataset_id": "FD665749D14E16ADDDF48BA15EED1EF6",
+              "page_name": "Metricas generales",
+              "top": 150,
+              "left": 0,
+              "width": 902,
+              "height": 277,
+              "x_axis": [
+                {
+                  "field_id": "C1E492A5684818E1606ADC97AB8CDB04",
+                  "field_name": "area",
+                  "aggregation": null
+                },
+                {
+                  "field_id": "328474F8244B55E5F87B3999A5EC3980",
+                  "field_name": "Fecha Dia 1",
+                  "aggregation": null
+                }
+              ],
+              "y_axis": [
+                {
+                  "field_id": "8EB3F0C1854B1D794ABE5DA040FA747D",
+                  "field_name": "Número de casos",
+                  "aggregation": null
+                }
+              ],
+              "color_by": [
+                {
+                  "field_id": "C1E492A5684818E1606ADC97AB8CDB04",
+                  "field_name": "area",
+                  "aggregation": null
+                }
+              ],
+              "filters": [],
+              "additional_metadata": {},
+              "dimensions_used": [
+                {
+                  "mstr_id": "C1E492A5684818E1606ADC97AB8CDB04",
+                  "field_id": "C1E492A5684818E1606ADC97AB8CDB04",
+                  "commercial_name": "area",
+                  "source_table": "report_pqrs",
+                  "physical_column": "area",
+                  "data_type": "STRING",
+                  "axis": "ROW",
+                  "mstr_source_trace": {
+                    "json_path": "datap[0].maps.amps[?(@.aimp.atid=='C1E492A5684818E1606ADC97AB8CDB04')].afmps[0].col.cln"
+                  }
+                },
+                {
+                  "mstr_id": "328474F8244B55E5F87B3999A5EC3980",
+                  "field_id": "328474F8244B55E5F87B3999A5EC3980",
+                  "commercial_name": "Fecha Dia 1",
+                  "source_table": "report_pqrs",
+                  "physical_column": "Fecha Dia 1",
+                  "data_type": "STRING",
+                  "axis": "COLUMN",
+                  "mstr_source_trace": {
+                    "json_path": "datap[0].maps.amps[?(@.aimp.atid=='328474F8244B55E5F87B3999A5EC3980')].afmps[0].col.cln"
+                  }
+                }
+              ],
+              "measures_used": [
+                {
+                  "mstr_id": "8EB3F0C1854B1D794ABE5DA040FA747D",
+                  "visual_field_id": "8EB3F0C1854B1D794ABE5DA040FA747D",
+                  "commercial_name": "Número de casos",
+                  "data_type": "DECIMAL",
+                  "migration_blueprint": {
+                    "mstr_definition_type": "USER_DERIVED_METRIC",
+                    "mstr_dataset_parent_guid": "FD665749D14E16ADDDF48BA15EED1EF6",
+                    "source_database_origin": {
+                      "origin_table": "report_pqrs",
+                      "physical_column_source": "unknown",
+                      "is_calculated_field": true,
+                      "sql_function_detected": "COUNT"
+                    },
+                    "quicksight_target_mapping": {
+                      "field_id_quicksight": "m_unknown",
+                      "default_aggregation_tag": "COUNT",
+                      "calculated_expression_syntax": null
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "visual_id": "W7304525C172C46C9A54D7D9C712A5F4B",
+              "title": "N° casos consultados",
+              "visual_type": "TABLE",
+              "dataset_id": "FD665749D14E16ADDDF48BA15EED1EF6",
+              "page_name": "Metricas generales",
+              "top": 150,
+              "left": 0,
+              "width": 222,
+              "height": 86,
+              "x_axis": [],
+              "y_axis": [
+                {
+                  "field_id": "8EB3F0C1854B1D794ABE5DA040FA747D",
+                  "field_name": "Número de casos",
+                  "aggregation": null
+                }
+              ],
+              "color_by": [],
+              "filters": [],
+              "additional_metadata": {},
+              "dimensions_used": [],
+              "measures_used": [
+                {
+                  "mstr_id": "8EB3F0C1854B1D794ABE5DA040FA747D",
+                  "visual_field_id": "8EB3F0C1854B1D794ABE5DA040FA747D",
+                  "commercial_name": "Número de casos",
+                  "data_type": "DECIMAL",
+                  "migration_blueprint": {
+                    "mstr_definition_type": "USER_DERIVED_METRIC",
+                    "mstr_dataset_parent_guid": "FD665749D14E16ADDDF48BA15EED1EF6",
+                    "source_database_origin": {
+                      "origin_table": "report_pqrs",
+                      "physical_column_source": "unknown",
+                      "is_calculated_field": true,
+                      "sql_function_detected": "COUNT"
+                    },
+                    "quicksight_target_mapping": {
+                      "field_id_quicksight": "m_unknown",
+                      "default_aggregation_tag": "COUNT",
+                      "calculated_expression_syntax": null
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "visual_id": "WA3248EBE83FF468895DDB50D67075CB7",
+              "title": "N° casos cerrados Agente",
+              "visual_type": "TABLE",
+              "dataset_id": "FD665749D14E16ADDDF48BA15EED1EF6",
+              "page_name": "Metricas generales",
+              "top": 150,
+              "left": 233,
+              "width": 218,
+              "height": 86,
+              "x_axis": [],
+              "y_axis": [
+                {
+                  "field_id": "8EB3F0C1854B1D794ABE5DA040FA747D",
+                  "field_name": "Número de casos",
+                  "aggregation": null
+                }
+              ],
+              "color_by": [],
+              "filters": [
+                {
+                  "filter_type": "VISUAL_LEVEL_CUSTOM",
+                  "expression_raw": "(Isdocument = Sí)"
+                }
+              ],
+              "additional_metadata": {},
+              "dimensions_used": [],
+              "measures_used": [
+                {
+                  "mstr_id": "8EB3F0C1854B1D794ABE5DA040FA747D",
+                  "visual_field_id": "8EB3F0C1854B1D794ABE5DA040FA747D",
+                  "commercial_name": "Número de casos",
+                  "data_type": "DECIMAL",
+                  "migration_blueprint": {
+                    "mstr_definition_type": "USER_DERIVED_METRIC",
+                    "mstr_dataset_parent_guid": "FD665749D14E16ADDDF48BA15EED1EF6",
+                    "source_database_origin": {
+                      "origin_table": "report_pqrs",
+                      "physical_column_source": "unknown",
+                      "is_calculated_field": true,
+                      "sql_function_detected": "COUNT"
+                    },
+                    "quicksight_target_mapping": {
+                      "field_id_quicksight": "m_unknown",
+                      "default_aggregation_tag": "COUNT",
+                      "calculated_expression_syntax": null
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "visual_id": "W84A370059647496ABA3A025F9FF83DAC",
+              "title": "N° casos cerrados Salesforce",
+              "visual_type": "TABLE",
+              "dataset_id": "FD665749D14E16ADDDF48BA15EED1EF6",
+              "page_name": "Metricas generales",
+              "top": 150,
+              "left": 464,
+              "width": 216,
+              "height": 86,
+              "x_axis": [],
+              "y_axis": [
+                {
+                  "field_id": "8EB3F0C1854B1D794ABE5DA040FA747D",
+                  "field_name": "Número de casos",
+                  "aggregation": null
+                }
+              ],
+              "color_by": [],
+              "filters": [
+                {
+                  "filter_type": "VISUAL_LEVEL_CUSTOM",
+                  "expression_raw": "({Doc Sales} = si)"
+                }
+              ],
+              "additional_metadata": {},
+              "dimensions_used": [],
+              "measures_used": [
+                {
+                  "mstr_id": "8EB3F0C1854B1D794ABE5DA040FA747D",
+                  "visual_field_id": "8EB3F0C1854B1D794ABE5DA040FA747D",
+                  "commercial_name": "Número de casos",
+                  "data_type": "DECIMAL",
+                  "migration_blueprint": {
+                    "mstr_definition_type": "USER_DERIVED_METRIC",
+                    "mstr_dataset_parent_guid": "FD665749D14E16ADDDF48BA15EED1EF6",
+                    "source_database_origin": {
+                      "origin_table": "report_pqrs",
+                      "physical_column_source": "unknown",
+                      "is_calculated_field": true,
+                      "sql_function_detected": "COUNT"
+                    },
+                    "quicksight_target_mapping": {
+                      "field_id_quicksight": "m_unknown",
+                      "default_aggregation_tag": "COUNT",
+                      "calculated_expression_syntax": null
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "visual_id": "W00F0C15BF9544747930DBD4D1D893700",
+              "title": "Casos cerrados: Agente vs. Salesforce (Vista Diaria)",
+              "visual_type": "BAR_CHART",
+              "dataset_id": "FD665749D14E16ADDDF48BA15EED1EF6",
+              "page_name": "Metricas generales",
+              "top": 418,
+              "left": 0,
+              "width": 897,
+              "height": 266,
+              "x_axis": [
+                {
+                  "field_id": "328474F8244B55E5F87B3999A5EC3980",
+                  "field_name": "Fecha Dia 1",
+                  "aggregation": null
+                }
+              ],
+              "y_axis": [
+                {
+                  "field_id": "C329FD7E3B40BCFD85538793FFCC9E3A",
+                  "field_name": "Agente",
+                  "aggregation": null
+                },
+                {
+                  "field_id": "FEA7421212416DA4E859CE9311E5E23B",
+                  "field_name": "Salesforce",
+                  "aggregation": null
+                }
+              ],
+              "color_by": [],
+              "filters": [],
+              "additional_metadata": {},
+              "dimensions_used": [
+                {
+                  "mstr_id": "328474F8244B55E5F87B3999A5EC3980",
+                  "field_id": "328474F8244B55E5F87B3999A5EC3980",
+                  "commercial_name": "Fecha Dia 1",
+                  "source_table": "report_pqrs",
+                  "physical_column": "Fecha Dia 1",
+                  "data_type": "STRING",
+                  "axis": "COLUMN",
+                  "mstr_source_trace": {
+                    "json_path": "datap[0].maps.amps[?(@.aimp.atid=='328474F8244B55E5F87B3999A5EC3980')].afmps[0].col.cln"
+                  }
+                }
+              ],
+              "measures_used": [
+                {
+                  "mstr_id": "C329FD7E3B40BCFD85538793FFCC9E3A",
+                  "visual_field_id": "C329FD7E3B40BCFD85538793FFCC9E3A",
+                  "commercial_name": "Agente",
+                  "data_type": "DECIMAL",
+                  "migration_blueprint": {
+                    "mstr_definition_type": "USER_DERIVED_METRIC",
+                    "mstr_dataset_parent_guid": "FD665749D14E16ADDDF48BA15EED1EF6",
+                    "source_database_origin": {
+                      "origin_table": "report_pqrs",
+                      "physical_column_source": "unknown",
+                      "is_calculated_field": true,
+                      "sql_function_detected": "COUNT"
+                    },
+                    "quicksight_target_mapping": {
+                      "field_id_quicksight": "m_unknown",
+                      "default_aggregation_tag": "COUNT",
+                      "calculated_expression_syntax": null
+                    }
+                  }
+                },
+                {
+                  "mstr_id": "FEA7421212416DA4E859CE9311E5E23B",
+                  "visual_field_id": "FEA7421212416DA4E859CE9311E5E23B",
+                  "commercial_name": "Salesforce",
+                  "data_type": "DECIMAL",
+                  "migration_blueprint": {
+                    "mstr_definition_type": "USER_DERIVED_METRIC",
+                    "mstr_dataset_parent_guid": "FD665749D14E16ADDDF48BA15EED1EF6",
+                    "source_database_origin": {
+                      "origin_table": "report_pqrs",
+                      "physical_column_source": "unknown",
+                      "is_calculated_field": true,
+                      "sql_function_detected": "COUNT"
+                    },
+                    "quicksight_target_mapping": {
+                      "field_id_quicksight": "m_unknown",
+                      "default_aggregation_tag": "COUNT",
+                      "calculated_expression_syntax": null
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "visual_id": "WEF9B574DF2134554B58FD6F36C767339",
+              "title": "Casos cerrados: Agente vs. Salesforce (Vista Mensual)",
+              "visual_type": "BAR_CHART",
+              "dataset_id": "FD665749D14E16ADDDF48BA15EED1EF6",
+              "page_name": "Metricas generales",
+              "top": 418,
+              "left": 908,
+              "width": 595,
+              "height": 266,
+              "x_axis": [
+                {
+                  "field_id": "DDAC76126541DB7C3A499BA4E4ADE984",
+                  "field_name": "Mes",
+                  "aggregation": null
+                }
+              ],
+              "y_axis": [
+                {
+                  "field_id": "FEA7421212416DA4E859CE9311E5E23B",
+                  "field_name": "Salesforce",
+                  "aggregation": null
+                },
+                {
+                  "field_id": "C329FD7E3B40BCFD85538793FFCC9E3A",
+                  "field_name": "Agente",
+                  "aggregation": null
+                }
+              ],
+              "color_by": [],
+              "filters": [],
+              "additional_metadata": {},
+              "dimensions_used": [
+                {
+                  "mstr_id": "DDAC76126541DB7C3A499BA4E4ADE984",
+                  "field_id": "DDAC76126541DB7C3A499BA4E4ADE984",
+                  "commercial_name": "Mes",
+                  "source_table": "report_pqrs",
+                  "physical_column": "Mes",
+                  "data_type": "STRING",
+                  "axis": "ROW",
+                  "mstr_source_trace": {
+                    "json_path": "datap[0].maps.amps[?(@.aimp.atid=='DDAC76126541DB7C3A499BA4E4ADE984')].afmps[0].col.cln"
+                  }
+                }
+              ],
+              "measures_used": [
+                {
+                  "mstr_id": "FEA7421212416DA4E859CE9311E5E23B",
+                  "visual_field_id": "FEA7421212416DA4E859CE9311E5E23B",
+                  "commercial_name": "Salesforce",
+                  "data_type": "DECIMAL",
+                  "migration_blueprint": {
+                    "mstr_definition_type": "USER_DERIVED_METRIC",
+                    "mstr_dataset_parent_guid": "FD665749D14E16ADDDF48BA15EED1EF6",
+                    "source_database_origin": {
+                      "origin_table": "report_pqrs",
+                      "physical_column_source": "unknown",
+                      "is_calculated_field": true,
+                      "sql_function_detected": "COUNT"
+                    },
+                    "quicksight_target_mapping": {
+                      "field_id_quicksight": "m_unknown",
+                      "default_aggregation_tag": "COUNT",
+                      "calculated_expression_syntax": null
+                    }
+                  }
+                },
+                {
+                  "mstr_id": "C329FD7E3B40BCFD85538793FFCC9E3A",
+                  "visual_field_id": "C329FD7E3B40BCFD85538793FFCC9E3A",
+                  "commercial_name": "Agente",
+                  "data_type": "DECIMAL",
+                  "migration_blueprint": {
+                    "mstr_definition_type": "USER_DERIVED_METRIC",
+                    "mstr_dataset_parent_guid": "FD665749D14E16ADDDF48BA15EED1EF6",
+                    "source_database_origin": {
+                      "origin_table": "report_pqrs",
+                      "physical_column_source": "unknown",
+                      "is_calculated_field": true,
+                      "sql_function_detected": "COUNT"
+                    },
+                    "quicksight_target_mapping": {
+                      "field_id_quicksight": "m_unknown",
+                      "default_aggregation_tag": "COUNT",
+                      "calculated_expression_syntax": null
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "visual_id": "WC2EA3EF2E8544F27815140332E00BC08",
+              "title": "AVG tiempo en el chat",
+              "visual_type": "TABLE",
+              "dataset_id": "FD665749D14E16ADDDF48BA15EED1EF6",
+              "page_name": "Metricas generales",
+              "top": 150,
+              "left": 694,
+              "width": 203,
+              "height": 85,
+              "x_axis": [],
+              "y_axis": [
+                {
+                  "field_id": "FE8530F93648D6ADA9E314A41096AAC1",
+                  "field_name": "AVG time cierre",
+                  "aggregation": null
+                }
+              ],
+              "color_by": [],
+              "filters": [
+                {
+                  "filter_type": "VISUAL_LEVEL_CUSTOM",
+                  "expression_raw": "({Doc Sales} = si) And ({Tiempos Minimos} = 0)"
+                }
+              ],
+              "additional_metadata": {},
+              "dimensions_used": [],
+              "measures_used": [
+                {
+                  "mstr_id": "FE8530F93648D6ADA9E314A41096AAC1",
+                  "visual_field_id": "FE8530F93648D6ADA9E314A41096AAC1",
+                  "commercial_name": "AVG time cierre",
+                  "data_type": "DECIMAL",
+                  "migration_blueprint": {
+                    "mstr_definition_type": "USER_DERIVED_METRIC",
+                    "mstr_dataset_parent_guid": "FD665749D14E16ADDDF48BA15EED1EF6",
+                    "source_database_origin": {
+                      "origin_table": "report_pqrs",
+                      "physical_column_source": "unknown",
+                      "is_calculated_field": true,
+                      "sql_function_detected": "COUNT"
+                    },
+                    "quicksight_target_mapping": {
+                      "field_id_quicksight": "m_unknown",
+                      "default_aggregation_tag": "COUNT",
+                      "calculated_expression_syntax": null
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "visual_id": "WE4251F6EFE7644DFBFD6F2BD3A8ABEC1",
+              "title": "Número de casos cerrados por area",
+              "visual_type": "BAR_CHART",
+              "dataset_id": "FD665749D14E16ADDDF48BA15EED1EF6",
+              "page_name": "Metricas generales",
+              "top": 150,
+              "left": 915,
+              "width": 590,
+              "height": 274,
+              "x_axis": [
+                {
+                  "field_id": "DDAC76126541DB7C3A499BA4E4ADE984",
+                  "field_name": "Mes",
+                  "aggregation": null
+                },
+                {
+                  "field_id": "C1E492A5684818E1606ADC97AB8CDB04",
+                  "field_name": "area",
+                  "aggregation": null
+                }
+              ],
+              "y_axis": [
+                {
+                  "field_id": "FEA7421212416DA4E859CE9311E5E23B",
+                  "field_name": "Salesforce",
+                  "aggregation": null
+                }
+              ],
+              "color_by": [
+                {
+                  "field_id": "C1E492A5684818E1606ADC97AB8CDB04",
+                  "field_name": "area",
+                  "aggregation": null
+                }
+              ],
+              "filters": [],
+              "additional_metadata": {},
+              "dimensions_used": [
+                {
+                  "mstr_id": "DDAC76126541DB7C3A499BA4E4ADE984",
+                  "field_id": "DDAC76126541DB7C3A499BA4E4ADE984",
+                  "commercial_name": "Mes",
+                  "source_table": "report_pqrs",
+                  "physical_column": "Mes",
+                  "data_type": "STRING",
+                  "axis": "ROW",
+                  "mstr_source_trace": {
+                    "json_path": "datap[0].maps.amps[?(@.aimp.atid=='DDAC76126541DB7C3A499BA4E4ADE984')].afmps[0].col.cln"
+                  }
+                },
+                {
+                  "mstr_id": "C1E492A5684818E1606ADC97AB8CDB04",
+                  "field_id": "C1E492A5684818E1606ADC97AB8CDB04",
+                  "commercial_name": "area",
+                  "source_table": "report_pqrs",
+                  "physical_column": "area",
+                  "data_type": "STRING",
+                  "axis": "ROW",
+                  "mstr_source_trace": {
+                    "json_path": "datap[0].maps.amps[?(@.aimp.atid=='C1E492A5684818E1606ADC97AB8CDB04')].afmps[0].col.cln"
+                  }
+                }
+              ],
+              "measures_used": [
+                {
+                  "mstr_id": "FEA7421212416DA4E859CE9311E5E23B",
+                  "visual_field_id": "FEA7421212416DA4E859CE9311E5E23B",
+                  "commercial_name": "Salesforce",
+                  "data_type": "DECIMAL",
+                  "migration_blueprint": {
+                    "mstr_definition_type": "USER_DERIVED_METRIC",
+                    "mstr_dataset_parent_guid": "FD665749D14E16ADDDF48BA15EED1EF6",
+                    "source_database_origin": {
+                      "origin_table": "report_pqrs",
+                      "physical_column_source": "unknown",
+                      "is_calculated_field": true,
+                      "sql_function_detected": "COUNT"
+                    },
+                    "quicksight_target_mapping": {
+                      "field_id_quicksight": "m_unknown",
+                      "default_aggregation_tag": "COUNT",
+                      "calculated_expression_syntax": null
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "visual_id": "W1AA8D154308945A2939BBF114CFFD162",
+              "title": "Texto Estático",
+              "visual_type": "TEXT_BOX",
+              "text_content": "Seguimiento agente PQRS",
+              "top": 0,
+              "left": 426,
+              "width": 575,
+              "height": 28
+            },
+            {
+              "mstr_id": "C1E492A5684818E1606ADC97AB8CDB04",
+              "visual_id": "W1602F7F1D6EA42E88EFBEAD625C7A68C",
+              "title": "Area",
+              "visual_type": "FILTER_CONTROL",
+              "dataset_id": "FD665749D14E16ADDDF48BA15EED1EF6",
+              "source_table": "report_pqrs",
+              "physical_column": "area",
+              "data_type": "STRING",
+              "is_multi_select": true,
+              "top": 94,
+              "left": 915,
+              "width": 581,
+              "height": 44
+            },
+            {
+              "mstr_id": "328474F8244B55E5F87B3999A5EC3980",
+              "visual_id": "W0165BAB071C248ED83BEEC4F40243D6B",
+              "title": "Fecha Dia 1",
+              "visual_type": "FILTER_CONTROL",
+              "dataset_id": "FD665749D14E16ADDDF48BA15EED1EF6",
+              "source_table": "report_pqrs",
+              "physical_column": "fecha_dia",
+              "data_type": "STRING",
+              "is_multi_select": true,
+              "top": 65,
+              "left": 915,
+              "width": 582,
+              "height": 48
+            },
+            {
+              "mstr_id": null,
+              "visual_id": "K55",
+              "title": "Selector1",
+              "visual_type": "FILTER_CONTROL",
+              "dataset_id": "FD665749D14E16ADDDF48BA15EED1EF6",
+              "source_table": "report_pqrs",
+              "physical_column": "unknown",
+              "data_type": "STRING",
+              "is_multi_select": false,
+              "top": 65,
+              "left": 648,
+              "width": 157,
+              "height": 60
+            }
+          ],
+          "Tiempo y evaluacion": [
+            {
+              "visual_id": "K3A054173064EE3153C457D9EDAF761BD",
+              "title": "N° total de interacciones",
+              "visual_type": "TABLE",
+              "dataset_id": "FD665749D14E16ADDDF48BA15EED1EF6",
+              "page_name": "Tiempo y evaluacion",
+              "top": 150,
+              "left": 0,
+              "width": 221,
+              "height": 90,
+              "x_axis": [],
+              "y_axis": [
+                {
+                  "field_id": "381298F3D14BA67A27BD949E38811D1D",
+                  "field_name": "N° interacciones",
+                  "aggregation": null
+                }
+              ],
+              "color_by": [],
+              "filters": [
+                {
+                  "filter_type": "VISUAL_LEVEL_CUSTOM",
+                  "expression_raw": "(Role = agent)"
+                }
+              ],
+              "additional_metadata": {},
+              "dimensions_used": [],
+              "measures_used": [
+                {
+                  "mstr_id": "381298F3D14BA67A27BD949E38811D1D",
+                  "visual_field_id": "381298F3D14BA67A27BD949E38811D1D",
+                  "commercial_name": "N° interacciones",
+                  "data_type": "DECIMAL",
+                  "migration_blueprint": {
+                    "mstr_definition_type": "USER_DERIVED_METRIC",
+                    "mstr_dataset_parent_guid": "FD665749D14E16ADDDF48BA15EED1EF6",
+                    "source_database_origin": {
+                      "origin_table": "report_pqrs",
+                      "physical_column_source": "unknown",
+                      "is_calculated_field": true,
+                      "sql_function_detected": "COUNT"
+                    },
+                    "quicksight_target_mapping": {
+                      "field_id_quicksight": "m_unknown",
+                      "default_aggregation_tag": "COUNT",
+                      "calculated_expression_syntax": null
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "visual_id": "KAF81C00D00474CCCED8441971353366F",
+              "title": "N° casos cerrados Salesforce",
+              "visual_type": "TABLE",
+              "dataset_id": "FD665749D14E16ADDDF48BA15EED1EF6",
+              "page_name": "Tiempo y evaluacion",
+              "top": 150,
+              "left": 695,
+              "width": 215,
+              "height": 90,
+              "x_axis": [],
+              "y_axis": [
+                {
+                  "field_id": "8EB3F0C1854B1D794ABE5DA040FA747D",
+                  "field_name": "Número de casos",
+                  "aggregation": null
+                }
+              ],
+              "color_by": [],
+              "filters": [
+                {
+                  "filter_type": "VISUAL_LEVEL_CUSTOM",
+                  "expression_raw": "({Doc Sales} = si)"
+                }
+              ],
+              "additional_metadata": {},
+              "dimensions_used": [],
+              "measures_used": [
+                {
+                  "mstr_id": "8EB3F0C1854B1D794ABE5DA040FA747D",
+                  "visual_field_id": "8EB3F0C1854B1D794ABE5DA040FA747D",
+                  "commercial_name": "Número de casos",
+                  "data_type": "DECIMAL",
+                  "migration_blueprint": {
+                    "mstr_definition_type": "USER_DERIVED_METRIC",
+                    "mstr_dataset_parent_guid": "FD665749D14E16ADDDF48BA15EED1EF6",
+                    "source_database_origin": {
+                      "origin_table": "report_pqrs",
+                      "physical_column_source": "unknown",
+                      "is_calculated_field": true,
+                      "sql_function_detected": "COUNT"
+                    },
+                    "quicksight_target_mapping": {
+                      "field_id_quicksight": "m_unknown",
+                      "default_aggregation_tag": "COUNT",
+                      "calculated_expression_syntax": null
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "visual_id": "K6E165B76E440FAA2E4F7A3BC795672EC",
+              "title": "AVG tiempo cierre caso",
+              "visual_type": "TABLE",
+              "dataset_id": "FD665749D14E16ADDDF48BA15EED1EF6",
+              "page_name": "Tiempo y evaluacion",
+              "top": 150,
+              "left": 468,
+              "width": 215,
+              "height": 90,
+              "x_axis": [],
+              "y_axis": [
+                {
+                  "field_id": "FE8530F93648D6ADA9E314A41096AAC1",
+                  "field_name": "AVG time cierre",
+                  "aggregation": null
+                }
+              ],
+              "color_by": [],
+              "filters": [
+                {
+                  "filter_type": "VISUAL_LEVEL_CUSTOM",
+                  "expression_raw": "({Doc Sales} = si) And ({Tiempos Minimos} = 0)"
+                }
+              ],
+              "additional_metadata": {},
+              "dimensions_used": [],
+              "measures_used": [
+                {
+                  "mstr_id": "FE8530F93648D6ADA9E314A41096AAC1",
+                  "visual_field_id": "FE8530F93648D6ADA9E314A41096AAC1",
+                  "commercial_name": "AVG time cierre",
+                  "data_type": "DECIMAL",
+                  "migration_blueprint": {
+                    "mstr_definition_type": "USER_DERIVED_METRIC",
+                    "mstr_dataset_parent_guid": "FD665749D14E16ADDDF48BA15EED1EF6",
+                    "source_database_origin": {
+                      "origin_table": "report_pqrs",
+                      "physical_column_source": "unknown",
+                      "is_calculated_field": true,
+                      "sql_function_detected": "COUNT"
+                    },
+                    "quicksight_target_mapping": {
+                      "field_id_quicksight": "m_unknown",
+                      "default_aggregation_tag": "COUNT",
+                      "calculated_expression_syntax": null
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "visual_id": "K00EF9422EE4A22AEABD635BF13CE5B17",
+              "title": "Monitoreo diario de interacciones calificadas",
+              "visual_type": "BAR_CHART",
+              "dataset_id": "FD665749D14E16ADDDF48BA15EED1EF6",
+              "page_name": "Tiempo y evaluacion",
+              "top": 418,
+              "left": 0,
+              "width": 899,
+              "height": 266,
+              "x_axis": [
+                {
+                  "field_id": "B497602A5C409E1FC2CBDEA8806DBB7E",
+                  "field_name": "userEvaluation",
+                  "aggregation": null
+                },
+                {
+                  "field_id": "328474F8244B55E5F87B3999A5EC3980",
+                  "field_name": "Fecha Dia 1",
+                  "aggregation": null
+                }
+              ],
+              "y_axis": [
+                {
+                  "field_id": "211E9DE42A4BFA7D991EADAC1DB721CB",
+                  "field_name": "Evaluaciones",
+                  "aggregation": null
+                }
+              ],
+              "color_by": [
+                {
+                  "field_id": "B497602A5C409E1FC2CBDEA8806DBB7E",
+                  "field_name": "userEvaluation",
+                  "aggregation": null
+                }
+              ],
+              "filters": [],
+              "additional_metadata": {},
+              "dimensions_used": [
+                {
+                  "mstr_id": "B497602A5C409E1FC2CBDEA8806DBB7E",
+                  "field_id": "B497602A5C409E1FC2CBDEA8806DBB7E",
+                  "commercial_name": "userEvaluation",
+                  "source_table": "report_pqrs",
+                  "physical_column": "userEvaluation",
+                  "data_type": "STRING",
+                  "axis": "ROW",
+                  "mstr_source_trace": {
+                    "json_path": "datap[0].maps.amps[?(@.aimp.atid=='B497602A5C409E1FC2CBDEA8806DBB7E')].afmps[0].col.cln"
+                  }
+                },
+                {
+                  "mstr_id": "328474F8244B55E5F87B3999A5EC3980",
+                  "field_id": "328474F8244B55E5F87B3999A5EC3980",
+                  "commercial_name": "Fecha Dia 1",
+                  "source_table": "report_pqrs",
+                  "physical_column": "Fecha Dia 1",
+                  "data_type": "STRING",
+                  "axis": "COLUMN",
+                  "mstr_source_trace": {
+                    "json_path": "datap[0].maps.amps[?(@.aimp.atid=='328474F8244B55E5F87B3999A5EC3980')].afmps[0].col.cln"
+                  }
+                }
+              ],
+              "measures_used": [
+                {
+                  "mstr_id": "211E9DE42A4BFA7D991EADAC1DB721CB",
+                  "visual_field_id": "211E9DE42A4BFA7D991EADAC1DB721CB",
+                  "commercial_name": "Evaluaciones",
+                  "data_type": "DECIMAL",
+                  "migration_blueprint": {
+                    "mstr_definition_type": "USER_DERIVED_METRIC",
+                    "mstr_dataset_parent_guid": "FD665749D14E16ADDDF48BA15EED1EF6",
+                    "source_database_origin": {
+                      "origin_table": "report_pqrs",
+                      "physical_column_source": "unknown",
+                      "is_calculated_field": true,
+                      "sql_function_detected": "COUNT"
+                    },
+                    "quicksight_target_mapping": {
+                      "field_id_quicksight": "m_unknown",
+                      "default_aggregation_tag": "COUNT",
+                      "calculated_expression_syntax": null
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "visual_id": "WE7FD7353460D43D9A0FE7829F7797A6B",
+              "title": "Indice de satisfacción",
+              "visual_type": "PIE_CHART",
+              "dataset_id": "FD665749D14E16ADDDF48BA15EED1EF6",
+              "page_name": "Tiempo y evaluacion",
+              "top": 418,
+              "left": 908,
+              "width": 596,
+              "height": 266,
+              "x_axis": [
+                {
+                  "field_id": "B497602A5C409E1FC2CBDEA8806DBB7E",
+                  "field_name": "userEvaluation",
+                  "aggregation": null
+                }
+              ],
+              "y_axis": [
+                {
+                  "field_id": "211E9DE42A4BFA7D991EADAC1DB721CB",
+                  "field_name": "Evaluaciones",
+                  "aggregation": null
+                }
+              ],
+              "color_by": [
+                {
+                  "field_id": "B497602A5C409E1FC2CBDEA8806DBB7E",
+                  "field_name": "userEvaluation",
+                  "aggregation": null
+                }
+              ],
+              "filters": [],
+              "additional_metadata": {},
+              "dimensions_used": [
+                {
+                  "mstr_id": "B497602A5C409E1FC2CBDEA8806DBB7E",
+                  "field_id": "B497602A5C409E1FC2CBDEA8806DBB7E",
+                  "commercial_name": "userEvaluation",
+                  "source_table": "report_pqrs",
+                  "physical_column": "userEvaluation",
+                  "data_type": "STRING",
+                  "axis": "ROW",
+                  "mstr_source_trace": {
+                    "json_path": "datap[0].maps.amps[?(@.aimp.atid=='B497602A5C409E1FC2CBDEA8806DBB7E')].afmps[0].col.cln"
+                  }
+                }
+              ],
+              "measures_used": [
+                {
+                  "mstr_id": "211E9DE42A4BFA7D991EADAC1DB721CB",
+                  "visual_field_id": "211E9DE42A4BFA7D991EADAC1DB721CB",
+                  "commercial_name": "Evaluaciones",
+                  "data_type": "DECIMAL",
+                  "migration_blueprint": {
+                    "mstr_definition_type": "USER_DERIVED_METRIC",
+                    "mstr_dataset_parent_guid": "FD665749D14E16ADDDF48BA15EED1EF6",
+                    "source_database_origin": {
+                      "origin_table": "report_pqrs",
+                      "physical_column_source": "unknown",
+                      "is_calculated_field": true,
+                      "sql_function_detected": "COUNT"
+                    },
+                    "quicksight_target_mapping": {
+                      "field_id_quicksight": "m_unknown",
+                      "default_aggregation_tag": "COUNT",
+                      "calculated_expression_syntax": null
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "visual_id": "WFCFE3F5835A74819A3885A63A3F6C238",
+              "title": "N° interacciones evaluadas",
+              "visual_type": "TABLE",
+              "dataset_id": "FD665749D14E16ADDDF48BA15EED1EF6",
+              "page_name": "Tiempo y evaluacion",
+              "top": 150,
+              "left": 241,
+              "width": 215,
+              "height": 90,
+              "x_axis": [],
+              "y_axis": [
+                {
+                  "field_id": "381298F3D14BA67A27BD949E38811D1D",
+                  "field_name": "N° interacciones",
+                  "aggregation": null
+                }
+              ],
+              "color_by": [],
+              "filters": [
+                {
+                  "filter_type": "VISUAL_LEVEL_CUSTOM",
+                  "expression_raw": "(Userevaluation = negative, positive)"
+                }
+              ],
+              "additional_metadata": {},
+              "dimensions_used": [],
+              "measures_used": [
+                {
+                  "mstr_id": "381298F3D14BA67A27BD949E38811D1D",
+                  "visual_field_id": "381298F3D14BA67A27BD949E38811D1D",
+                  "commercial_name": "N° interacciones",
+                  "data_type": "DECIMAL",
+                  "migration_blueprint": {
+                    "mstr_definition_type": "USER_DERIVED_METRIC",
+                    "mstr_dataset_parent_guid": "FD665749D14E16ADDDF48BA15EED1EF6",
+                    "source_database_origin": {
+                      "origin_table": "report_pqrs",
+                      "physical_column_source": "unknown",
+                      "is_calculated_field": true,
+                      "sql_function_detected": "COUNT"
+                    },
+                    "quicksight_target_mapping": {
+                      "field_id_quicksight": "m_unknown",
+                      "default_aggregation_tag": "COUNT",
+                      "calculated_expression_syntax": null
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "visual_id": "W97DEF105F4E141DCB570001035510ED8",
+              "title": "Promedio de duración de consulta para casos cerrados",
+              "visual_type": "LINE_CHART",
+              "dataset_id": "FD665749D14E16ADDDF48BA15EED1EF6",
+              "page_name": "Tiempo y evaluacion",
+              "top": 150,
+              "left": 1,
+              "width": 1496,
+              "height": 273,
+              "x_axis": [
+                {
+                  "field_id": "C1E492A5684818E1606ADC97AB8CDB04",
+                  "field_name": "area",
+                  "aggregation": null
+                },
+                {
+                  "field_id": "328474F8244B55E5F87B3999A5EC3980",
+                  "field_name": "Fecha Dia 1",
+                  "aggregation": null
+                }
+              ],
+              "y_axis": [
+                {
+                  "field_id": "FE8530F93648D6ADA9E314A41096AAC1",
+                  "field_name": "AVG time cierre",
+                  "aggregation": null
+                }
+              ],
+              "color_by": [
+                {
+                  "field_id": "C1E492A5684818E1606ADC97AB8CDB04",
+                  "field_name": "area",
+                  "aggregation": null
+                }
+              ],
+              "filters": [
+                {
+                  "filter_type": "VISUAL_LEVEL_CUSTOM",
+                  "expression_raw": "({Doc Sales} = si) And ({Tiempos Minimos} = 0)"
+                }
+              ],
+              "additional_metadata": {},
+              "dimensions_used": [
+                {
+                  "mstr_id": "C1E492A5684818E1606ADC97AB8CDB04",
+                  "field_id": "C1E492A5684818E1606ADC97AB8CDB04",
+                  "commercial_name": "area",
+                  "source_table": "report_pqrs",
+                  "physical_column": "area",
+                  "data_type": "STRING",
+                  "axis": "ROW",
+                  "mstr_source_trace": {
+                    "json_path": "datap[0].maps.amps[?(@.aimp.atid=='C1E492A5684818E1606ADC97AB8CDB04')].afmps[0].col.cln"
+                  }
+                },
+                {
+                  "mstr_id": "328474F8244B55E5F87B3999A5EC3980",
+                  "field_id": "328474F8244B55E5F87B3999A5EC3980",
+                  "commercial_name": "Fecha Dia 1",
+                  "source_table": "report_pqrs",
+                  "physical_column": "Fecha Dia 1",
+                  "data_type": "STRING",
+                  "axis": "COLUMN",
+                  "mstr_source_trace": {
+                    "json_path": "datap[0].maps.amps[?(@.aimp.atid=='328474F8244B55E5F87B3999A5EC3980')].afmps[0].col.cln"
+                  }
+                }
+              ],
+              "measures_used": [
+                {
+                  "mstr_id": "FE8530F93648D6ADA9E314A41096AAC1",
+                  "visual_field_id": "FE8530F93648D6ADA9E314A41096AAC1",
+                  "commercial_name": "AVG time cierre",
+                  "data_type": "DECIMAL",
+                  "migration_blueprint": {
+                    "mstr_definition_type": "USER_DERIVED_METRIC",
+                    "mstr_dataset_parent_guid": "FD665749D14E16ADDDF48BA15EED1EF6",
+                    "source_database_origin": {
+                      "origin_table": "report_pqrs",
+                      "physical_column_source": "unknown",
+                      "is_calculated_field": true,
+                      "sql_function_detected": "COUNT"
+                    },
+                    "quicksight_target_mapping": {
+                      "field_id_quicksight": "m_unknown",
+                      "default_aggregation_tag": "COUNT",
+                      "calculated_expression_syntax": null
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "visual_id": "WFB7204CB9997467C9A82FE044340DFF4",
+              "title": "Texto Estático",
+              "visual_type": "TEXT_BOX",
+              "text_content": "Text 2",
+              "top": 0,
+              "left": 426,
+              "width": 573,
+              "height": 27
+            },
+            {
+              "mstr_id": "C1E492A5684818E1606ADC97AB8CDB04",
+              "visual_id": "IGK8F43B84781451E4617777B81D4F74E26",
+              "title": "Area",
+              "visual_type": "FILTER_CONTROL",
+              "dataset_id": "FD665749D14E16ADDDF48BA15EED1EF6",
+              "source_table": "report_pqrs",
+              "physical_column": "area",
+              "data_type": "STRING",
+              "is_multi_select": true,
+              "top": 92,
+              "left": 926,
+              "width": 577,
+              "height": 38
+            },
+            {
+              "mstr_id": "328474F8244B55E5F87B3999A5EC3980",
+              "visual_id": "WC7F1956AFC174AD596585AA912E64BCD",
+              "title": "Fecha Dia 1",
+              "visual_type": "FILTER_CONTROL",
+              "dataset_id": "FD665749D14E16ADDDF48BA15EED1EF6",
+              "source_table": "report_pqrs",
+              "physical_column": "fecha_dia",
+              "data_type": "STRING",
+              "is_multi_select": true,
+              "top": 65,
+              "left": 926,
+              "width": 577,
+              "height": 45
+            },
+            {
+              "mstr_id": null,
+              "visual_id": "K55",
+              "title": "Selector1",
+              "visual_type": "FILTER_CONTROL",
+              "dataset_id": "FD665749D14E16ADDDF48BA15EED1EF6",
+              "source_table": "report_pqrs",
+              "physical_column": "unknown",
+              "data_type": "STRING",
+              "is_multi_select": false,
+              "top": 65,
+              "left": 648,
+              "width": 157,
+              "height": 60
+            }
+          ],
+          "Tipologias": [
+            {
+              "visual_id": "W83EBADA1582740099E2CC4BF4DB10B93",
+              "title": "Visualization 1",
+              "visual_type": "TABLE",
+              "dataset_id": "FD665749D14E16ADDDF48BA15EED1EF6",
+              "page_name": "Tipologias",
+              "top": 189,
+              "left": 16,
+              "width": 1480,
+              "height": 495,
+              "x_axis": [
+                {
+                  "field_id": "B6AA12E7F341C673109EC1882247C881",
+                  "field_name": "pqr_specific_topic_type",
+                  "aggregation": null
+                }
+              ],
+              "y_axis": [
+                {
+                  "field_id": "8EB3F0C1854B1D794ABE5DA040FA747D",
+                  "field_name": "Número de casos",
+                  "aggregation": null
+                }
+              ],
+              "color_by": [],
+              "filters": [
+                {
+                  "filter_type": "VISUAL_LEVEL_CUSTOM",
+                  "expression_raw": "({Doc Sales} = si)"
+                }
+              ],
+              "additional_metadata": {},
+              "dimensions_used": [
+                {
+                  "mstr_id": "B6AA12E7F341C673109EC1882247C881",
+                  "field_id": "B6AA12E7F341C673109EC1882247C881",
+                  "commercial_name": "pqr_specific_topic_type",
+                  "source_table": "report_pqrs",
+                  "physical_column": "pqr_specific_topic_type",
+                  "data_type": "STRING",
+                  "axis": "ROW",
+                  "mstr_source_trace": {
+                    "json_path": "datap[0].maps.amps[?(@.aimp.atid=='B6AA12E7F341C673109EC1882247C881')].afmps[0].col.cln"
+                  }
+                }
+              ],
+              "measures_used": [
+                {
+                  "mstr_id": "8EB3F0C1854B1D794ABE5DA040FA747D",
+                  "visual_field_id": "8EB3F0C1854B1D794ABE5DA040FA747D",
+                  "commercial_name": "Número de casos",
+                  "data_type": "DECIMAL",
+                  "migration_blueprint": {
+                    "mstr_definition_type": "USER_DERIVED_METRIC",
+                    "mstr_dataset_parent_guid": "FD665749D14E16ADDDF48BA15EED1EF6",
+                    "source_database_origin": {
+                      "origin_table": "report_pqrs",
+                      "physical_column_source": "unknown",
+                      "is_calculated_field": true,
+                      "sql_function_detected": "COUNT"
+                    },
+                    "quicksight_target_mapping": {
+                      "field_id_quicksight": "m_unknown",
+                      "default_aggregation_tag": "COUNT",
+                      "calculated_expression_syntax": null
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "visual_id": "WBF276523A5C4450EA7436293E92448E0",
+              "title": "N° Tipologias",
+              "visual_type": "TABLE",
+              "dataset_id": "FD665749D14E16ADDDF48BA15EED1EF6",
+              "page_name": "Tipologias",
+              "top": 150,
+              "left": 16,
+              "width": 479,
+              "height": 66,
+              "x_axis": [],
+              "y_axis": [
+                {
+                  "field_id": "D1AC122A954F2C25DC05ABBB8BA7C042",
+                  "field_name": "N° tipologias",
+                  "aggregation": null
+                }
+              ],
+              "color_by": [],
+              "filters": [
+                {
+                  "filter_type": "VISUAL_LEVEL_CUSTOM",
+                  "expression_raw": "({Doc Sales} = si)"
+                }
+              ],
+              "additional_metadata": {},
+              "dimensions_used": [],
+              "measures_used": [
+                {
+                  "mstr_id": "D1AC122A954F2C25DC05ABBB8BA7C042",
+                  "visual_field_id": "D1AC122A954F2C25DC05ABBB8BA7C042",
+                  "commercial_name": "N° tipologias",
+                  "data_type": "DECIMAL",
+                  "migration_blueprint": {
+                    "mstr_definition_type": "USER_DERIVED_METRIC",
+                    "mstr_dataset_parent_guid": "FD665749D14E16ADDDF48BA15EED1EF6",
+                    "source_database_origin": {
+                      "origin_table": "report_pqrs",
+                      "physical_column_source": "unknown",
+                      "is_calculated_field": true,
+                      "sql_function_detected": "COUNT"
+                    },
+                    "quicksight_target_mapping": {
+                      "field_id_quicksight": "m_unknown",
+                      "default_aggregation_tag": "COUNT",
+                      "calculated_expression_syntax": null
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "visual_id": "W6FB52A947A4B4F0DB678F01C5D36278C",
+              "title": "N° casos cerrados Salesforce",
+              "visual_type": "TABLE",
+              "dataset_id": "FD665749D14E16ADDDF48BA15EED1EF6",
+              "page_name": "Tipologias",
+              "top": 150,
+              "left": 517,
+              "width": 471,
+              "height": 66,
+              "x_axis": [],
+              "y_axis": [
+                {
+                  "field_id": "8EB3F0C1854B1D794ABE5DA040FA747D",
+                  "field_name": "Número de casos",
+                  "aggregation": null
+                }
+              ],
+              "color_by": [],
+              "filters": [
+                {
+                  "filter_type": "VISUAL_LEVEL_CUSTOM",
+                  "expression_raw": "({Doc Sales} = si)"
+                }
+              ],
+              "additional_metadata": {},
+              "dimensions_used": [],
+              "measures_used": [
+                {
+                  "mstr_id": "8EB3F0C1854B1D794ABE5DA040FA747D",
+                  "visual_field_id": "8EB3F0C1854B1D794ABE5DA040FA747D",
+                  "commercial_name": "Número de casos",
+                  "data_type": "DECIMAL",
+                  "migration_blueprint": {
+                    "mstr_definition_type": "USER_DERIVED_METRIC",
+                    "mstr_dataset_parent_guid": "FD665749D14E16ADDDF48BA15EED1EF6",
+                    "source_database_origin": {
+                      "origin_table": "report_pqrs",
+                      "physical_column_source": "unknown",
+                      "is_calculated_field": true,
+                      "sql_function_detected": "COUNT"
+                    },
+                    "quicksight_target_mapping": {
+                      "field_id_quicksight": "m_unknown",
+                      "default_aggregation_tag": "COUNT",
+                      "calculated_expression_syntax": null
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "visual_id": "W996BF3AFC03B4628960CD99BB1CF8657",
+              "title": "N° casos consultados en el agente",
+              "visual_type": "TABLE",
+              "dataset_id": "FD665749D14E16ADDDF48BA15EED1EF6",
+              "page_name": "Tipologias",
+              "top": 150,
+              "left": 1007,
+              "width": 488,
+              "height": 66,
+              "x_axis": [],
+              "y_axis": [
+                {
+                  "field_id": "8EB3F0C1854B1D794ABE5DA040FA747D",
+                  "field_name": "Número de casos",
+                  "aggregation": null
+                }
+              ],
+              "color_by": [],
+              "filters": [],
+              "additional_metadata": {},
+              "dimensions_used": [],
+              "measures_used": [
+                {
+                  "mstr_id": "8EB3F0C1854B1D794ABE5DA040FA747D",
+                  "visual_field_id": "8EB3F0C1854B1D794ABE5DA040FA747D",
+                  "commercial_name": "Número de casos",
+                  "data_type": "DECIMAL",
+                  "migration_blueprint": {
+                    "mstr_definition_type": "USER_DERIVED_METRIC",
+                    "mstr_dataset_parent_guid": "FD665749D14E16ADDDF48BA15EED1EF6",
+                    "source_database_origin": {
+                      "origin_table": "report_pqrs",
+                      "physical_column_source": "unknown",
+                      "is_calculated_field": true,
+                      "sql_function_detected": "COUNT"
+                    },
+                    "quicksight_target_mapping": {
+                      "field_id_quicksight": "m_unknown",
+                      "default_aggregation_tag": "COUNT",
+                      "calculated_expression_syntax": null
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "visual_id": "IGKF0E84A119E417697C4D60A8B416CBA0E",
+              "title": "Texto Estático",
+              "visual_type": "TEXT_BOX",
+              "text_content": "Text 2 copy",
+              "top": 0,
+              "left": 426,
+              "width": 575,
+              "height": 28
+            },
+            {
+              "mstr_id": "C1E492A5684818E1606ADC97AB8CDB04",
+              "visual_id": "IGKB617370E47431D27559E04BF2CA113D9",
+              "title": "Area",
+              "visual_type": "FILTER_CONTROL",
+              "dataset_id": "FD665749D14E16ADDDF48BA15EED1EF6",
+              "source_table": "report_pqrs",
+              "physical_column": "area",
+              "data_type": "STRING",
+              "is_multi_select": true,
+              "top": 65,
+              "left": 796,
+              "width": 700,
+              "height": 46
+            },
+            {
+              "mstr_id": "328474F8244B55E5F87B3999A5EC3980",
+              "visual_id": "IGKCF1785E22549500E7E2F2FABAE710FAB",
+              "title": "Fecha Dia 1",
+              "visual_type": "FILTER_CONTROL",
+              "dataset_id": "FD665749D14E16ADDDF48BA15EED1EF6",
+              "source_table": "report_pqrs",
+              "physical_column": "fecha_dia",
+              "data_type": "STRING",
+              "is_multi_select": true,
+              "top": 65,
+              "left": 153,
+              "width": 802,
+              "height": 42
+            },
+            {
+              "mstr_id": null,
+              "visual_id": "K55",
+              "title": "Selector1",
+              "visual_type": "FILTER_CONTROL",
+              "dataset_id": "FD665749D14E16ADDDF48BA15EED1EF6",
+              "source_table": "report_pqrs",
+              "physical_column": "unknown",
+              "data_type": "STRING",
+              "is_multi_select": false,
+              "top": 65,
+              "left": 648,
+              "width": 157,
+              "height": 60
+            }
+          ],
+          "NTT": [
+            {
+              "visual_id": "KD3C7CE56D84521D0BE4851B83BFCF198",
+              "title": "N° casos consultados en el agente",
+              "visual_type": "TABLE",
+              "dataset_id": "FD665749D14E16ADDDF48BA15EED1EF6",
+              "page_name": "NTT",
+              "top": 150,
+              "left": 788,
+              "width": 336,
+              "height": 57,
+              "x_axis": [],
+              "y_axis": [
+                {
+                  "field_id": "8EB3F0C1854B1D794ABE5DA040FA747D",
+                  "field_name": "Número de casos",
+                  "aggregation": null
+                }
+              ],
+              "color_by": [],
+              "filters": [
+                {
+                  "filter_type": "VISUAL_LEVEL_CUSTOM",
+                  "expression_raw": "(Area = Calidad, Tutelas)"
+                }
+              ],
+              "additional_metadata": {},
+              "dimensions_used": [],
+              "measures_used": [
+                {
+                  "mstr_id": "8EB3F0C1854B1D794ABE5DA040FA747D",
+                  "visual_field_id": "8EB3F0C1854B1D794ABE5DA040FA747D",
+                  "commercial_name": "Número de casos",
+                  "data_type": "DECIMAL",
+                  "migration_blueprint": {
+                    "mstr_definition_type": "USER_DERIVED_METRIC",
+                    "mstr_dataset_parent_guid": "FD665749D14E16ADDDF48BA15EED1EF6",
+                    "source_database_origin": {
+                      "origin_table": "report_pqrs",
+                      "physical_column_source": "unknown",
+                      "is_calculated_field": true,
+                      "sql_function_detected": "COUNT"
+                    },
+                    "quicksight_target_mapping": {
+                      "field_id_quicksight": "m_unknown",
+                      "default_aggregation_tag": "COUNT",
+                      "calculated_expression_syntax": null
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "visual_id": "W64C077049FDB4DBCAAF1E1EEA32863A8",
+              "title": "Historial de casos consultados",
+              "visual_type": "BAR_CHART",
+              "dataset_id": "FD665749D14E16ADDDF48BA15EED1EF6",
+              "page_name": "NTT",
+              "top": 477,
+              "left": 12,
+              "width": 1480,
+              "height": 207,
+              "x_axis": [
+                {
+                  "field_id": "328474F8244B55E5F87B3999A5EC3980",
+                  "field_name": "Fecha Dia 1",
+                  "aggregation": null
+                }
+              ],
+              "y_axis": [
+                {
+                  "field_id": "8EB3F0C1854B1D794ABE5DA040FA747D",
+                  "field_name": "Número de casos",
+                  "aggregation": null
+                },
+                {
+                  "field_id": "17FA26CD0F457844A4D23A9DA21C524B",
+                  "field_name": "N° casos consultados y cerrados en salesforce",
+                  "aggregation": null
+                }
+              ],
+              "color_by": [],
+              "filters": [
+                {
+                  "filter_type": "VISUAL_LEVEL_CUSTOM",
+                  "expression_raw": "(Area = Calidad, Tutelas)"
+                }
+              ],
+              "additional_metadata": {},
+              "dimensions_used": [
+                {
+                  "mstr_id": "328474F8244B55E5F87B3999A5EC3980",
+                  "field_id": "328474F8244B55E5F87B3999A5EC3980",
+                  "commercial_name": "Fecha Dia 1",
+                  "source_table": "report_pqrs",
+                  "physical_column": "Fecha Dia 1",
+                  "data_type": "STRING",
+                  "axis": "COLUMN",
+                  "mstr_source_trace": {
+                    "json_path": "datap[0].maps.amps[?(@.aimp.atid=='328474F8244B55E5F87B3999A5EC3980')].afmps[0].col.cln"
+                  }
+                }
+              ],
+              "measures_used": [
+                {
+                  "mstr_id": "8EB3F0C1854B1D794ABE5DA040FA747D",
+                  "visual_field_id": "8EB3F0C1854B1D794ABE5DA040FA747D",
+                  "commercial_name": "Número de casos",
+                  "data_type": "DECIMAL",
+                  "migration_blueprint": {
+                    "mstr_definition_type": "USER_DERIVED_METRIC",
+                    "mstr_dataset_parent_guid": "FD665749D14E16ADDDF48BA15EED1EF6",
+                    "source_database_origin": {
+                      "origin_table": "report_pqrs",
+                      "physical_column_source": "unknown",
+                      "is_calculated_field": true,
+                      "sql_function_detected": "COUNT"
+                    },
+                    "quicksight_target_mapping": {
+                      "field_id_quicksight": "m_unknown",
+                      "default_aggregation_tag": "COUNT",
+                      "calculated_expression_syntax": null
+                    }
+                  }
+                },
+                {
+                  "mstr_id": "17FA26CD0F457844A4D23A9DA21C524B",
+                  "visual_field_id": "17FA26CD0F457844A4D23A9DA21C524B",
+                  "commercial_name": "N° casos consultados y cerrados en salesforce",
+                  "data_type": "DECIMAL",
+                  "migration_blueprint": {
+                    "mstr_definition_type": "USER_DERIVED_METRIC",
+                    "mstr_dataset_parent_guid": "FD665749D14E16ADDDF48BA15EED1EF6",
+                    "source_database_origin": {
+                      "origin_table": "report_pqrs",
+                      "physical_column_source": "unknown",
+                      "is_calculated_field": true,
+                      "sql_function_detected": "COUNT"
+                    },
+                    "quicksight_target_mapping": {
+                      "field_id_quicksight": "m_unknown",
+                      "default_aggregation_tag": "COUNT",
+                      "calculated_expression_syntax": null
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "visual_id": "WC3EE226A86C6400593EAE13FBDF642BB",
+              "title": "N° de personas",
+              "visual_type": "TABLE",
+              "dataset_id": "FD665749D14E16ADDDF48BA15EED1EF6",
+              "page_name": "NTT",
+              "top": 150,
+              "left": 1142,
+              "width": 350,
+              "height": 57,
+              "x_axis": [],
+              "y_axis": [
+                {
+                  "field_id": "1DE99118024377B5675AAA82C4BE47A0",
+                  "field_name": "N° personas",
+                  "aggregation": null
+                }
+              ],
+              "color_by": [],
+              "filters": [
+                {
+                  "filter_type": "VISUAL_LEVEL_CUSTOM",
+                  "expression_raw": "(Area = Calidad, Tutelas)"
+                }
+              ],
+              "additional_metadata": {},
+              "dimensions_used": [],
+              "measures_used": [
+                {
+                  "mstr_id": "1DE99118024377B5675AAA82C4BE47A0",
+                  "visual_field_id": "1DE99118024377B5675AAA82C4BE47A0",
+                  "commercial_name": "N° personas",
+                  "data_type": "DECIMAL",
+                  "migration_blueprint": {
+                    "mstr_definition_type": "USER_DERIVED_METRIC",
+                    "mstr_dataset_parent_guid": "FD665749D14E16ADDDF48BA15EED1EF6",
+                    "source_database_origin": {
+                      "origin_table": "report_pqrs",
+                      "physical_column_source": "unknown",
+                      "is_calculated_field": true,
+                      "sql_function_detected": "COUNT"
+                    },
+                    "quicksight_target_mapping": {
+                      "field_id_quicksight": "m_unknown",
+                      "default_aggregation_tag": "COUNT",
+                      "calculated_expression_syntax": null
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "visual_id": "WF47A1DA81A5D4B5296A10D04F272FBD6",
+              "title": "Casos consultados en el agente",
+              "visual_type": "TABLE",
+              "dataset_id": "FD665749D14E16ADDDF48BA15EED1EF6",
+              "page_name": "NTT",
+              "top": 150,
+              "left": 5,
+              "width": 1486,
+              "height": 309,
+              "x_axis": [
+                {
+                  "field_id": "4219652BDD43B691FE5F958782AC8458",
+                  "field_name": "nombre",
+                  "aggregation": null
+                }
+              ],
+              "y_axis": [
+                {
+                  "field_id": "8EB3F0C1854B1D794ABE5DA040FA747D",
+                  "field_name": "Número de casos",
+                  "aggregation": null
+                },
+                {
+                  "field_id": "17FA26CD0F457844A4D23A9DA21C524B",
+                  "field_name": "N° casos consultados y cerrados en salesforce",
+                  "aggregation": null
+                },
+                {
+                  "field_id": "2A384AD242451541E53A6FAFA8CC7272",
+                  "field_name": "Porcentaje de efectividad",
+                  "aggregation": null
+                }
+              ],
+              "color_by": [],
+              "filters": [
+                {
+                  "filter_type": "VISUAL_LEVEL_CUSTOM",
+                  "expression_raw": "(Area = Calidad, Tutelas)"
+                }
+              ],
+              "additional_metadata": {},
+              "dimensions_used": [
+                {
+                  "mstr_id": "4219652BDD43B691FE5F958782AC8458",
+                  "field_id": "4219652BDD43B691FE5F958782AC8458",
+                  "commercial_name": "nombre",
+                  "source_table": "report_pqrs",
+                  "physical_column": "nombre",
+                  "data_type": "STRING",
+                  "axis": "ROW",
+                  "mstr_source_trace": {
+                    "json_path": "datap[0].maps.amps[?(@.aimp.atid=='4219652BDD43B691FE5F958782AC8458')].afmps[0].col.cln"
+                  }
+                }
+              ],
+              "measures_used": [
+                {
+                  "mstr_id": "8EB3F0C1854B1D794ABE5DA040FA747D",
+                  "visual_field_id": "8EB3F0C1854B1D794ABE5DA040FA747D",
+                  "commercial_name": "Número de casos",
+                  "data_type": "DECIMAL",
+                  "migration_blueprint": {
+                    "mstr_definition_type": "USER_DERIVED_METRIC",
+                    "mstr_dataset_parent_guid": "FD665749D14E16ADDDF48BA15EED1EF6",
+                    "source_database_origin": {
+                      "origin_table": "report_pqrs",
+                      "physical_column_source": "unknown",
+                      "is_calculated_field": true,
+                      "sql_function_detected": "COUNT"
+                    },
+                    "quicksight_target_mapping": {
+                      "field_id_quicksight": "m_unknown",
+                      "default_aggregation_tag": "COUNT",
+                      "calculated_expression_syntax": null
+                    }
+                  }
+                },
+                {
+                  "mstr_id": "17FA26CD0F457844A4D23A9DA21C524B",
+                  "visual_field_id": "17FA26CD0F457844A4D23A9DA21C524B",
+                  "commercial_name": "N° casos consultados y cerrados en salesforce",
+                  "data_type": "DECIMAL",
+                  "migration_blueprint": {
+                    "mstr_definition_type": "USER_DERIVED_METRIC",
+                    "mstr_dataset_parent_guid": "FD665749D14E16ADDDF48BA15EED1EF6",
+                    "source_database_origin": {
+                      "origin_table": "report_pqrs",
+                      "physical_column_source": "unknown",
+                      "is_calculated_field": true,
+                      "sql_function_detected": "COUNT"
+                    },
+                    "quicksight_target_mapping": {
+                      "field_id_quicksight": "m_unknown",
+                      "default_aggregation_tag": "COUNT",
+                      "calculated_expression_syntax": null
+                    }
+                  }
+                },
+                {
+                  "mstr_id": "2A384AD242451541E53A6FAFA8CC7272",
+                  "visual_field_id": "2A384AD242451541E53A6FAFA8CC7272",
+                  "commercial_name": "Porcentaje de efectividad",
+                  "data_type": "DECIMAL",
+                  "migration_blueprint": {
+                    "mstr_definition_type": "USER_DERIVED_METRIC",
+                    "mstr_dataset_parent_guid": "FD665749D14E16ADDDF48BA15EED1EF6",
+                    "source_database_origin": {
+                      "origin_table": "report_pqrs",
+                      "physical_column_source": "unknown",
+                      "is_calculated_field": true,
+                      "sql_function_detected": "COUNT"
+                    },
+                    "quicksight_target_mapping": {
+                      "field_id_quicksight": "m_unknown",
+                      "default_aggregation_tag": "COUNT",
+                      "calculated_expression_syntax": null
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "visual_id": "IGK734FC7E4CA453C15D4B4398F2AFD9D47",
+              "title": "Texto Estático",
+              "visual_type": "TEXT_BOX",
+              "text_content": "Text 2 copy",
+              "top": 0,
+              "left": 426,
+              "width": 575,
+              "height": 28
+            },
+            {
+              "visual_id": "W6C21E3D8DA67498BA69C033B3B31D184",
+              "title": "Texto Estático",
+              "visual_type": "TEXT_BOX",
+              "text_content": "Text 6",
+              "top": 426,
+              "left": 165,
+              "width": 671,
+              "height": 24
+            },
+            {
+              "mstr_id": "328474F8244B55E5F87B3999A5EC3980",
+              "visual_id": "IGK8331F147E3489C1941546E943EA1077F",
+              "title": "Fecha Dia 1",
+              "visual_type": "FILTER_CONTROL",
+              "dataset_id": "FD665749D14E16ADDDF48BA15EED1EF6",
+              "source_table": "report_pqrs",
+              "physical_column": "fecha_dia",
+              "data_type": "STRING",
+              "is_multi_select": true,
+              "top": 65,
+              "left": 153,
+              "width": 802,
+              "height": 42
+            },
+            {
+              "mstr_id": "4219652BDD43B691FE5F958782AC8458",
+              "visual_id": "W3D0D4DED118440D58B1ED971F4FEC434",
+              "title": "Nombre",
+              "visual_type": "FILTER_CONTROL",
+              "dataset_id": "FD665749D14E16ADDDF48BA15EED1EF6",
+              "source_table": "report_pqrs",
+              "physical_column": "nombre",
+              "data_type": "STRING",
+              "is_multi_select": true,
+              "top": 428,
+              "left": 945,
+              "width": 479,
+              "height": 40
+            },
+            {
+              "mstr_id": null,
+              "visual_id": "K55",
+              "title": "Selector1",
+              "visual_type": "FILTER_CONTROL",
+              "dataset_id": "FD665749D14E16ADDDF48BA15EED1EF6",
+              "source_table": "report_pqrs",
+              "physical_column": "unknown",
+              "data_type": "STRING",
+              "is_multi_select": false,
+              "top": 65,
+              "left": 648,
+              "width": 157,
+              "height": 60
+            }
+          ],
+          "Unknown Page": [
+            {
+              "visual_id": "K51",
+              "title": "[REQUIRES RE-EXPORT] ",
+              "visual_type": "TABLE",
+              "dataset_id": null,
+              "page_name": "Unknown Page",
+              "top": 150,
+              "left": 144,
+              "width": 457,
+              "height": 96,
+              "x_axis": [],
+              "y_axis": [],
+              "color_by": [],
+              "filters": [],
+              "additional_metadata": {},
+              "dimensions_used": [],
+              "measures_used": []
+            },
+            {
+              "visual_id": "K48",
+              "title": "[REQUIRES RE-EXPORT] ",
+              "visual_type": "TABLE",
+              "dataset_id": null,
+              "page_name": "Unknown Page",
+              "top": 168,
+              "left": 144,
+              "width": 457,
+              "height": 96,
+              "x_axis": [],
+              "y_axis": [],
+              "color_by": [],
+              "filters": [],
+              "additional_metadata": {},
+              "dimensions_used": [],
+              "measures_used": []
+            },
+            {
+              "mstr_id": null,
+              "visual_id": "K55",
+              "title": "Selector1",
+              "visual_type": "FILTER_CONTROL",
+              "dataset_id": "FD665749D14E16ADDDF48BA15EED1EF6",
+              "source_table": "report_pqrs",
+              "physical_column": "unknown",
+              "data_type": "STRING",
+              "is_multi_select": false,
+              "top": 65,
+              "left": 648,
+              "width": 157,
+              "height": 60
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

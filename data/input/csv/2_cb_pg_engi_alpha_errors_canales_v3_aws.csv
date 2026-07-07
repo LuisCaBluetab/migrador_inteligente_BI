@@ -1,0 +1,1059 @@
+application_unit_id|object_name|user_local_id_format_type|user_status_type|record_update_type|count|estado_usuario|gf_cutoff_date
+CBTQ|t_cbtq_user_err|||DELETED|7|Pending activation otp sending pending authorization|2026-02-26
+CBTQ|t_cbtq_user_err|||DELETED|2|Pending activation otp sending pending authorization|2026-02-19
+CBTQ|t_cbtq_prof_auth_attributes_err|||DELETED|7|Pending activation otp sending pending authorization|2026-02-26
+CBTQ|t_cbtq_cust_user_profile_err|||UPDATED|5|Pending activation otp sending pending authorization|2026-02-26
+CBTQ|t_cbtq_cust_user_prof_device_err|USER1|AC1|DELETED|78|AC1 Active|2026-02-19
+CBTQ|t_cbtq_cust_user_profile_err|||DELETED|7|Pending activation otp sending pending authorization|2026-02-26
+CBTQ|t_cbtq_cust_user_prof_device_err|USER1|CA1|DELETED|1|CA1 Cancelled|2026-02-19
+CBTQ|t_cbtq_cust_user_profile_err|USER2|AC1|UPDATED|34|AC1 Active|2026-02-26
+CBTQ|t_cbtq_cust_user_profile_err|||UPDATED|3|Pending activation otp sending pending authorization|2026-02-19
+CBTQ|t_cbtq_cust_user_profile_err|USER2|APA|UPDATED|2|APA Active pending activation|2026-02-26
+CBTQ|t_cbtq_cust_user_profile_err|||DELETED|2|Pending activation otp sending pending authorization|2026-02-19
+CBTQ|t_cbtq_cust_usr_prof_channel_err|||DELETED|49|Pending activation otp sending pending authorization|2026-02-26
+CBTQ|t_cbtq_cust_user_prof_device_err|||DELETED|16|Pending activation otp sending pending authorization|2026-02-26
+CBTQ|t_cbtq_cust_user_prof_device_err|USER1|AC1|DELETED|93|AC1 Active|2026-02-26
+CBTQ|t_cbtq_cust_user_prof_device_err|USER1|CA1|DELETED|1|CA1 Cancelled|2026-02-26
+CBTQ|t_cbtq_cust_user_profile_err|USER2|AC1|UPDATED|36|AC1 Active|2026-02-19
+CBTQ|t_cbtq_prof_auth_attributes_err|USER2|AC1|UPDATED|1|AC1 Active|2026-02-19
+CBTQ|t_cbtq_prof_auth_attributes_err|||DELETED|2|Pending activation otp sending pending authorization|2026-02-19
+CBTQ|t_cbtq_coexistence_user_err|||DELETED|2|Pending activation otp sending pending authorization|2026-02-19
+CBTQ|t_cbtq_cust_usr_prof_channel_err|||DELETED|14|Pending activation otp sending pending authorization|2026-02-19
+CBTQ|t_cbtq_prof_auth_attributes_err|||UPDATED|2|Pending activation otp sending pending authorization|2025-12-28
+CBTQ|t_cbtq_cust_user_profile_err|USER1|DEX|UPDATED|41253|DEX Deleted logical|2025-12-28
+CBTQ|t_cbtq_cust_user_prof_device_err|USER1|AC1|DELETED|1|AC1 Active|2026-03-16
+CBTQ|t_cbtq_cust_user_profile_err|USER2|AC1|UPDATED|466315|AC1 Active|2025-12-28
+CBTQ|t_cbtq_cust_user_profile_err|USER2|AC1|UPDATED|43|AC1 Active|2026-03-16
+CBTQ|t_cbtq_cust_user_profile_err|USER1|IBH|UPDATED|23|IBH Inactive blocked by helpdesk|2025-12-28
+CBTQ|t_cbtq_cust_user_profile_err|||UPDATED|6|Pending activation otp sending pending authorization|2026-03-16
+CBTQ|t_cbtq_cust_user_profile_err|USER1|BLD|UPDATED|1045|BLD Blocked|2025-12-28
+CBTQ|t_cbtq_prof_auth_attributes_err|||UPDATED|1|Pending activation otp sending pending authorization|2026-03-16
+CBTQ|t_cbtq_prof_auth_attributes_err|USER2|AC1|UPDATED|1|AC1 Active|2026-03-16
+CBTQ|t_cbtq_cust_user_profile_err|||UPDATED|1226|Pending activation otp sending pending authorization|2025-12-28
+CBTQ|t_cbtq_cust_user_profile_err|USER1|IBD|UPDATED|647|IBD Inactive blocked|2025-12-28
+CBTQ|t_cbtq_cust_user_profile_err|USER1|CA1|UPDATED|24195|CA1 Cancelled|2025-12-28
+CBTQ|t_cbtq_cust_user_profile_err|USER1|PEV|UPDATED|80|PEV Pending validation|2025-12-28
+CBTQ|t_cbtq_cust_user_profile_err|USER1|GEP|UPDATED|2|GEP Generated password|2025-12-28
+CBTQ|t_cbtq_cust_user_profile_err|USER1|IC1|UPDATED|22520|IC1 Inactive cancelled|2025-12-28
+CBTQ|t_cbtq_cust_user_profile_err|||INSERTED|310|Pending activation otp sending pending authorization|2025-12-28
+CBTQ|t_cbtq_cust_user_profile_err|USER1|IPA|UPDATED|20492|IPA Inactive pending activation|2025-12-28
+CBTQ|t_cbtq_cust_user_profile_err|USER1|IBX|UPDATED|9839|IBX Inactive deleted logical|2025-12-28
+CBTQ|t_cbtq_cust_user_profile_err|USER2|BLD|UPDATED|96|BLD Blocked|2025-12-28
+CBTQ|t_cbtq_cust_user_profile_err|USER1|BLH|UPDATED|175|BLH Active blocked by helpdesk|2025-12-28
+CBTQ|t_cbtq_cust_user_profile_err|USER1|ABL|UPDATED|2896|ABL Active blocked|2025-12-28
+CBTQ|t_cbtq_cust_user_profile_err|USER1|PAC|UPDATED|16|PAC Pending activation cancelled|2025-12-28
+CBTQ|t_cbtq_cust_user_profile_err|USER1|IPG|UPDATED|4|IPG Inactive generated password|2025-12-28
+CBTQ|t_cbtq_cust_user_profile_err|USER1|CAN|UPDATED|67164|CAN Cancelled by business|2025-12-28
+CBTQ|t_cbtq_cust_user_profile_err|||DELETED|4|Pending activation otp sending pending authorization|2025-12-28
+CBTQ|t_cbtq_cust_user_profile_err|USER1|PEA|UPDATED|4337|PEA Pending activation|2025-12-28
+CBTQ|t_cbtq_cust_user_profile_err|USER1|AC1|UPDATED|80516|AC1 Active|2025-12-28
+CBTQ|t_cbtq_cust_user_profile_err|USER1|PEI|UPDATED|67|PEI Pending information|2025-12-28
+CBTQ|t_cbtq_cust_user_profile_err|USER1|IA1|UPDATED|79980|IA1 Inactive active|2025-12-28
+CBTQ|t_cbtq_cust_user_profile_err|USER2|APA|UPDATED|4|APA Active pending activation|2025-12-28
+CBTQ|t_cbtq_cust_user_profile_err|USER2|AC1|INSERTED|86|AC1 Active|2025-12-28
+CBTQ|t_cbtq_user_err|||UPDATED|2|Pending activation otp sending pending authorization|2025-12-28
+CBTQ|t_cbtq_cust_user_prof_device_err|USER1|AC1|DELETED|11|AC1 Active|2025-12-28
+CBTQ|t_cbtq_coexistence_user_err|||DELETED|101|Pending activation otp sending pending authorization|2026-03-14
+CBTQ|t_cbtq_user_err|||DELETED|101|Pending activation otp sending pending authorization|2026-03-14
+CBTQ|t_cbtq_cust_user_profile_err|USER2|AC1|UPDATED|46|AC1 Active|2026-03-14
+CBTQ|t_cbtq_cust_user_profile_err|||UPDATED|6|Pending activation otp sending pending authorization|2026-03-14
+CBTQ|t_cbtq_cust_user_profile_err|||DELETED|101|Pending activation otp sending pending authorization|2026-03-14
+CBTQ|t_cbtq_cust_user_prof_device_err|USER1|AC1|DELETED|1|AC1 Active|2026-03-14
+CBTQ|t_cbtq_cust_usr_prof_channel_err|||DELETED|707|Pending activation otp sending pending authorization|2026-03-14
+CBTQ|t_cbtq_prof_auth_attributes_err|||DELETED|101|Pending activation otp sending pending authorization|2026-03-14
+CBTQ|t_cbtq_cust_user_prof_device_err|USER1|AC1|DELETED|16|AC1 Active|2026-02-15
+CBTQ|t_cbtq_cust_user_prof_device_err|USER1|AC1|DELETED|69|AC1 Active|2026-01-06
+CBTQ|t_cbtq_coexistence_user_err|||DELETED|2|Pending activation otp sending pending authorization|2026-02-09
+CBTQ|t_cbtq_cust_user_profile_err|USER1|CA1|UPDATED|6|CA1 Cancelled|2025-12-18
+CBTQ|t_cbtq_cust_user_prof_device_err|||DELETED|7|Pending activation otp sending pending authorization|2026-02-16
+CBTQ|t_cbtq_cust_user_profile_err|||UPDATED|1|Pending activation otp sending pending authorization|2026-02-15
+CBTQ|t_cbtq_cust_user_prof_device_err|||DELETED|1|Pending activation otp sending pending authorization|2026-01-06
+CBTQ|t_cbtq_coexistence_user_err|||DELETED|792|Pending activation otp sending pending authorization|2026-01-06
+CBTQ|t_cbtq_coexistence_user_err|||UPDATED|1|Pending activation otp sending pending authorization|2026-02-09
+CBTQ|t_cbtq_cust_usr_prof_channel_err|||DELETED|14|Pending activation otp sending pending authorization|2026-02-09
+CBTQ|t_cbtq_cust_usr_prof_channel_err|||INSERTED|6|Pending activation otp sending pending authorization|2026-02-09
+CBTQ|t_cbtq_cust_usr_prof_channel_err|||UPDATED|1|Pending activation otp sending pending authorization|2026-02-09
+CBTQ|t_cbtq_cust_user_profile_err|||UPDATED|284|Pending activation otp sending pending authorization|2026-02-09
+CBTQ|t_cbtq_cust_user_profile_err|||DELETED|284|Pending activation otp sending pending authorization|2026-02-09
+CBTQ|t_cbtq_cust_user_profile_err|USER2|APA|UPDATED|2|APA Active pending activation|2026-02-09
+CBTQ|t_cbtq_cust_user_profile_err|USER2|AC1|UPDATED|35|AC1 Active|2026-02-09
+CBTQ|t_cbtq_user_err|||DELETED|284|Pending activation otp sending pending authorization|2026-02-09
+CBTQ|t_cbtq_user_err|||UPDATED|283|Pending activation otp sending pending authorization|2026-02-09
+CBTQ|t_cbtq_prof_auth_attributes_err|||UPDATED|283|Pending activation otp sending pending authorization|2026-02-09
+CBTQ|t_cbtq_prof_auth_attributes_err|USER2|AC1|UPDATED|1|AC1 Active|2026-02-09
+CBTQ|t_cbtq_prof_auth_attributes_err|||DELETED|284|Pending activation otp sending pending authorization|2026-02-09
+CBTQ|t_cbtq_cust_user_prof_device_err|USER1|AC1|DELETED|126|AC1 Active|2026-02-09
+CBTQ|t_cbtq_cust_user_prof_device_err|USER1|DEX|DELETED|2|DEX Deleted logical|2026-02-09
+CBTQ|t_cbtq_cust_user_prof_device_err|||DELETED|7|Pending activation otp sending pending authorization|2026-02-09
+CBTQ|t_cbtq_cust_user_prof_device_err|USER1|BLD|DELETED|3|BLD Blocked|2026-02-09
+CBTQ|t_cbtq_cust_user_profile_err|USER1|BLD|UPDATED|138|BLD Blocked|2025-12-18
+CBTQ|t_cbtq_cust_user_profile_err|USER2|BLD|UPDATED|47|BLD Blocked|2025-12-18
+CBTQ|t_cbtq_cust_user_profile_err|USER2|AC1|UPDATED|34|AC1 Active|2026-02-15
+CBTQ|t_cbtq_cust_user_prof_device_err|USER1|AC1|DELETED|86|AC1 Active|2026-02-16
+CBTQ|t_cbtq_cust_user_profile_err|USER2|APA|UPDATED|1|APA Active pending activation|2026-02-15
+CBTQ|t_cbtq_cust_user_profile_err|USER1|BLD|UPDATED|2|BLD Blocked|2026-01-06
+CBTQ|t_cbtq_user_err|USER2|AC1|INSERTED|1|AC1 Active|2025-12-22
+CBTQ|t_cbtq_cust_user_prof_device_err|USER1|PEA|INSERTED|1|PEA Pending activation|2026-02-16
+CBTQ|t_cbtq_cust_user_profile_err|USER1|PEV|UPDATED|1|PEV Pending validation|2026-01-06
+CBTQ|t_cbtq_cust_user_profile_err|||DELETED|257|Pending activation otp sending pending authorization|2025-12-18
+CBTQ|t_cbtq_cust_user_profile_err|USER1|PEA|UPDATED|41|PEA Pending activation|2025-12-18
+CBTQ|t_cbtq_cust_user_profile_err|USER1|BLH|UPDATED|2|BLH Active blocked by helpdesk|2025-12-18
+CBTQ|t_cbtq_cust_user_profile_err|USER1|DEX|UPDATED|1|DEX Deleted logical|2025-12-18
+CBTQ|t_cbtq_cust_user_profile_err|USER1|IA1|UPDATED|19|IA1 Inactive active|2025-12-18
+CBTQ|t_cbtq_cust_user_profile_err|USER1|IPA|UPDATED|2|IPA Inactive pending activation|2025-12-18
+CBTQ|t_cbtq_cust_user_profile_err|USER1|IBX|UPDATED|1|IBX Inactive deleted logical|2025-12-18
+CBTQ|t_cbtq_cust_user_profile_err|USER2|APA|UPDATED|4|APA Active pending activation|2025-12-18
+CBTQ|t_cbtq_cust_user_profile_err|||UPDATED|1509|Pending activation otp sending pending authorization|2025-12-18
+CBTQ|t_cbtq_cust_user_profile_err|USER1|IC1|UPDATED|9|IC1 Inactive cancelled|2025-12-18
+CBTQ|t_cbtq_cust_user_profile_err|USER1|ABL|UPDATED|11|ABL Active blocked|2025-12-18
+CBTQ|t_cbtq_cust_user_profile_err|USER1|AC1|UPDATED|56|AC1 Active|2025-12-18
+CBTQ|t_cbtq_cust_user_profile_err|USER2|AC1|UPDATED|45|AC1 Active|2025-12-18
+CBTQ|t_cbtq_cust_user_profile_err|USER1|PEV|UPDATED|4|PEV Pending validation|2025-12-18
+CBTQ|t_cbtq_cust_user_profile_err|||DELETED|3|Pending activation otp sending pending authorization|2026-01-06
+CBTQ|t_cbtq_cust_user_profile_err|||UPDATED|22|Pending activation otp sending pending authorization|2026-01-06
+CBTQ|t_cbtq_cust_user_profile_err|USER1|AC1|UPDATED|1|AC1 Active|2026-01-06
+CBTQ|t_cbtq_user_err|||UPDATED|351|Pending activation otp sending pending authorization|2026-01-06
+CBTQ|t_cbtq_user_err|||DELETED|337|Pending activation otp sending pending authorization|2026-01-06
+CBTQ|t_cbtq_prof_auth_attributes_err|||DELETED|339|Pending activation otp sending pending authorization|2026-01-06
+CBTQ|t_cbtq_prof_auth_attributes_err|USER2|AC1|UPDATED|2|AC1 Active|2026-01-06
+CBTQ|t_cbtq_prof_auth_attributes_err|||UPDATED|350|Pending activation otp sending pending authorization|2026-01-06
+CBTQ|t_cbtq_cust_usr_prof_channel_err|||DELETED|5537|Pending activation otp sending pending authorization|2026-01-06
+CBTQ|t_cbtq_cust_usr_prof_channel_err|||UPDATED|3|Pending activation otp sending pending authorization|2026-01-06
+CBTQ|t_cbtq_cust_user_profile_err|USER2|AC1|UPDATED|50|AC1 Active|2026-02-16
+CBTQ|t_cbtq_cust_user_profile_err|||UPDATED|3|Pending activation otp sending pending authorization|2026-02-16
+CBTQ|t_cbtq_cust_user_profile_err|USER2|APA|UPDATED|1|APA Active pending activation|2026-02-16
+CBTQ|t_cbtq_cust_usr_prof_channel_err|||DELETED|1358|Pending activation otp sending pending authorization|2025-12-18
+CBTQ|t_cbtq_cust_usr_prof_channel_err|||UPDATED|14|Pending activation otp sending pending authorization|2026-01-08
+CBTQ|t_cbtq_prof_auth_attributes_err|||UPDATED|5|Pending activation otp sending pending authorization|2026-01-08
+CBTQ|t_cbtq_cust_user_prof_device_err|||DELETED|3|Pending activation otp sending pending authorization|2026-01-08
+CBTQ|t_cbtq_cust_user_prof_device_err|USER1|BLD|DELETED|1|BLD Blocked|2026-01-08
+CBTQ|t_cbtq_cust_user_prof_device_err|USER1|AC1|DELETED|75|AC1 Active|2026-01-08
+CBTQ|t_cbtq_cust_user_prof_device_err|USER1|CA1|DELETED|1|CA1 Cancelled|2026-01-08
+CBTQ|t_cbtq_user_err|||UPDATED|10|Pending activation otp sending pending authorization|2026-01-08
+CBTQ|t_cbtq_cust_user_profile_err|||INSERTED|1|Pending activation otp sending pending authorization|2026-01-08
+CBTQ|t_cbtq_cust_user_profile_err|USER1|ABL|UPDATED|11|ABL Active blocked|2026-01-08
+CBTQ|t_cbtq_cust_user_profile_err|USER1|IA1|UPDATED|19|IA1 Inactive active|2026-01-08
+CBTQ|t_cbtq_cust_user_profile_err|USER1|IPA|UPDATED|2|IPA Inactive pending activation|2026-01-08
+CBTQ|t_cbtq_cust_user_profile_err|USER1|BLH|UPDATED|2|BLH Active blocked by helpdesk|2026-01-08
+CBTQ|t_cbtq_cust_user_profile_err|USER2|AC1|UPDATED|31|AC1 Active|2026-01-08
+CBTQ|t_cbtq_cust_user_profile_err|USER1|BLD|UPDATED|135|BLD Blocked|2026-01-08
+CBTQ|t_cbtq_cust_user_profile_err|USER1|PEV|UPDATED|5|PEV Pending validation|2026-01-08
+CBTQ|t_cbtq_cust_user_profile_err|USER1|IC1|UPDATED|9|IC1 Inactive cancelled|2026-01-08
+CBTQ|t_cbtq_cust_user_profile_err|USER1|CA1|UPDATED|5|CA1 Cancelled|2026-01-08
+CBTQ|t_cbtq_cust_user_profile_err|USER2|APA|UPDATED|3|APA Active pending activation|2026-01-08
+CBTQ|t_cbtq_cust_user_profile_err|USER1|IBX|UPDATED|1|IBX Inactive deleted logical|2026-01-08
+CBTQ|t_cbtq_cust_user_profile_err|||UPDATED|1314|Pending activation otp sending pending authorization|2026-01-08
+CBTQ|t_cbtq_cust_user_profile_err|USER1|AC1|UPDATED|54|AC1 Active|2026-01-08
+CBTQ|t_cbtq_cust_user_profile_err|USER2|BLD|UPDATED|21|BLD Blocked|2026-01-08
+CBTQ|t_cbtq_cust_user_profile_err|USER1|PEA|UPDATED|40|PEA Pending activation|2026-01-08
+CBTQ|t_cbtq_cust_user_profile_err|USER1|DEX|UPDATED|1|DEX Deleted logical|2026-01-08
+CBTQ|t_cbtq_cust_user_profile_err|USER1|IBH|UPDATED|23|IBH Inactive blocked by helpdesk|2025-12-23
+CBTQ|t_cbtq_cust_user_profile_err|USER1|PEA|UPDATED|4355|PEA Pending activation|2025-12-23
+CBTQ|t_cbtq_cust_user_profile_err|USER1|IC1|UPDATED|22533|IC1 Inactive cancelled|2025-12-23
+CBTQ|t_cbtq_cust_user_profile_err|USER1|DEX|UPDATED|41326|DEX Deleted logical|2025-12-23
+CBTQ|t_cbtq_cust_user_profile_err|USER1|IPG|UPDATED|4|IPG Inactive generated password|2025-12-23
+CBTQ|t_cbtq_cust_user_profile_err|USER2|BLD|UPDATED|322|BLD Blocked|2025-12-23
+CBTQ|t_cbtq_cust_user_profile_err|USER1|IPA|UPDATED|20493|IPA Inactive pending activation|2025-12-23
+CBTQ|t_cbtq_cust_user_profile_err|||DELETED|529|Pending activation otp sending pending authorization|2025-12-23
+CBTQ|t_cbtq_cust_user_profile_err|||UPDATED|1514|Pending activation otp sending pending authorization|2025-12-23
+CBTQ|t_cbtq_cust_user_profile_err|USER1|CAN|UPDATED|67129|CAN Cancelled by business|2025-12-23
+CBTQ|t_cbtq_cust_user_profile_err|USER1|BLH|UPDATED|175|BLH Active blocked by helpdesk|2025-12-23
+CBTQ|t_cbtq_cust_user_profile_err|USER2|APA|UPDATED|6|APA Active pending activation|2025-12-23
+CBTQ|t_cbtq_cust_user_profile_err|USER1|ABL|UPDATED|2890|ABL Active blocked|2025-12-23
+CBTQ|t_cbtq_cust_user_profile_err|USER2|AC1|UPDATED|722910|AC1 Active|2025-12-23
+CBTQ|t_cbtq_cust_user_profile_err|USER1|IA1|UPDATED|80003|IA1 Inactive active|2025-12-23
+CBTQ|t_cbtq_cust_user_profile_err|USER1|GEP|UPDATED|2|GEP Generated password|2025-12-23
+CBTQ|t_cbtq_cust_user_profile_err|USER1|PAC|UPDATED|15|PAC Pending activation cancelled|2025-12-23
+CBTQ|t_cbtq_cust_user_profile_err|USER1|IBD|UPDATED|647|IBD Inactive blocked|2025-12-23
+CBTQ|t_cbtq_cust_user_profile_err|USER1|AC1|UPDATED|80547|AC1 Active|2025-12-23
+CBTQ|t_cbtq_cust_user_profile_err|||INSERTED|569|Pending activation otp sending pending authorization|2025-12-23
+CBTQ|t_cbtq_cust_user_profile_err|USER1|CA1|UPDATED|24174|CA1 Cancelled|2025-12-23
+CBTQ|t_cbtq_cust_user_profile_err|USER2|BLD|INSERTED|5|BLD Blocked|2025-12-23
+CBTQ|t_cbtq_cust_user_profile_err|USER1|PEV|UPDATED|80|PEV Pending validation|2025-12-23
+CBTQ|t_cbtq_cust_user_profile_err|USER1|BLD|UPDATED|916|BLD Blocked|2025-12-23
+CBTQ|t_cbtq_cust_user_profile_err|USER2|AC1|INSERTED|314|AC1 Active|2025-12-23
+CBTQ|t_cbtq_cust_user_profile_err|USER1|IBX|UPDATED|9841|IBX Inactive deleted logical|2025-12-23
+CBTQ|t_cbtq_cust_user_profile_err|USER1|PEI|UPDATED|76|PEI Pending information|2025-12-23
+CBTQ|t_cbtq_cust_user_prof_device_err|||DELETED|4|Pending activation otp sending pending authorization|2025-12-23
+CBTQ|t_cbtq_cust_user_prof_device_err|||INSERTED|1|Pending activation otp sending pending authorization|2025-12-23
+CBTQ|t_cbtq_cust_user_prof_device_err|USER1|AC1|DELETED|97|AC1 Active|2025-12-23
+CBTQ|t_cbtq_cust_user_prof_device_err|USER1|CA1|DELETED|2|CA1 Cancelled|2025-12-23
+CBTQ|t_cbtq_cust_user_prof_device_err|USER1|BLD|DELETED|2|BLD Blocked|2025-12-23
+CBTQ|t_cbtq_cust_usr_prof_channel_err|USER2|AC1|UPDATED|2|AC1 Active|2025-12-23
+CBTQ|t_cbtq_cust_usr_prof_channel_err|||UPDATED|30|Pending activation otp sending pending authorization|2025-12-23
+CBTQ|t_cbtq_cust_usr_prof_channel_err|||DELETED|1750|Pending activation otp sending pending authorization|2025-12-23
+CBTQ|t_cbtq_prof_auth_attributes_err|||DELETED|255|Pending activation otp sending pending authorization|2025-12-23
+CBTQ|t_cbtq_prof_auth_attributes_err|||UPDATED|275|Pending activation otp sending pending authorization|2025-12-23
+CBTQ|t_cbtq_prof_auth_attributes_err|USER2|AC1|UPDATED|2|AC1 Active|2025-12-23
+CBTQ|t_cbtq_user_err|||DELETED|255|Pending activation otp sending pending authorization|2025-12-23
+CBTQ|t_cbtq_user_err|||UPDATED|283|Pending activation otp sending pending authorization|2025-12-23
+CBTQ|t_cbtq_coexistence_user_err|||DELETED|250|Pending activation otp sending pending authorization|2025-12-23
+CBTQ|t_cbtq_cust_user_profile_err|USER1|BLH|UPDATED|2|BLH Active blocked by helpdesk|2026-01-01
+CBTQ|t_cbtq_cust_user_profile_err|USER1|IPA|UPDATED|2|IPA Inactive pending activation|2026-01-01
+CBTQ|t_cbtq_cust_user_profile_err|USER1|BLD|UPDATED|138|BLD Blocked|2026-01-01
+CBTQ|t_cbtq_cust_user_profile_err|USER1|DEX|UPDATED|1|DEX Deleted logical|2026-01-01
+CBTQ|t_cbtq_cust_user_profile_err|USER1|ABL|UPDATED|11|ABL Active blocked|2026-01-01
+CBTQ|t_cbtq_cust_user_profile_err|USER2|BLD|UPDATED|18|BLD Blocked|2026-01-01
+CBTQ|t_cbtq_cust_user_profile_err|USER1|PEA|UPDATED|40|PEA Pending activation|2026-01-01
+CBTQ|t_cbtq_cust_user_profile_err|USER1|CA1|UPDATED|5|CA1 Cancelled|2026-01-01
+CBTQ|t_cbtq_cust_user_profile_err|USER2|APA|UPDATED|4|APA Active pending activation|2026-01-01
+CBTQ|t_cbtq_cust_user_profile_err|USER1|IC1|UPDATED|9|IC1 Inactive cancelled|2026-01-01
+CBTQ|t_cbtq_cust_user_profile_err|USER1|PEV|UPDATED|4|PEV Pending validation|2026-01-01
+CBTQ|t_cbtq_cust_user_profile_err|USER2|AC1|UPDATED|26|AC1 Active|2026-01-01
+CBTQ|t_cbtq_cust_user_profile_err|USER1|IA1|UPDATED|19|IA1 Inactive active|2026-01-01
+CBTQ|t_cbtq_cust_user_profile_err|||UPDATED|1128|Pending activation otp sending pending authorization|2026-01-01
+CBTQ|t_cbtq_cust_user_profile_err|USER1|IBX|UPDATED|1|IBX Inactive deleted logical|2026-01-01
+CBTQ|t_cbtq_cust_user_profile_err|USER1|AC1|UPDATED|54|AC1 Active|2026-01-01
+CBTQ|t_cbtq_user_err|||UPDATED|3|Pending activation otp sending pending authorization|2026-01-01
+CBTQ|t_cbtq_cust_user_prof_device_err|USER1|AC1|DELETED|11|AC1 Active|2026-01-01
+CBTQ|t_cbtq_cust_user_prof_device_err|USER1|BLD|DELETED|1|BLD Blocked|2026-01-01
+CBTQ|t_cbtq_prof_auth_attributes_err|||UPDATED|3|Pending activation otp sending pending authorization|2026-01-01
+CBTQ|t_cbtq_cust_user_profile_err|USER2|AC1|UPDATED|18|AC1 Active|2026-02-22
+CBTQ|t_cbtq_cust_user_profile_err|||UPDATED|1|Pending activation otp sending pending authorization|2026-02-22
+CBTQ|t_cbtq_cust_user_prof_device_err|USER1|AC1|DELETED|10|AC1 Active|2026-02-22
+CBTQ|t_cbtq_coexistence_user_err|||DELETED|279|Pending activation otp sending pending authorization|2026-02-10
+CBTQ|t_cbtq_user_err|||DELETED|128|Pending activation otp sending pending authorization|2026-02-10
+CBTQ|t_cbtq_user_err|||UPDATED|128|Pending activation otp sending pending authorization|2026-02-10
+CBTQ|t_cbtq_cust_user_prof_device_err|USER1|AC1|DELETED|85|AC1 Active|2026-02-10
+CBTQ|t_cbtq_cust_user_prof_device_err|USER1|CA1|DELETED|1|CA1 Cancelled|2026-02-10
+CBTQ|t_cbtq_cust_user_prof_device_err|||DELETED|287|Pending activation otp sending pending authorization|2026-02-10
+CBTQ|t_cbtq_cust_user_prof_device_err|USER1|BLD|DELETED|3|BLD Blocked|2026-02-10
+CBTQ|t_cbtq_cust_user_profile_err|USER2|AC1|UPDATED|30|AC1 Active|2026-02-10
+CBTQ|t_cbtq_cust_user_profile_err|USER2|APA|UPDATED|1|APA Active pending activation|2026-02-10
+CBTQ|t_cbtq_cust_user_profile_err|||UPDATED|129|Pending activation otp sending pending authorization|2026-02-10
+CBTQ|t_cbtq_cust_user_profile_err|||DELETED|128|Pending activation otp sending pending authorization|2026-02-10
+CBTQ|t_cbtq_cust_usr_prof_channel_err|||DELETED|1953|Pending activation otp sending pending authorization|2026-02-10
+CBTQ|t_cbtq_cust_usr_prof_channel_err|||UPDATED|4|Pending activation otp sending pending authorization|2026-02-10
+CBTQ|t_cbtq_prof_auth_attributes_err|||UPDATED|128|Pending activation otp sending pending authorization|2026-02-10
+CBTQ|t_cbtq_prof_auth_attributes_err|||DELETED|128|Pending activation otp sending pending authorization|2026-02-10
+CBTQ|t_cbtq_cust_usr_prof_channel_err|||UPDATED|7|Pending activation otp sending pending authorization|2025-12-18
+CBTQ|t_cbtq_user_err|||UPDATED|283|Pending activation otp sending pending authorization|2025-12-18
+CBTQ|t_cbtq_user_err|||DELETED|257|Pending activation otp sending pending authorization|2025-12-18
+CBTQ|t_cbtq_cust_user_prof_device_err|USER1|AC1|DELETED|99|AC1 Active|2025-12-18
+CBTQ|t_cbtq_cust_user_prof_device_err|USER1|BLD|DELETED|9|BLD Blocked|2025-12-18
+CBTQ|t_cbtq_cust_user_prof_device_err|USER1|CA1|DELETED|1|CA1 Cancelled|2025-12-18
+CBTQ|t_cbtq_cust_user_prof_device_err|||DELETED|2|Pending activation otp sending pending authorization|2025-12-18
+CBTQ|t_cbtq_coexistence_user_err|||DELETED|187|Pending activation otp sending pending authorization|2025-12-18
+CBTQ|t_cbtq_prof_auth_attributes_err|||DELETED|257|Pending activation otp sending pending authorization|2025-12-18
+CBTQ|t_cbtq_prof_auth_attributes_err|||UPDATED|271|Pending activation otp sending pending authorization|2025-12-18
+CBTQ|t_cbtq_user_err|||UPDATED|275|Pending activation otp sending pending authorization|2025-12-22
+CBTQ|t_cbtq_user_err|||DELETED|254|Pending activation otp sending pending authorization|2025-12-22
+CBTQ|t_cbtq_cust_usr_prof_channel_err|USER2|AC1|UPDATED|1|AC1 Active|2025-12-22
+CBTQ|t_cbtq_cust_usr_prof_channel_err|||UPDATED|21|Pending activation otp sending pending authorization|2025-12-22
+CBTQ|t_cbtq_cust_usr_prof_channel_err|||DELETED|7|Pending activation otp sending pending authorization|2025-12-22
+CBTQ|t_cbtq_prof_auth_attributes_err|USER2|AC1|UPDATED|1|AC1 Active|2025-12-22
+CBTQ|t_cbtq_prof_auth_attributes_err|||UPDATED|270|Pending activation otp sending pending authorization|2025-12-22
+CBTQ|t_cbtq_prof_auth_attributes_err|||DELETED|254|Pending activation otp sending pending authorization|2025-12-22
+CBTQ|t_cbtq_prof_auth_attributes_err|USER2|AC1|INSERTED|1|AC1 Active|2025-12-22
+CBTQ|t_cbtq_cust_user_profile_err|||INSERTED|223|Pending activation otp sending pending authorization|2025-12-22
+CBTQ|t_cbtq_cust_user_profile_err|USER1|IBD|UPDATED|255|IBD Inactive blocked|2025-12-22
+CBTQ|t_cbtq_cust_user_profile_err|USER1|AC1|UPDATED|30642|AC1 Active|2025-12-22
+CBTQ|t_cbtq_cust_user_profile_err|USER1|IC1|UPDATED|8619|IC1 Inactive cancelled|2025-12-22
+CBTQ|t_cbtq_cust_user_profile_err|||UPDATED|1440|Pending activation otp sending pending authorization|2025-12-22
+CBTQ|t_cbtq_cust_user_profile_err|USER1|IPG|UPDATED|2|IPG Inactive generated password|2025-12-22
+CBTQ|t_cbtq_cust_user_profile_err|USER1|PAC|UPDATED|6|PAC Pending activation cancelled|2025-12-22
+CBTQ|t_cbtq_cust_user_profile_err|USER1|IPA|UPDATED|7955|IPA Inactive pending activation|2025-12-22
+CBTQ|t_cbtq_cust_user_profile_err|USER2|APA|UPDATED|7|APA Active pending activation|2025-12-22
+CBTQ|t_cbtq_cust_user_profile_err|USER1|IBX|UPDATED|3715|IBX Inactive deleted logical|2025-12-22
+CBTQ|t_cbtq_cust_user_profile_err|USER1|CA1|UPDATED|9175|CA1 Cancelled|2025-12-22
+CBTQ|t_cbtq_cust_user_profile_err|USER2|BLD|UPDATED|223|BLD Blocked|2025-12-22
+CBTQ|t_cbtq_cust_user_profile_err|USER1|PEV|UPDATED|26|PEV Pending validation|2025-12-22
+CBTQ|t_cbtq_cust_user_profile_err|USER1|BLD|UPDATED|433|BLD Blocked|2025-12-22
+CBTQ|t_cbtq_cust_user_profile_err|USER1|BLH|UPDATED|65|BLH Active blocked by helpdesk|2025-12-22
+CBTQ|t_cbtq_cust_user_profile_err|USER1|DEX|UPDATED|15645|DEX Deleted logical|2025-12-22
+CBTQ|t_cbtq_cust_user_profile_err|USER1|PEA|UPDATED|1646|PEA Pending activation|2025-12-22
+CBTQ|t_cbtq_cust_user_profile_err|||DELETED|258|Pending activation otp sending pending authorization|2025-12-22
+CBTQ|t_cbtq_cust_user_profile_err|USER2|AC1|INSERTED|165|AC1 Active|2025-12-22
+CBTQ|t_cbtq_cust_user_profile_err|USER1|ABL|UPDATED|1104|ABL Active blocked|2025-12-22
+CBTQ|t_cbtq_cust_user_profile_err|USER1|CAN|UPDATED|25500|CAN Cancelled by business|2025-12-22
+CBTQ|t_cbtq_cust_user_profile_err|USER2|AC1|UPDATED|295393|AC1 Active|2025-12-22
+CBTQ|t_cbtq_cust_user_profile_err|USER1|PEI|UPDATED|37|PEI Pending information|2025-12-22
+CBTQ|t_cbtq_cust_user_profile_err|USER1|IBH|UPDATED|6|IBH Inactive blocked by helpdesk|2025-12-22
+CBTQ|t_cbtq_cust_user_profile_err|USER1|IA1|UPDATED|30406|IA1 Inactive active|2025-12-22
+CBTQ|t_cbtq_coexistence_user_err|USER2|AC1|INSERTED|1|AC1 Active|2025-12-22
+CBTQ|t_cbtq_coexistence_user_err|||DELETED|1|Pending activation otp sending pending authorization|2025-12-22
+CBTQ|t_cbtq_cust_user_prof_device_err|||DELETED|2|Pending activation otp sending pending authorization|2025-12-22
+CBTQ|t_cbtq_cust_user_prof_device_err|USER1|AC1|DELETED|96|AC1 Active|2025-12-22
+CBTQ|t_cbtq_cust_user_prof_device_err|USER1|BLD|DELETED|7|BLD Blocked|2025-12-22
+CBTQ|t_cbtq_cust_user_prof_device_err|USER1|PEA|INSERTED|1|PEA Pending activation|2025-12-22
+CBTQ|t_cbtq_cust_user_prof_device_err|USER1|CA1|DELETED|1|CA1 Cancelled|2025-12-22
+CBTQ|t_cbtq_cust_usr_prof_channel_err|||DELETED|735|Pending activation otp sending pending authorization|2026-02-06
+CBTQ|t_cbtq_cust_usr_prof_channel_err|||UPDATED|8|Pending activation otp sending pending authorization|2026-02-06
+CBTQ|t_cbtq_user_err|||UPDATED|163|Pending activation otp sending pending authorization|2026-02-06
+CBTQ|t_cbtq_user_err|||DELETED|162|Pending activation otp sending pending authorization|2026-02-06
+CBTQ|t_cbtq_coexistence_user_err|||UPDATED|1|Pending activation otp sending pending authorization|2026-02-06
+CBTQ|t_cbtq_coexistence_user_err|||DELETED|105|Pending activation otp sending pending authorization|2026-02-06
+CBTQ|t_cbtq_cust_user_prof_device_err|USER1|CA1|DELETED|1|CA1 Cancelled|2026-03-03
+CBTQ|t_cbtq_cust_user_prof_device_err|USER1|AC1|DELETED|63|AC1 Active|2026-03-03
+CBTQ|t_cbtq_cust_user_profile_err|USER2|APA|UPDATED|1|APA Active pending activation|2026-03-03
+CBTQ|t_cbtq_cust_user_profile_err|USER2|AC1|UPDATED|37|AC1 Active|2026-02-06
+CBTQ|t_cbtq_cust_user_profile_err|||UPDATED|164|Pending activation otp sending pending authorization|2026-02-06
+CBTQ|t_cbtq_cust_user_profile_err|USER2|APA|UPDATED|2|APA Active pending activation|2026-02-06
+CBTQ|t_cbtq_cust_user_profile_err|||DELETED|162|Pending activation otp sending pending authorization|2026-02-06
+CBTQ|t_cbtq_prof_auth_attributes_err|||DELETED|162|Pending activation otp sending pending authorization|2026-02-06
+CBTQ|t_cbtq_prof_auth_attributes_err|||UPDATED|163|Pending activation otp sending pending authorization|2026-02-06
+CBTQ|t_cbtq_prof_auth_attributes_err|USER2|AC1|UPDATED|4|AC1 Active|2026-02-06
+CBTQ|t_cbtq_cust_user_prof_device_err|USER1|AC1|DELETED|80|AC1 Active|2026-02-06
+CBTQ|t_cbtq_cust_user_prof_device_err|||DELETED|132|Pending activation otp sending pending authorization|2026-02-06
+CBTQ|t_cbtq_cust_user_prof_device_err|USER1|BLD|DELETED|2|BLD Blocked|2026-02-06
+CBTQ|t_cbtq_cust_user_profile_err|||UPDATED|4|Pending activation otp sending pending authorization|2026-03-03
+CBTQ|t_cbtq_cust_user_profile_err|USER2|AC1|UPDATED|42|AC1 Active|2026-03-03
+CBTQ|t_cbtq_cust_user_prof_device_err|USER1|BLD|DELETED|1|BLD Blocked|2026-01-05
+CBTQ|t_cbtq_cust_user_prof_device_err|USER1|AC1|DELETED|65|AC1 Active|2026-01-05
+CBTQ|t_cbtq_cust_user_profile_err|USER2|AC1|UPDATED|28|AC1 Active|2026-03-11
+CBTQ|t_cbtq_coexistence_user_err|||DELETED|2|Pending activation otp sending pending authorization|2026-01-05
+CBTQ|t_cbtq_cust_user_profile_err|USER1|CA1|UPDATED|5|CA1 Cancelled|2026-01-05
+CBTQ|t_cbtq_cust_user_profile_err|USER1|PEV|UPDATED|4|PEV Pending validation|2026-01-05
+CBTQ|t_cbtq_cust_user_profile_err|USER1|AC1|UPDATED|54|AC1 Active|2026-01-05
+CBTQ|t_cbtq_cust_user_profile_err|USER1|IC1|UPDATED|9|IC1 Inactive cancelled|2026-01-05
+CBTQ|t_cbtq_cust_user_profile_err|||DELETED|791|Pending activation otp sending pending authorization|2026-01-05
+CBTQ|t_cbtq_cust_user_profile_err|USER1|IA1|UPDATED|19|IA1 Inactive active|2026-01-05
+CBTQ|t_cbtq_cust_user_profile_err|USER1|PEA|UPDATED|40|PEA Pending activation|2026-01-05
+CBTQ|t_cbtq_cust_user_profile_err|USER1|IPA|UPDATED|2|IPA Inactive pending activation|2026-01-05
+CBTQ|t_cbtq_cust_user_profile_err|USER1|DEX|UPDATED|1|DEX Deleted logical|2026-01-05
+CBTQ|t_cbtq_cust_user_profile_err|||UPDATED|2197|Pending activation otp sending pending authorization|2026-01-05
+CBTQ|t_cbtq_cust_user_profile_err|USER1|BLD|UPDATED|138|BLD Blocked|2026-01-05
+CBTQ|t_cbtq_cust_user_profile_err|USER2|AC1|UPDATED|38|AC1 Active|2026-01-05
+CBTQ|t_cbtq_cust_user_profile_err|USER2|BLD|UPDATED|37|BLD Blocked|2026-01-05
+CBTQ|t_cbtq_cust_user_profile_err|USER1|ABL|UPDATED|11|ABL Active blocked|2026-01-05
+CBTQ|t_cbtq_cust_user_profile_err|USER1|BLH|UPDATED|2|BLH Active blocked by helpdesk|2026-01-05
+CBTQ|t_cbtq_cust_user_profile_err|USER1|IBX|UPDATED|1|IBX Inactive deleted logical|2026-01-05
+CBTQ|t_cbtq_cust_user_profile_err|USER2|APA|UPDATED|5|APA Active pending activation|2026-01-05
+CBTQ|t_cbtq_prof_auth_attributes_err|||DELETED|791|Pending activation otp sending pending authorization|2026-01-05
+CBTQ|t_cbtq_prof_auth_attributes_err|||UPDATED|805|Pending activation otp sending pending authorization|2026-01-05
+CBTQ|t_cbtq_user_err|USER2|AC1|INSERTED|1|AC1 Active|2026-01-05
+CBTQ|t_cbtq_user_err|||UPDATED|813|Pending activation otp sending pending authorization|2026-01-05
+CBTQ|t_cbtq_user_err|||DELETED|791|Pending activation otp sending pending authorization|2026-01-05
+CBTQ|t_cbtq_cust_usr_prof_channel_err|||UPDATED|7|Pending activation otp sending pending authorization|2026-01-05
+CBTQ|t_cbtq_cust_usr_prof_channel_err|||DELETED|14|Pending activation otp sending pending authorization|2026-01-05
+CBTQ|t_cbtq_cust_user_profile_err|USER2|APA|UPDATED|2|APA Active pending activation|2026-01-04
+CBTQ|t_cbtq_cust_user_profile_err|USER1|BLD|UPDATED|138|BLD Blocked|2026-01-04
+CBTQ|t_cbtq_cust_user_profile_err|||UPDATED|1170|Pending activation otp sending pending authorization|2026-01-04
+CBTQ|t_cbtq_cust_user_profile_err|USER1|IA1|UPDATED|19|IA1 Inactive active|2026-01-04
+CBTQ|t_cbtq_cust_user_profile_err|USER1|CA1|UPDATED|5|CA1 Cancelled|2026-01-04
+CBTQ|t_cbtq_cust_user_profile_err|USER2|AC1|UPDATED|24|AC1 Active|2026-01-04
+CBTQ|t_cbtq_cust_user_profile_err|USER1|IBX|UPDATED|1|IBX Inactive deleted logical|2026-01-04
+CBTQ|t_cbtq_cust_user_profile_err|USER2|BLD|UPDATED|27|BLD Blocked|2026-01-04
+CBTQ|t_cbtq_cust_user_profile_err|USER1|BLH|UPDATED|2|BLH Active blocked by helpdesk|2026-01-04
+CBTQ|t_cbtq_cust_user_profile_err|USER1|IC1|UPDATED|9|IC1 Inactive cancelled|2026-01-04
+CBTQ|t_cbtq_cust_user_profile_err|USER1|PEV|UPDATED|4|PEV Pending validation|2026-01-04
+CBTQ|t_cbtq_cust_user_profile_err|USER1|AC1|UPDATED|54|AC1 Active|2026-01-04
+CBTQ|t_cbtq_cust_user_profile_err|USER1|PEA|UPDATED|40|PEA Pending activation|2026-01-04
+CBTQ|t_cbtq_cust_user_profile_err|USER1|DEX|UPDATED|1|DEX Deleted logical|2026-01-04
+CBTQ|t_cbtq_cust_user_profile_err|USER1|IPA|UPDATED|2|IPA Inactive pending activation|2026-01-04
+CBTQ|t_cbtq_cust_user_profile_err|USER1|ABL|UPDATED|11|ABL Active blocked|2026-01-04
+CBTQ|t_cbtq_prof_auth_attributes_err|||UPDATED|2|Pending activation otp sending pending authorization|2026-01-04
+CBTQ|t_cbtq_cust_user_prof_device_err|USER1|AC1|DELETED|10|AC1 Active|2026-01-04
+CBTQ|t_cbtq_user_err|||UPDATED|3|Pending activation otp sending pending authorization|2026-01-04
+CBTQ|t_cbtq_user_err|||UPDATED|10|Pending activation otp sending pending authorization|2025-12-21
+CBTQ|t_cbtq_cust_user_prof_device_err|USER1|AC1|DELETED|5|AC1 Active|2025-12-21
+CBTQ|t_cbtq_cust_user_profile_err|USER1|BLD|UPDATED|138|BLD Blocked|2025-12-21
+CBTQ|t_cbtq_cust_user_profile_err|USER1|CA1|UPDATED|6|CA1 Cancelled|2025-12-21
+CBTQ|t_cbtq_cust_user_profile_err|USER1|IBX|UPDATED|1|IBX Inactive deleted logical|2025-12-21
+CBTQ|t_cbtq_cust_user_profile_err|USER2|BLD|UPDATED|25|BLD Blocked|2025-12-21
+CBTQ|t_cbtq_cust_user_profile_err|USER1|PEA|UPDATED|40|PEA Pending activation|2025-12-21
+CBTQ|t_cbtq_cust_user_profile_err|USER1|IC1|UPDATED|9|IC1 Inactive cancelled|2025-12-21
+CBTQ|t_cbtq_cust_user_profile_err|USER1|IPA|UPDATED|2|IPA Inactive pending activation|2025-12-21
+CBTQ|t_cbtq_cust_user_profile_err|USER1|BLH|UPDATED|2|BLH Active blocked by helpdesk|2025-12-21
+CBTQ|t_cbtq_cust_user_profile_err|||UPDATED|944|Pending activation otp sending pending authorization|2025-12-21
+CBTQ|t_cbtq_cust_user_profile_err|USER1|IA1|UPDATED|19|IA1 Inactive active|2025-12-21
+CBTQ|t_cbtq_cust_user_profile_err|USER1|ABL|UPDATED|11|ABL Active blocked|2025-12-21
+CBTQ|t_cbtq_cust_user_profile_err|USER1|DEX|UPDATED|1|DEX Deleted logical|2025-12-21
+CBTQ|t_cbtq_cust_user_profile_err|USER2|APA|UPDATED|6|APA Active pending activation|2025-12-21
+CBTQ|t_cbtq_cust_user_profile_err|USER1|PEV|UPDATED|4|PEV Pending validation|2025-12-21
+CBTQ|t_cbtq_cust_user_profile_err|USER2|AC1|UPDATED|33|AC1 Active|2025-12-21
+CBTQ|t_cbtq_cust_user_profile_err|USER1|AC1|UPDATED|56|AC1 Active|2025-12-21
+CBTQ|t_cbtq_prof_auth_attributes_err|||UPDATED|7|Pending activation otp sending pending authorization|2025-12-21
+CBTQ|t_cbtq_coexistence_user_err|||UPDATED|2|Pending activation otp sending pending authorization|2026-02-18
+CBTQ|t_cbtq_cust_user_prof_device_err|USER1|AC1|DELETED|81|AC1 Active|2026-02-18
+CBTQ|t_cbtq_cust_user_prof_device_err|||DELETED|13|Pending activation otp sending pending authorization|2026-02-18
+CBTQ|t_cbtq_cust_usr_prof_channel_err|||UPDATED|14|Pending activation otp sending pending authorization|2026-02-18
+CBTQ|t_cbtq_user_err|||UPDATED|2|Pending activation otp sending pending authorization|2026-02-18
+CBTQ|t_cbtq_prof_auth_attributes_err|||UPDATED|2|Pending activation otp sending pending authorization|2026-02-18
+CBTQ|t_cbtq_cust_user_profile_err|||UPDATED|3|Pending activation otp sending pending authorization|2026-02-18
+CBTQ|t_cbtq_cust_user_profile_err|USER2|AC1|UPDATED|28|AC1 Active|2026-02-18
+CBTQ|t_cbtq_cust_user_profile_err|USER2|APA|UPDATED|1|APA Active pending activation|2026-02-18
+CBTQ|t_cbtq_cust_user_profile_err|||UPDATED|7|Pending activation otp sending pending authorization|2026-03-11
+CBTQ|t_cbtq_user_err|||UPDATED|2|Pending activation otp sending pending authorization|2026-03-11
+CBTQ|t_cbtq_cust_usr_prof_channel_err|||UPDATED|14|Pending activation otp sending pending authorization|2026-03-11
+CBTQ|t_cbtq_coexistence_user_err|||UPDATED|2|Pending activation otp sending pending authorization|2026-03-11
+CBTQ|t_cbtq_prof_auth_attributes_err|USER2|AC1|UPDATED|1|AC1 Active|2026-03-11
+CBTQ|t_cbtq_prof_auth_attributes_err|||UPDATED|2|Pending activation otp sending pending authorization|2026-03-11
+CBTQ|t_cbtq_cust_user_prof_device_err|USER1|AC1|DELETED|1|AC1 Active|2026-03-11
+CBTQ|t_cbtq_user_err|USER2|BLD|DELETED|24|BLD Blocked|2026-01-02
+CBTQ|t_cbtq_user_err|USER2|AC1|DELETED|268|AC1 Active|2026-01-02
+CBTQ|t_cbtq_user_err|USER2|AC1|UPDATED|268|AC1 Active|2026-01-02
+CBTQ|t_cbtq_user_err|||UPDATED|422|Pending activation otp sending pending authorization|2026-01-02
+CBTQ|t_cbtq_user_err|||DELETED|407|Pending activation otp sending pending authorization|2026-01-02
+CBTQ|t_cbtq_user_err|USER2|BLD|UPDATED|24|BLD Blocked|2026-01-02
+CBTQ|t_cbtq_cust_user_prof_device_err|||DELETED|3|Pending activation otp sending pending authorization|2026-01-02
+CBTQ|t_cbtq_cust_user_prof_device_err|USER1|AC1|DELETED|53|AC1 Active|2026-01-02
+CBTQ|t_cbtq_cust_user_prof_device_err|USER1|ABL|DELETED|1|ABL Active blocked|2026-01-02
+CBTQ|t_cbtq_prof_auth_attributes_err|USER2|BLD|DELETED|24|BLD Blocked|2026-01-02
+CBTQ|t_cbtq_prof_auth_attributes_err|||UPDATED|419|Pending activation otp sending pending authorization|2026-01-02
+CBTQ|t_cbtq_prof_auth_attributes_err|||DELETED|407|Pending activation otp sending pending authorization|2026-01-02
+CBTQ|t_cbtq_prof_auth_attributes_err|USER2|AC1|DELETED|268|AC1 Active|2026-01-02
+CBTQ|t_cbtq_prof_auth_attributes_err|USER2|AC1|UPDATED|268|AC1 Active|2026-01-02
+CBTQ|t_cbtq_prof_auth_attributes_err|USER2|BLD|UPDATED|24|BLD Blocked|2026-01-02
+CBTQ|t_cbtq_cust_user_profile_err|USER1|IBX|UPDATED|1|IBX Inactive deleted logical|2026-01-02
+CBTQ|t_cbtq_cust_user_profile_err|USER1|PEA|UPDATED|40|PEA Pending activation|2026-01-02
+CBTQ|t_cbtq_cust_user_profile_err|USER1|IC1|UPDATED|9|IC1 Inactive cancelled|2026-01-02
+CBTQ|t_cbtq_cust_user_profile_err|USER2|AC1|UPDATED|307|AC1 Active|2026-01-02
+CBTQ|t_cbtq_cust_user_profile_err|USER1|ABL|UPDATED|11|ABL Active blocked|2026-01-02
+CBTQ|t_cbtq_cust_user_profile_err|USER1|BLD|UPDATED|138|BLD Blocked|2026-01-02
+CBTQ|t_cbtq_cust_user_profile_err|USER1|IA1|UPDATED|19|IA1 Inactive active|2026-01-02
+CBTQ|t_cbtq_cust_user_profile_err|USER1|CA1|UPDATED|5|CA1 Cancelled|2026-01-02
+CBTQ|t_cbtq_cust_user_profile_err|USER2|AC1|DELETED|268|AC1 Active|2026-01-02
+CBTQ|t_cbtq_cust_user_profile_err|USER2|BLD|DELETED|24|BLD Blocked|2026-01-02
+CBTQ|t_cbtq_cust_user_profile_err|USER2|APA|UPDATED|7|APA Active pending activation|2026-01-02
+CBTQ|t_cbtq_cust_user_profile_err|USER2|BLD|UPDATED|55|BLD Blocked|2026-01-02
+CBTQ|t_cbtq_cust_user_profile_err|USER1|IPA|UPDATED|2|IPA Inactive pending activation|2026-01-02
+CBTQ|t_cbtq_cust_user_profile_err|USER1|DEX|UPDATED|1|DEX Deleted logical|2026-01-02
+CBTQ|t_cbtq_cust_user_profile_err|||UPDATED|1853|Pending activation otp sending pending authorization|2026-01-02
+CBTQ|t_cbtq_cust_user_profile_err|USER1|PEV|UPDATED|4|PEV Pending validation|2026-01-02
+CBTQ|t_cbtq_cust_user_profile_err|USER1|BLH|UPDATED|2|BLH Active blocked by helpdesk|2026-01-02
+CBTQ|t_cbtq_cust_user_profile_err|USER1|AC1|UPDATED|54|AC1 Active|2026-01-02
+CBTQ|t_cbtq_cust_user_profile_err|||DELETED|407|Pending activation otp sending pending authorization|2026-01-02
+CBTQ|t_cbtq_prof_auth_attributes_err|||DELETED|1|Pending activation otp sending pending authorization|2026-03-10
+CBTQ|t_cbtq_user_err|||DELETED|1|Pending activation otp sending pending authorization|2026-03-10
+CBTQ|t_cbtq_coexistence_user_err|||DELETED|1|Pending activation otp sending pending authorization|2026-03-10
+CBTQ|t_cbtq_cust_user_prof_device_err|USER1|AC1|DELETED|1|AC1 Active|2026-03-10
+CBTQ|t_cbtq_cust_usr_prof_channel_err|||DELETED|7|Pending activation otp sending pending authorization|2026-03-10
+CBTQ|t_cbtq_cust_user_profile_err|USER2|AC1|UPDATED|31|AC1 Active|2026-03-10
+CBTQ|t_cbtq_cust_user_profile_err|||UPDATED|6|Pending activation otp sending pending authorization|2026-03-10
+CBTQ|t_cbtq_cust_user_profile_err|||DELETED|1|Pending activation otp sending pending authorization|2026-03-10
+CBTQ|t_cbtq_cust_user_profile_err|||UPDATED|107|Pending activation otp sending pending authorization|2026-02-05
+CBTQ|t_cbtq_cust_user_profile_err|USER2|APA|UPDATED|1|APA Active pending activation|2026-02-05
+CBTQ|t_cbtq_cust_user_profile_err|USER2|AC1|UPDATED|42|AC1 Active|2026-02-05
+CBTQ|t_cbtq_cust_user_profile_err|||DELETED|217|Pending activation otp sending pending authorization|2026-02-05
+CBTQ|t_cbtq_cust_usr_prof_channel_err|||DELETED|777|Pending activation otp sending pending authorization|2026-02-05
+CBTQ|t_cbtq_prof_auth_attributes_err|||UPDATED|106|Pending activation otp sending pending authorization|2026-02-05
+CBTQ|t_cbtq_prof_auth_attributes_err|||DELETED|217|Pending activation otp sending pending authorization|2026-02-05
+CBTQ|t_cbtq_prof_auth_attributes_err|USER2|AC1|UPDATED|3|AC1 Active|2026-02-05
+CBTQ|t_cbtq_prof_auth_attributes_err|USER2|AC1|INSERTED|1|AC1 Active|2026-02-05
+CBTQ|t_cbtq_user_err|||UPDATED|106|Pending activation otp sending pending authorization|2026-02-05
+CBTQ|t_cbtq_user_err|||DELETED|217|Pending activation otp sending pending authorization|2026-02-05
+CBTQ|t_cbtq_cust_user_prof_device_err|||DELETED|121|Pending activation otp sending pending authorization|2026-02-05
+CBTQ|t_cbtq_cust_user_prof_device_err|USER1|AC1|DELETED|128|AC1 Active|2026-02-05
+CBTQ|t_cbtq_cust_user_prof_device_err|USER1|BLD|DELETED|1|BLD Blocked|2026-02-05
+CBTQ|t_cbtq_coexistence_user_err|||DELETED|111|Pending activation otp sending pending authorization|2026-02-05
+CBTQ|t_cbtq_cust_user_profile_err|||UPDATED|2451|Pending activation otp sending pending authorization|2025-12-29
+CBTQ|t_cbtq_cust_user_profile_err|USER1|IC1|UPDATED|9|IC1 Inactive cancelled|2025-12-29
+CBTQ|t_cbtq_cust_user_profile_err|USER1|PEV|UPDATED|4|PEV Pending validation|2025-12-29
+CBTQ|t_cbtq_cust_user_profile_err|USER1|IPA|UPDATED|2|IPA Inactive pending activation|2025-12-29
+CBTQ|t_cbtq_cust_user_profile_err|USER1|IA1|UPDATED|19|IA1 Inactive active|2025-12-29
+CBTQ|t_cbtq_cust_user_profile_err|USER2|AC1|UPDATED|42|AC1 Active|2025-12-29
+CBTQ|t_cbtq_cust_user_profile_err|||DELETED|686|Pending activation otp sending pending authorization|2025-12-29
+CBTQ|t_cbtq_cust_user_profile_err|USER1|DEX|UPDATED|1|DEX Deleted logical|2025-12-29
+CBTQ|t_cbtq_cust_user_profile_err|USER1|BLH|UPDATED|2|BLH Active blocked by helpdesk|2025-12-29
+CBTQ|t_cbtq_cust_user_profile_err|USER1|IBX|UPDATED|1|IBX Inactive deleted logical|2025-12-29
+CBTQ|t_cbtq_cust_user_profile_err|USER2|BLD|UPDATED|49|BLD Blocked|2025-12-29
+CBTQ|t_cbtq_cust_user_profile_err|USER1|PEA|UPDATED|40|PEA Pending activation|2025-12-29
+CBTQ|t_cbtq_cust_user_profile_err|USER2|APA|UPDATED|9|APA Active pending activation|2025-12-29
+CBTQ|t_cbtq_cust_user_profile_err|USER1|AC1|UPDATED|54|AC1 Active|2025-12-29
+CBTQ|t_cbtq_cust_user_profile_err|USER1|ABL|UPDATED|11|ABL Active blocked|2025-12-29
+CBTQ|t_cbtq_cust_user_profile_err|USER1|BLD|UPDATED|138|BLD Blocked|2025-12-29
+CBTQ|t_cbtq_cust_user_profile_err|USER1|CA1|UPDATED|5|CA1 Cancelled|2025-12-29
+CBTQ|t_cbtq_cust_user_prof_device_err|USER1|AC1|DELETED|125|AC1 Active|2025-12-29
+CBTQ|t_cbtq_cust_user_prof_device_err|||DELETED|1|Pending activation otp sending pending authorization|2025-12-29
+CBTQ|t_cbtq_cust_user_prof_device_err|USER1|BLD|DELETED|5|BLD Blocked|2025-12-29
+CBTQ|t_cbtq_cust_user_prof_device_err|USER1|DEX|DELETED|2|DEX Deleted logical|2025-12-29
+CBTQ|t_cbtq_prof_auth_attributes_err|||UPDATED|701|Pending activation otp sending pending authorization|2025-12-29
+CBTQ|t_cbtq_prof_auth_attributes_err|||DELETED|685|Pending activation otp sending pending authorization|2025-12-29
+CBTQ|t_cbtq_user_err|||DELETED|685|Pending activation otp sending pending authorization|2025-12-29
+CBTQ|t_cbtq_user_err|||UPDATED|706|Pending activation otp sending pending authorization|2025-12-29
+CBTQ|t_cbtq_cust_usr_prof_channel_err|||UPDATED|14|Pending activation otp sending pending authorization|2025-12-29
+CBTQ|t_cbtq_cust_user_profile_err|USER2|AC1|UPDATED|43|AC1 Active|2026-02-13
+CBTQ|t_cbtq_cust_user_profile_err|||DELETED|177|Pending activation otp sending pending authorization|2026-02-13
+CBTQ|t_cbtq_cust_user_profile_err|||UPDATED|179|Pending activation otp sending pending authorization|2026-02-13
+CBTQ|t_cbtq_cust_user_profile_err|USER2|APA|UPDATED|1|APA Active pending activation|2026-02-13
+CBTQ|t_cbtq_cust_usr_prof_channel_err|||DELETED|1015|Pending activation otp sending pending authorization|2026-02-13
+CBTQ|t_cbtq_user_err|||UPDATED|177|Pending activation otp sending pending authorization|2026-02-13
+CBTQ|t_cbtq_user_err|||DELETED|177|Pending activation otp sending pending authorization|2026-02-13
+CBTQ|t_cbtq_cust_user_prof_device_err|USER1|CA1|DELETED|1|CA1 Cancelled|2026-02-13
+CBTQ|t_cbtq_cust_user_prof_device_err|USER1|BLD|DELETED|2|BLD Blocked|2026-02-13
+CBTQ|t_cbtq_cust_user_prof_device_err|USER1|AC1|DELETED|106|AC1 Active|2026-02-13
+CBTQ|t_cbtq_coexistence_user_err|||DELETED|145|Pending activation otp sending pending authorization|2026-02-13
+CBTQ|t_cbtq_prof_auth_attributes_err|||DELETED|177|Pending activation otp sending pending authorization|2026-02-13
+CBTQ|t_cbtq_prof_auth_attributes_err|||UPDATED|177|Pending activation otp sending pending authorization|2026-02-13
+CBTQ|t_cbtq_coexistence_user_err|||DELETED|256|Pending activation otp sending pending authorization|2025-12-31
+CBTQ|t_cbtq_cust_user_prof_device_err|USER1|BLD|DELETED|2|BLD Blocked|2025-12-31
+CBTQ|t_cbtq_cust_user_prof_device_err|USER1|AC1|DELETED|42|AC1 Active|2025-12-31
+CBTQ|t_cbtq_cust_user_prof_device_err|||DELETED|1|Pending activation otp sending pending authorization|2025-12-31
+CBTQ|t_cbtq_cust_usr_prof_channel_err|USER2|AC1|UPDATED|1|AC1 Active|2025-12-31
+CBTQ|t_cbtq_cust_usr_prof_channel_err|||DELETED|1792|Pending activation otp sending pending authorization|2025-12-31
+CBTQ|t_cbtq_user_err|||UPDATED|15|Pending activation otp sending pending authorization|2025-12-31
+CBTQ|t_cbtq_prof_auth_attributes_err|USER2|AC1|UPDATED|1|AC1 Active|2025-12-31
+CBTQ|t_cbtq_prof_auth_attributes_err|||UPDATED|12|Pending activation otp sending pending authorization|2025-12-31
+CBTQ|t_cbtq_cust_user_profile_err|USER2|BLD|UPDATED|29|BLD Blocked|2025-12-31
+CBTQ|t_cbtq_cust_user_profile_err|USER1|AC1|UPDATED|54|AC1 Active|2025-12-31
+CBTQ|t_cbtq_cust_user_profile_err|USER1|DEX|UPDATED|1|DEX Deleted logical|2025-12-31
+CBTQ|t_cbtq_cust_user_profile_err|USER1|CA1|UPDATED|5|CA1 Cancelled|2025-12-31
+CBTQ|t_cbtq_cust_user_profile_err|USER1|BLD|UPDATED|138|BLD Blocked|2025-12-31
+CBTQ|t_cbtq_cust_user_profile_err|USER2|AC1|UPDATED|41|AC1 Active|2025-12-31
+CBTQ|t_cbtq_cust_user_profile_err|USER1|IC1|UPDATED|9|IC1 Inactive cancelled|2025-12-31
+CBTQ|t_cbtq_cust_user_profile_err|USER2|APA|UPDATED|8|APA Active pending activation|2025-12-31
+CBTQ|t_cbtq_cust_user_profile_err|USER1|BLH|UPDATED|2|BLH Active blocked by helpdesk|2025-12-31
+CBTQ|t_cbtq_cust_user_profile_err|USER1|IPA|UPDATED|2|IPA Inactive pending activation|2025-12-31
+CBTQ|t_cbtq_cust_user_profile_err|||UPDATED|1548|Pending activation otp sending pending authorization|2025-12-31
+CBTQ|t_cbtq_cust_user_profile_err|USER1|ABL|UPDATED|11|ABL Active blocked|2025-12-31
+CBTQ|t_cbtq_cust_user_profile_err|USER1|IA1|UPDATED|19|IA1 Inactive active|2025-12-31
+CBTQ|t_cbtq_cust_user_profile_err|USER1|PEV|UPDATED|4|PEV Pending validation|2025-12-31
+CBTQ|t_cbtq_cust_user_profile_err|USER1|IBX|UPDATED|1|IBX Inactive deleted logical|2025-12-31
+CBTQ|t_cbtq_cust_user_profile_err|||DELETED|221|Pending activation otp sending pending authorization|2025-12-31
+CBTQ|t_cbtq_cust_user_profile_err|USER1|PEA|UPDATED|40|PEA Pending activation|2025-12-31
+CBTQ|t_cbtq_cust_user_prof_device_err|||DELETED|1|Pending activation otp sending pending authorization|2025-12-20
+CBTQ|t_cbtq_cust_user_prof_device_err|USER1|BLD|DELETED|1|BLD Blocked|2025-12-20
+CBTQ|t_cbtq_cust_user_prof_device_err|USER1|AC1|DELETED|33|AC1 Active|2025-12-20
+CBTQ|t_cbtq_cust_usr_prof_channel_err|||DELETED|1778|Pending activation otp sending pending authorization|2025-12-20
+CBTQ|t_cbtq_cust_usr_prof_channel_err|||UPDATED|7|Pending activation otp sending pending authorization|2025-12-20
+CBTQ|t_cbtq_prof_auth_attributes_err|||UPDATED|11|Pending activation otp sending pending authorization|2025-12-20
+CBTQ|t_cbtq_coexistence_user_err|||DELETED|255|Pending activation otp sending pending authorization|2025-12-20
+CBTQ|t_cbtq_cust_user_profile_err|USER1|PEV|UPDATED|4|PEV Pending validation|2025-12-20
+CBTQ|t_cbtq_cust_user_profile_err|||UPDATED|1170|Pending activation otp sending pending authorization|2025-12-20
+CBTQ|t_cbtq_cust_user_profile_err|USER1|IA1|UPDATED|19|IA1 Inactive active|2025-12-20
+CBTQ|t_cbtq_cust_user_profile_err|USER2|APA|UPDATED|9|APA Active pending activation|2025-12-20
+CBTQ|t_cbtq_cust_user_profile_err|USER1|DEX|UPDATED|1|DEX Deleted logical|2025-12-20
+CBTQ|t_cbtq_cust_user_profile_err|USER1|ABL|UPDATED|11|ABL Active blocked|2025-12-20
+CBTQ|t_cbtq_cust_user_profile_err|||INSERTED|1|Pending activation otp sending pending authorization|2025-12-20
+CBTQ|t_cbtq_cust_user_profile_err|USER2|BLD|UPDATED|38|BLD Blocked|2025-12-20
+CBTQ|t_cbtq_cust_user_profile_err|USER1|IBX|UPDATED|1|IBX Inactive deleted logical|2025-12-20
+CBTQ|t_cbtq_cust_user_profile_err|USER1|IC1|UPDATED|9|IC1 Inactive cancelled|2025-12-20
+CBTQ|t_cbtq_cust_user_profile_err|USER1|AC1|UPDATED|56|AC1 Active|2025-12-20
+CBTQ|t_cbtq_cust_user_profile_err|USER2|AC1|UPDATED|43|AC1 Active|2025-12-20
+CBTQ|t_cbtq_cust_user_profile_err|USER1|IPA|UPDATED|2|IPA Inactive pending activation|2025-12-20
+CBTQ|t_cbtq_cust_user_profile_err|USER1|BLH|UPDATED|2|BLH Active blocked by helpdesk|2025-12-20
+CBTQ|t_cbtq_cust_user_profile_err|USER1|BLD|UPDATED|138|BLD Blocked|2025-12-20
+CBTQ|t_cbtq_cust_user_profile_err|USER1|PEA|UPDATED|40|PEA Pending activation|2025-12-20
+CBTQ|t_cbtq_cust_user_profile_err|USER1|CA1|UPDATED|6|CA1 Cancelled|2025-12-20
+CBTQ|t_cbtq_user_err|||UPDATED|15|Pending activation otp sending pending authorization|2025-12-20
+CBTQ|t_cbtq_prof_auth_attributes_err|||UPDATED|3|Pending activation otp sending pending authorization|2026-01-03
+CBTQ|t_cbtq_user_err|||UPDATED|5|Pending activation otp sending pending authorization|2026-01-03
+CBTQ|t_cbtq_cust_user_profile_err|USER2|AC1|UPDATED|30|AC1 Active|2026-01-03
+CBTQ|t_cbtq_cust_user_profile_err|USER1|IBX|UPDATED|1|IBX Inactive deleted logical|2026-01-03
+CBTQ|t_cbtq_cust_user_profile_err|USER1|DEX|UPDATED|1|DEX Deleted logical|2026-01-03
+CBTQ|t_cbtq_cust_user_profile_err|USER1|IA1|UPDATED|19|IA1 Inactive active|2026-01-03
+CBTQ|t_cbtq_cust_user_profile_err|||DELETED|404|Pending activation otp sending pending authorization|2026-01-03
+CBTQ|t_cbtq_cust_user_profile_err|USER1|IPA|UPDATED|2|IPA Inactive pending activation|2026-01-03
+CBTQ|t_cbtq_cust_user_profile_err|USER1|PEV|UPDATED|4|PEV Pending validation|2026-01-03
+CBTQ|t_cbtq_cust_user_profile_err|USER1|AC1|UPDATED|54|AC1 Active|2026-01-03
+CBTQ|t_cbtq_cust_user_profile_err|USER1|PEA|UPDATED|40|PEA Pending activation|2026-01-03
+CBTQ|t_cbtq_cust_user_profile_err|USER1|BLH|UPDATED|2|BLH Active blocked by helpdesk|2026-01-03
+CBTQ|t_cbtq_cust_user_profile_err|||UPDATED|1241|Pending activation otp sending pending authorization|2026-01-03
+CBTQ|t_cbtq_cust_user_profile_err|USER1|CA1|UPDATED|5|CA1 Cancelled|2026-01-03
+CBTQ|t_cbtq_cust_user_profile_err|USER1|ABL|UPDATED|11|ABL Active blocked|2026-01-03
+CBTQ|t_cbtq_cust_user_profile_err|USER1|IC1|UPDATED|9|IC1 Inactive cancelled|2026-01-03
+CBTQ|t_cbtq_cust_user_profile_err|USER2|APA|UPDATED|4|APA Active pending activation|2026-01-03
+CBTQ|t_cbtq_cust_user_profile_err|USER1|BLD|UPDATED|138|BLD Blocked|2026-01-03
+CBTQ|t_cbtq_cust_user_profile_err|USER2|BLD|UPDATED|17|BLD Blocked|2026-01-03
+CBTQ|t_cbtq_coexistence_user_err|||DELETED|697|Pending activation otp sending pending authorization|2026-01-03
+CBTQ|t_cbtq_cust_usr_prof_channel_err|||DELETED|4872|Pending activation otp sending pending authorization|2026-01-03
+CBTQ|t_cbtq_cust_usr_prof_channel_err|||UPDATED|2|Pending activation otp sending pending authorization|2026-01-03
+CBTQ|t_cbtq_cust_user_prof_device_err|USER1|BLD|DELETED|1|BLD Blocked|2026-01-03
+CBTQ|t_cbtq_cust_user_prof_device_err|USER1|AC1|DELETED|16|AC1 Active|2026-01-03
+CBTQ|t_cbtq_prof_auth_attributes_err|USER2|AC1|INSERTED|1|AC1 Active|2026-03-12
+CBTQ|t_cbtq_cust_user_prof_device_err|USER1|AC1|DELETED|2|AC1 Active|2026-03-12
+CBTQ|t_cbtq_cust_usr_prof_channel_err|USER2|AC1|INSERTED|7|AC1 Active|2026-03-12
+CBTQ|t_cbtq_user_err|USER2|AC1|INSERTED|1|AC1 Active|2026-03-12
+CBTQ|t_cbtq_cust_user_profile_err|||UPDATED|9|Pending activation otp sending pending authorization|2026-03-12
+CBTQ|t_cbtq_cust_user_profile_err|USER1|PEA|UPDATED|1|PEA Pending activation|2026-03-12
+CBTQ|t_cbtq_cust_user_profile_err|USER2|AC1|UPDATED|37|AC1 Active|2026-03-12
+CBTQ|t_cbtq_cust_user_profile_err|USER2|AC1|INSERTED|1|AC1 Active|2026-03-12
+CBTQ|t_cbtq_cust_user_profile_err|||UPDATED|6|Pending activation otp sending pending authorization|2026-03-08
+CBTQ|t_cbtq_cust_user_profile_err|USER2|AC1|UPDATED|18|AC1 Active|2026-03-08
+CBTQ|t_cbtq_cust_user_prof_device_err|USER1|AC1|DELETED|139|AC1 Active|2025-12-15
+CBTQ|t_cbtq_cust_user_prof_device_err|||DELETED|3|Pending activation otp sending pending authorization|2025-12-15
+CBTQ|t_cbtq_cust_user_prof_device_err|USER1|BLD|DELETED|4|BLD Blocked|2025-12-15
+CBTQ|t_cbtq_cust_user_prof_device_err|USER1|CA1|DELETED|3|CA1 Cancelled|2025-12-15
+CBTQ|t_cbtq_cust_user_prof_device_err|||INSERTED|1|Pending activation otp sending pending authorization|2025-12-15
+CBTQ|t_cbtq_prof_auth_attributes_err|||UPDATED|31|Pending activation otp sending pending authorization|2025-12-15
+CBTQ|t_cbtq_prof_auth_attributes_err|USER2|AC1|UPDATED|2|AC1 Active|2025-12-15
+CBTQ|t_cbtq_coexistence_user_err|||UPDATED|1|Pending activation otp sending pending authorization|2025-12-15
+CBTQ|t_cbtq_cust_user_profile_err|USER1|BLH|UPDATED|63|BLH Active blocked by helpdesk|2025-12-15
+CBTQ|t_cbtq_cust_user_profile_err|USER1|BLD|UPDATED|431|BLD Blocked|2025-12-15
+CBTQ|t_cbtq_cust_user_profile_err|USER1|PEA|UPDATED|1651|PEA Pending activation|2025-12-15
+CBTQ|t_cbtq_cust_user_profile_err|USER2|APA|UPDATED|12|APA Active pending activation|2025-12-15
+CBTQ|t_cbtq_cust_user_profile_err|USER1|DEX|UPDATED|15603|DEX Deleted logical|2025-12-15
+CBTQ|t_cbtq_cust_user_profile_err|||INSERTED|198|Pending activation otp sending pending authorization|2025-12-15
+CBTQ|t_cbtq_cust_user_profile_err|USER1|IBD|UPDATED|255|IBD Inactive blocked|2025-12-15
+CBTQ|t_cbtq_cust_user_profile_err|USER1|IA1|UPDATED|30435|IA1 Inactive active|2025-12-15
+CBTQ|t_cbtq_cust_user_profile_err|USER1|IBX|UPDATED|3718|IBX Inactive deleted logical|2025-12-15
+CBTQ|t_cbtq_cust_user_profile_err|USER1|PAC|UPDATED|7|PAC Pending activation cancelled|2025-12-15
+CBTQ|t_cbtq_cust_user_profile_err|USER2|AC1|INSERTED|87|AC1 Active|2025-12-15
+CBTQ|t_cbtq_cust_user_profile_err|||UPDATED|1328|Pending activation otp sending pending authorization|2025-12-15
+CBTQ|t_cbtq_cust_user_profile_err|USER1|PEV|UPDATED|24|PEV Pending validation|2025-12-15
+CBTQ|t_cbtq_cust_user_profile_err|USER2|AC1|UPDATED|293429|AC1 Active|2025-12-15
+CBTQ|t_cbtq_cust_user_profile_err|USER2|BLD|UPDATED|157|BLD Blocked|2025-12-15
+CBTQ|t_cbtq_cust_user_profile_err|USER1|IPA|UPDATED|7959|IPA Inactive pending activation|2025-12-15
+CBTQ|t_cbtq_cust_user_profile_err|USER1|PEI|UPDATED|46|PEI Pending information|2025-12-15
+CBTQ|t_cbtq_cust_user_profile_err|USER1|CAN|UPDATED|25464|CAN Cancelled by business|2025-12-15
+CBTQ|t_cbtq_cust_user_profile_err|USER1|IPG|UPDATED|2|IPG Inactive generated password|2025-12-15
+CBTQ|t_cbtq_cust_user_profile_err|USER1|ABL|UPDATED|1111|ABL Active blocked|2025-12-15
+CBTQ|t_cbtq_cust_user_profile_err|USER1|CA1|UPDATED|9138|CA1 Cancelled|2025-12-15
+CBTQ|t_cbtq_cust_user_profile_err|USER1|IBH|UPDATED|6|IBH Inactive blocked by helpdesk|2025-12-15
+CBTQ|t_cbtq_cust_user_profile_err|USER1|AC1|UPDATED|30552|AC1 Active|2025-12-15
+CBTQ|t_cbtq_cust_user_profile_err|USER1|IC1|UPDATED|8633|IC1 Inactive cancelled|2025-12-15
+CBTQ|t_cbtq_cust_user_profile_err|||DELETED|7|Pending activation otp sending pending authorization|2025-12-15
+CBTQ|t_cbtq_cust_usr_prof_channel_err|||UPDATED|28|Pending activation otp sending pending authorization|2025-12-15
+CBTQ|t_cbtq_user_err|||UPDATED|44|Pending activation otp sending pending authorization|2025-12-15
+CBTQ|t_cbtq_user_err|||UPDATED|603|Pending activation otp sending pending authorization|2025-12-26
+CBTQ|t_cbtq_user_err|||DELETED|592|Pending activation otp sending pending authorization|2025-12-26
+CBTQ|t_cbtq_prof_auth_attributes_err|||DELETED|592|Pending activation otp sending pending authorization|2025-12-26
+CBTQ|t_cbtq_prof_auth_attributes_err|||UPDATED|600|Pending activation otp sending pending authorization|2025-12-26
+CBTQ|t_cbtq_cust_user_profile_err|USER1|BLH|UPDATED|175|BLH Active blocked by helpdesk|2025-12-26
+CBTQ|t_cbtq_cust_user_profile_err|USER1|CAN|UPDATED|67164|CAN Cancelled by business|2025-12-26
+CBTQ|t_cbtq_cust_user_profile_err|USER2|AC1|UPDATED|659254|AC1 Active|2025-12-26
+CBTQ|t_cbtq_cust_user_profile_err|USER1|AC1|UPDATED|80530|AC1 Active|2025-12-26
+CBTQ|t_cbtq_cust_user_profile_err|USER1|IPG|UPDATED|4|IPG Inactive generated password|2025-12-26
+CBTQ|t_cbtq_cust_user_profile_err|USER1|PEI|UPDATED|70|PEI Pending information|2025-12-26
+CBTQ|t_cbtq_cust_user_profile_err|||UPDATED|2004|Pending activation otp sending pending authorization|2025-12-26
+CBTQ|t_cbtq_cust_user_profile_err|USER2|AC1|INSERTED|274|AC1 Active|2025-12-26
+CBTQ|t_cbtq_cust_user_profile_err|USER1|IBD|UPDATED|647|IBD Inactive blocked|2025-12-26
+CBTQ|t_cbtq_cust_user_profile_err|USER1|IA1|UPDATED|79980|IA1 Inactive active|2025-12-26
+CBTQ|t_cbtq_cust_user_profile_err|USER1|GEP|UPDATED|2|GEP Generated password|2025-12-26
+CBTQ|t_cbtq_cust_user_profile_err|USER1|IC1|UPDATED|22520|IC1 Inactive cancelled|2025-12-26
+CBTQ|t_cbtq_cust_user_profile_err|USER1|ABL|UPDATED|2895|ABL Active blocked|2025-12-26
+CBTQ|t_cbtq_cust_user_profile_err|USER1|CA1|UPDATED|24197|CA1 Cancelled|2025-12-26
+CBTQ|t_cbtq_cust_user_profile_err|USER1|PAC|UPDATED|16|PAC Pending activation cancelled|2025-12-26
+CBTQ|t_cbtq_cust_user_profile_err|USER1|PEV|UPDATED|80|PEV Pending validation|2025-12-26
+CBTQ|t_cbtq_cust_user_profile_err|USER2|BLD|UPDATED|248|BLD Blocked|2025-12-26
+CBTQ|t_cbtq_cust_user_profile_err|USER2|APA|UPDATED|4|APA Active pending activation|2025-12-26
+CBTQ|t_cbtq_cust_user_profile_err|||INSERTED|532|Pending activation otp sending pending authorization|2025-12-26
+CBTQ|t_cbtq_cust_user_profile_err|USER1|BLD|UPDATED|1027|BLD Blocked|2025-12-26
+CBTQ|t_cbtq_cust_user_profile_err|USER1|PEA|UPDATED|4339|PEA Pending activation|2025-12-26
+CBTQ|t_cbtq_cust_user_profile_err|USER1|IPA|UPDATED|20492|IPA Inactive pending activation|2025-12-26
+CBTQ|t_cbtq_cust_user_profile_err|USER1|IBH|UPDATED|23|IBH Inactive blocked by helpdesk|2025-12-26
+CBTQ|t_cbtq_cust_user_profile_err|USER1|IBX|UPDATED|9839|IBX Inactive deleted logical|2025-12-26
+CBTQ|t_cbtq_cust_user_profile_err|USER1|DEX|UPDATED|41252|DEX Deleted logical|2025-12-26
+CBTQ|t_cbtq_cust_user_profile_err|||DELETED|610|Pending activation otp sending pending authorization|2025-12-26
+CBTQ|t_cbtq_cust_usr_prof_channel_err|||DELETED|28|Pending activation otp sending pending authorization|2025-12-26
+CBTQ|t_cbtq_cust_usr_prof_channel_err|||UPDATED|14|Pending activation otp sending pending authorization|2025-12-26
+CBTQ|t_cbtq_coexistence_user_err|||DELETED|4|Pending activation otp sending pending authorization|2025-12-26
+CBTQ|t_cbtq_cust_user_prof_device_err|USER1|AC1|DELETED|76|AC1 Active|2025-12-26
+CBTQ|t_cbtq_cust_user_prof_device_err|USER1|BLD|DELETED|4|BLD Blocked|2025-12-26
+CBTQ|t_cbtq_cust_user_prof_device_err|||DELETED|1|Pending activation otp sending pending authorization|2025-12-26
+CBTQ|t_cbtq_cust_user_profile_err|USER1|IA1|UPDATED|19|IA1 Inactive active|2025-12-16
+CBTQ|t_cbtq_cust_user_profile_err|USER1|ABL|UPDATED|11|ABL Active blocked|2025-12-16
+CBTQ|t_cbtq_cust_user_profile_err|USER1|IC1|UPDATED|9|IC1 Inactive cancelled|2025-12-16
+CBTQ|t_cbtq_cust_user_profile_err|USER1|BLD|UPDATED|138|BLD Blocked|2025-12-16
+CBTQ|t_cbtq_cust_user_profile_err|||UPDATED|1315|Pending activation otp sending pending authorization|2025-12-16
+CBTQ|t_cbtq_cust_user_profile_err|USER1|BLH|UPDATED|2|BLH Active blocked by helpdesk|2025-12-16
+CBTQ|t_cbtq_cust_user_profile_err|USER2|BLD|DELETED|30|BLD Blocked|2025-12-16
+CBTQ|t_cbtq_cust_user_profile_err|USER2|APA|UPDATED|9|APA Active pending activation|2025-12-16
+CBTQ|t_cbtq_cust_user_profile_err|USER2|BLD|UPDATED|74|BLD Blocked|2025-12-16
+CBTQ|t_cbtq_cust_user_profile_err|USER1|DEX|UPDATED|1|DEX Deleted logical|2025-12-16
+CBTQ|t_cbtq_cust_user_profile_err|USER2|AC1|DELETED|497|AC1 Active|2025-12-16
+CBTQ|t_cbtq_cust_user_profile_err|||DELETED|89|Pending activation otp sending pending authorization|2025-12-16
+CBTQ|t_cbtq_cust_user_profile_err|USER1|PEA|UPDATED|41|PEA Pending activation|2025-12-16
+CBTQ|t_cbtq_cust_user_profile_err|USER2|AC1|UPDATED|554|AC1 Active|2025-12-16
+CBTQ|t_cbtq_cust_user_profile_err|USER1|IBX|UPDATED|1|IBX Inactive deleted logical|2025-12-16
+CBTQ|t_cbtq_cust_user_profile_err|USER1|PEV|UPDATED|4|PEV Pending validation|2025-12-16
+CBTQ|t_cbtq_cust_user_profile_err|USER1|CA1|UPDATED|6|CA1 Cancelled|2025-12-16
+CBTQ|t_cbtq_cust_user_profile_err|USER1|IPA|UPDATED|2|IPA Inactive pending activation|2025-12-16
+CBTQ|t_cbtq_cust_user_profile_err|USER1|AC1|UPDATED|57|AC1 Active|2025-12-16
+CBTQ|t_cbtq_cust_usr_prof_channel_err|||DELETED|14|Pending activation otp sending pending authorization|2025-12-16
+CBTQ|t_cbtq_cust_usr_prof_channel_err|||UPDATED|28|Pending activation otp sending pending authorization|2025-12-16
+CBTQ|t_cbtq_cust_user_prof_device_err|USER1|AC1|DELETED|102|AC1 Active|2025-12-16
+CBTQ|t_cbtq_cust_user_prof_device_err|USER1|BLD|DELETED|2|BLD Blocked|2025-12-16
+CBTQ|t_cbtq_prof_auth_attributes_err|||DELETED|89|Pending activation otp sending pending authorization|2025-12-16
+CBTQ|t_cbtq_prof_auth_attributes_err|USER2|BLD|UPDATED|30|BLD Blocked|2025-12-16
+CBTQ|t_cbtq_prof_auth_attributes_err|USER2|AC1|DELETED|497|AC1 Active|2025-12-16
+CBTQ|t_cbtq_prof_auth_attributes_err|||UPDATED|119|Pending activation otp sending pending authorization|2025-12-16
+CBTQ|t_cbtq_prof_auth_attributes_err|USER2|AC1|UPDATED|497|AC1 Active|2025-12-16
+CBTQ|t_cbtq_prof_auth_attributes_err|USER2|AC1|UPDATED|1|AC1 Active|2026-03-09
+CBTQ|t_cbtq_cust_user_profile_err|USER2|AC1|UPDATED|27|AC1 Active|2026-03-09
+CBTQ|t_cbtq_cust_user_profile_err|||UPDATED|5|Pending activation otp sending pending authorization|2026-03-09
+CBTQ|t_cbtq_cust_user_prof_device_err|USER1|AC1|DELETED|3|AC1 Active|2026-03-09
+CBTQ|t_cbtq_user_err|||UPDATED|287|Pending activation otp sending pending authorization|2025-12-30
+CBTQ|t_cbtq_user_err|||DELETED|256|Pending activation otp sending pending authorization|2025-12-30
+CBTQ|t_cbtq_user_err|USER2|AC1|INSERTED|2|AC1 Active|2025-12-30
+CBTQ|t_cbtq_cust_user_prof_device_err|USER1|AC1|DELETED|107|AC1 Active|2025-12-30
+CBTQ|t_cbtq_cust_user_prof_device_err|||DELETED|4|Pending activation otp sending pending authorization|2025-12-30
+CBTQ|t_cbtq_cust_user_prof_device_err|USER1|BLD|DELETED|3|BLD Blocked|2025-12-30
+CBTQ|t_cbtq_cust_user_prof_device_err|USER1|DEX|DELETED|1|DEX Deleted logical|2025-12-30
+CBTQ|t_cbtq_cust_usr_prof_channel_err|||UPDATED|39|Pending activation otp sending pending authorization|2025-12-30
+CBTQ|t_cbtq_cust_usr_prof_channel_err|||DELETED|4767|Pending activation otp sending pending authorization|2025-12-30
+CBTQ|t_cbtq_prof_auth_attributes_err|USER2|AC1|INSERTED|1|AC1 Active|2025-12-30
+CBTQ|t_cbtq_prof_auth_attributes_err|||DELETED|256|Pending activation otp sending pending authorization|2025-12-30
+CBTQ|t_cbtq_prof_auth_attributes_err|USER2|AC1|UPDATED|1|AC1 Active|2025-12-30
+CBTQ|t_cbtq_prof_auth_attributes_err|||UPDATED|273|Pending activation otp sending pending authorization|2025-12-30
+CBTQ|t_cbtq_cust_user_profile_err|USER1|ABL|UPDATED|11|ABL Active blocked|2025-12-30
+CBTQ|t_cbtq_cust_user_profile_err|USER1|BLH|UPDATED|2|BLH Active blocked by helpdesk|2025-12-30
+CBTQ|t_cbtq_cust_user_profile_err|USER1|IPA|UPDATED|2|IPA Inactive pending activation|2025-12-30
+CBTQ|t_cbtq_cust_user_profile_err|USER1|PEA|UPDATED|40|PEA Pending activation|2025-12-30
+CBTQ|t_cbtq_cust_user_profile_err|USER1|IBX|UPDATED|1|IBX Inactive deleted logical|2025-12-30
+CBTQ|t_cbtq_cust_user_profile_err|USER1|PEV|UPDATED|4|PEV Pending validation|2025-12-30
+CBTQ|t_cbtq_cust_user_profile_err|USER1|IC1|UPDATED|9|IC1 Inactive cancelled|2025-12-30
+CBTQ|t_cbtq_cust_user_profile_err|USER1|IA1|UPDATED|19|IA1 Inactive active|2025-12-30
+CBTQ|t_cbtq_cust_user_profile_err|||DELETED|348|Pending activation otp sending pending authorization|2025-12-30
+CBTQ|t_cbtq_cust_user_profile_err|USER2|BLD|UPDATED|43|BLD Blocked|2025-12-30
+CBTQ|t_cbtq_cust_user_profile_err|USER2|AC1|UPDATED|49|AC1 Active|2025-12-30
+CBTQ|t_cbtq_cust_user_profile_err|USER1|CA1|UPDATED|5|CA1 Cancelled|2025-12-30
+CBTQ|t_cbtq_cust_user_profile_err|||UPDATED|2273|Pending activation otp sending pending authorization|2025-12-30
+CBTQ|t_cbtq_cust_user_profile_err|USER2|APA|UPDATED|9|APA Active pending activation|2025-12-30
+CBTQ|t_cbtq_cust_user_profile_err|USER1|BLD|UPDATED|138|BLD Blocked|2025-12-30
+CBTQ|t_cbtq_cust_user_profile_err|USER1|DEX|UPDATED|1|DEX Deleted logical|2025-12-30
+CBTQ|t_cbtq_cust_user_profile_err|USER2|AC1|INSERTED|1|AC1 Active|2025-12-30
+CBTQ|t_cbtq_cust_user_profile_err|USER1|AC1|UPDATED|54|AC1 Active|2025-12-30
+CBTQ|t_cbtq_coexistence_user_err|USER2|AC1|INSERTED|1|AC1 Active|2025-12-30
+CBTQ|t_cbtq_coexistence_user_err|||DELETED|681|Pending activation otp sending pending authorization|2025-12-30
+CBTQ|t_cbtq_prof_auth_attributes_err|||UPDATED|4|Pending activation otp sending pending authorization|2026-03-04
+CBTQ|t_cbtq_prof_auth_attributes_err|USER1|PEA|UPDATED|10|PEA Pending activation|2026-03-04
+CBTQ|t_cbtq_prof_auth_attributes_err|USER2|AC1|UPDATED|2|AC1 Active|2026-03-04
+CBTQ|t_cbtq_cust_user_profile_err|USER2|APA|UPDATED|1|APA Active pending activation|2026-03-04
+CBTQ|t_cbtq_cust_user_profile_err|||UPDATED|5|Pending activation otp sending pending authorization|2026-03-04
+CBTQ|t_cbtq_cust_user_profile_err|USER2|AC1|UPDATED|43|AC1 Active|2026-03-04
+CBTQ|t_cbtq_user_err|USER1|IPA|UPDATED|1|IPA Inactive pending activation|2026-03-04
+CBTQ|t_cbtq_user_err|||UPDATED|4|Pending activation otp sending pending authorization|2026-03-04
+CBTQ|t_cbtq_cust_user_prof_device_err|USER1|CAN|DELETED|1|CAN Cancelled by business|2026-03-04
+CBTQ|t_cbtq_cust_user_prof_device_err|USER1|AC1|DELETED|88|AC1 Active|2026-03-04
+CBTQ|t_cbtq_cust_usr_prof_channel_err|||UPDATED|7|Pending activation otp sending pending authorization|2026-02-28
+CBTQ|t_cbtq_cust_usr_prof_channel_err|||DELETED|749|Pending activation otp sending pending authorization|2026-02-28
+CBTQ|t_cbtq_user_err|||DELETED|107|Pending activation otp sending pending authorization|2026-02-28
+CBTQ|t_cbtq_user_err|||UPDATED|1|Pending activation otp sending pending authorization|2026-02-28
+CBTQ|t_cbtq_coexistence_user_err|||DELETED|107|Pending activation otp sending pending authorization|2026-02-28
+CBTQ|t_cbtq_coexistence_user_err|||UPDATED|1|Pending activation otp sending pending authorization|2026-02-28
+CBTQ|t_cbtq_cust_user_profile_err|||UPDATED|7|Pending activation otp sending pending authorization|2026-02-28
+CBTQ|t_cbtq_cust_user_profile_err|USER2|APA|UPDATED|1|APA Active pending activation|2026-02-28
+CBTQ|t_cbtq_cust_user_profile_err|||DELETED|107|Pending activation otp sending pending authorization|2026-02-28
+CBTQ|t_cbtq_cust_user_profile_err|USER2|AC1|UPDATED|57|AC1 Active|2026-02-28
+CBTQ|t_cbtq_prof_auth_attributes_err|||UPDATED|2|Pending activation otp sending pending authorization|2026-02-28
+CBTQ|t_cbtq_prof_auth_attributes_err|||DELETED|107|Pending activation otp sending pending authorization|2026-02-28
+CBTQ|t_cbtq_prof_auth_attributes_err|USER2|AC1|UPDATED|2|AC1 Active|2026-02-17
+CBTQ|t_cbtq_cust_user_prof_device_err|USER1|BLD|DELETED|2|BLD Blocked|2026-02-17
+CBTQ|t_cbtq_cust_user_prof_device_err|USER1|AC1|DELETED|79|AC1 Active|2026-02-17
+CBTQ|t_cbtq_cust_user_prof_device_err|||DELETED|8|Pending activation otp sending pending authorization|2026-02-17
+CBTQ|t_cbtq_cust_user_profile_err|USER2|APA|UPDATED|1|APA Active pending activation|2026-02-17
+CBTQ|t_cbtq_cust_user_profile_err|||UPDATED|1|Pending activation otp sending pending authorization|2026-02-17
+CBTQ|t_cbtq_cust_user_profile_err|USER2|AC1|UPDATED|45|AC1 Active|2026-02-17
+CBTQ|t_cbtq_cust_usr_prof_channel_err|USER2|AC1|UPDATED|1|AC1 Active|2026-03-17
+CBTQ|t_cbtq_cust_usr_prof_channel_err|||DELETED|1862|Pending activation otp sending pending authorization|2026-03-17
+CBTQ|t_cbtq_cust_user_prof_device_err|USER1|CAN|INSERTED|1|CAN Cancelled by business|2026-03-17
+CBTQ|t_cbtq_user_err|||DELETED|266|Pending activation otp sending pending authorization|2026-03-17
+CBTQ|t_cbtq_prof_auth_attributes_err|USER2|AC1|UPDATED|2|AC1 Active|2026-03-17
+CBTQ|t_cbtq_prof_auth_attributes_err|||DELETED|266|Pending activation otp sending pending authorization|2026-03-17
+CBTQ|t_cbtq_cust_user_profile_err|USER2|AC1|UPDATED|39|AC1 Active|2026-03-17
+CBTQ|t_cbtq_cust_user_profile_err|||UPDATED|6|Pending activation otp sending pending authorization|2026-03-17
+CBTQ|t_cbtq_cust_user_profile_err|||DELETED|266|Pending activation otp sending pending authorization|2026-03-17
+CBTQ|t_cbtq_cust_user_profile_err|USER1|AC1|UPDATED|1|AC1 Active|2026-03-17
+CBTQ|t_cbtq_cust_user_profile_err|USER2|APA|UPDATED|1|APA Active pending activation|2026-02-08
+CBTQ|t_cbtq_cust_user_profile_err|||UPDATED|2|Pending activation otp sending pending authorization|2026-02-08
+CBTQ|t_cbtq_cust_user_profile_err|USER2|AC1|UPDATED|31|AC1 Active|2026-02-08
+CBTQ|t_cbtq_cust_user_prof_device_err|USER1|BLD|DELETED|2|BLD Blocked|2026-02-08
+CBTQ|t_cbtq_cust_user_prof_device_err|USER1|AC1|DELETED|8|AC1 Active|2026-02-08
+CBTQ|t_cbtq_cust_user_profile_err|USER1|BLH|UPDATED|2|BLH Active blocked by helpdesk|2025-12-27
+CBTQ|t_cbtq_cust_user_profile_err|USER1|BLD|UPDATED|138|BLD Blocked|2025-12-27
+CBTQ|t_cbtq_cust_user_profile_err|USER1|DEX|UPDATED|1|DEX Deleted logical|2025-12-27
+CBTQ|t_cbtq_cust_user_profile_err|USER1|CA1|UPDATED|6|CA1 Cancelled|2025-12-27
+CBTQ|t_cbtq_cust_user_profile_err|USER2|BLD|UPDATED|37|BLD Blocked|2025-12-27
+CBTQ|t_cbtq_cust_user_profile_err|USER2|APA|UPDATED|8|APA Active pending activation|2025-12-27
+CBTQ|t_cbtq_cust_user_profile_err|USER1|IPA|UPDATED|2|IPA Inactive pending activation|2025-12-27
+CBTQ|t_cbtq_cust_user_profile_err|USER1|IC1|UPDATED|9|IC1 Inactive cancelled|2025-12-27
+CBTQ|t_cbtq_cust_user_profile_err|USER1|AC1|UPDATED|55|AC1 Active|2025-12-27
+CBTQ|t_cbtq_cust_user_profile_err|||DELETED|17|Pending activation otp sending pending authorization|2025-12-27
+CBTQ|t_cbtq_cust_user_profile_err|USER1|PEV|UPDATED|4|PEV Pending validation|2025-12-27
+CBTQ|t_cbtq_cust_user_profile_err|USER1|IA1|UPDATED|19|IA1 Inactive active|2025-12-27
+CBTQ|t_cbtq_cust_user_profile_err|USER1|ABL|UPDATED|11|ABL Active blocked|2025-12-27
+CBTQ|t_cbtq_cust_user_profile_err|USER1|PEA|UPDATED|40|PEA Pending activation|2025-12-27
+CBTQ|t_cbtq_cust_user_profile_err|USER1|IBX|UPDATED|1|IBX Inactive deleted logical|2025-12-27
+CBTQ|t_cbtq_cust_user_profile_err|USER2|AC1|UPDATED|38|AC1 Active|2025-12-27
+CBTQ|t_cbtq_cust_user_profile_err|||UPDATED|1350|Pending activation otp sending pending authorization|2025-12-27
+CBTQ|t_cbtq_coexistence_user_err|||DELETED|585|Pending activation otp sending pending authorization|2025-12-27
+CBTQ|t_cbtq_user_err|||UPDATED|13|Pending activation otp sending pending authorization|2025-12-27
+CBTQ|t_cbtq_cust_user_prof_device_err|USER1|AC1|DELETED|21|AC1 Active|2025-12-27
+CBTQ|t_cbtq_prof_auth_attributes_err|||UPDATED|12|Pending activation otp sending pending authorization|2025-12-27
+CBTQ|t_cbtq_prof_auth_attributes_err|USER2|AC1|UPDATED|1|AC1 Active|2025-12-27
+CBTQ|t_cbtq_cust_usr_prof_channel_err|||DELETED|4095|Pending activation otp sending pending authorization|2025-12-27
+CBTQ|t_cbtq_cust_usr_prof_channel_err|||UPDATED|10|Pending activation otp sending pending authorization|2025-12-27
+CBTQ|t_cbtq_cust_user_prof_device_err|USER1|AC1|DELETED|7|AC1 Active|2026-03-01
+CBTQ|t_cbtq_cust_user_profile_err|USER2|APA|UPDATED|1|APA Active pending activation|2026-03-01
+CBTQ|t_cbtq_cust_user_profile_err|USER2|AC1|UPDATED|33|AC1 Active|2026-03-01
+CBTQ|t_cbtq_cust_user_profile_err|||UPDATED|6|Pending activation otp sending pending authorization|2026-03-01
+CBTQ|t_cbtq_user_err|||DELETED|16|Pending activation otp sending pending authorization|2026-02-27
+CBTQ|t_cbtq_prof_auth_attributes_err|||DELETED|16|Pending activation otp sending pending authorization|2026-02-27
+CBTQ|t_cbtq_cust_usr_prof_channel_err|||DELETED|112|Pending activation otp sending pending authorization|2026-02-27
+CBTQ|t_cbtq_cust_user_profile_err|||DELETED|16|Pending activation otp sending pending authorization|2026-02-27
+CBTQ|t_cbtq_cust_user_profile_err|USER2|APA|UPDATED|1|APA Active pending activation|2026-02-27
+CBTQ|t_cbtq_cust_user_profile_err|USER2|AC1|UPDATED|64|AC1 Active|2026-02-27
+CBTQ|t_cbtq_cust_user_profile_err|||UPDATED|6|Pending activation otp sending pending authorization|2026-02-27
+CBTQ|t_cbtq_coexistence_user_err|||DELETED|16|Pending activation otp sending pending authorization|2026-02-27
+CBTQ|t_cbtq_cust_user_prof_device_err|USER1|CA1|DELETED|1|CA1 Cancelled|2026-02-27
+CBTQ|t_cbtq_cust_user_prof_device_err|USER1|BLD|DELETED|1|BLD Blocked|2026-02-27
+CBTQ|t_cbtq_cust_user_prof_device_err|||DELETED|25|Pending activation otp sending pending authorization|2026-02-27
+CBTQ|t_cbtq_cust_user_prof_device_err|USER1|AC1|DELETED|85|AC1 Active|2026-02-27
+CBTQ|t_cbtq_cust_user_profile_err|USER2|AC1|UPDATED|45|AC1 Active|2026-02-20
+CBTQ|t_cbtq_cust_user_profile_err|||UPDATED|1|Pending activation otp sending pending authorization|2026-02-20
+CBTQ|t_cbtq_cust_user_profile_err|USER2|APA|UPDATED|2|APA Active pending activation|2026-02-20
+CBTQ|t_cbtq_cust_user_prof_device_err|||DELETED|21|Pending activation otp sending pending authorization|2026-02-20
+CBTQ|t_cbtq_cust_user_prof_device_err|USER1|PEA|INSERTED|1|PEA Pending activation|2026-02-20
+CBTQ|t_cbtq_cust_user_prof_device_err|USER1|AC1|DELETED|71|AC1 Active|2026-02-20
+CBTQ|t_cbtq_cust_usr_prof_channel_err|||DELETED|2345|Pending activation otp sending pending authorization|2026-01-07
+CBTQ|t_cbtq_cust_usr_prof_channel_err|||UPDATED|9|Pending activation otp sending pending authorization|2026-01-07
+CBTQ|t_cbtq_cust_user_profile_err|USER1|IPA|UPDATED|2|IPA Inactive pending activation|2026-01-07
+CBTQ|t_cbtq_cust_user_profile_err|USER1|PEA|UPDATED|40|PEA Pending activation|2026-01-07
+CBTQ|t_cbtq_cust_user_profile_err|USER1|IA1|UPDATED|19|IA1 Inactive active|2026-01-07
+CBTQ|t_cbtq_cust_user_profile_err|USER1|AC1|UPDATED|54|AC1 Active|2026-01-07
+CBTQ|t_cbtq_cust_user_profile_err|USER2|AC1|INSERTED|1|AC1 Active|2026-01-07
+CBTQ|t_cbtq_cust_user_profile_err|USER1|ABL|UPDATED|11|ABL Active blocked|2026-01-07
+CBTQ|t_cbtq_cust_user_profile_err|USER1|IC1|UPDATED|9|IC1 Inactive cancelled|2026-01-07
+CBTQ|t_cbtq_cust_user_profile_err|USER2|AC1|UPDATED|38|AC1 Active|2026-01-07
+CBTQ|t_cbtq_cust_user_profile_err|USER1|DEX|UPDATED|1|DEX Deleted logical|2026-01-07
+CBTQ|t_cbtq_cust_user_profile_err|||DELETED|5|Pending activation otp sending pending authorization|2026-01-07
+CBTQ|t_cbtq_cust_user_profile_err|||UPDATED|1419|Pending activation otp sending pending authorization|2026-01-07
+CBTQ|t_cbtq_cust_user_profile_err|USER1|PEV|UPDATED|4|PEV Pending validation|2026-01-07
+CBTQ|t_cbtq_cust_user_profile_err|USER2|BLD|UPDATED|24|BLD Blocked|2026-01-07
+CBTQ|t_cbtq_cust_user_profile_err|USER1|BLH|UPDATED|2|BLH Active blocked by helpdesk|2026-01-07
+CBTQ|t_cbtq_cust_user_profile_err|USER1|BLD|UPDATED|135|BLD Blocked|2026-01-07
+CBTQ|t_cbtq_cust_user_profile_err|USER1|CA1|UPDATED|5|CA1 Cancelled|2026-01-07
+CBTQ|t_cbtq_cust_user_profile_err|USER1|IBX|UPDATED|1|IBX Inactive deleted logical|2026-01-07
+CBTQ|t_cbtq_cust_user_profile_err|USER2|APA|UPDATED|7|APA Active pending activation|2026-01-07
+CBTQ|t_cbtq_coexistence_user_err|||DELETED|335|Pending activation otp sending pending authorization|2026-01-07
+CBTQ|t_cbtq_cust_user_prof_device_err|USER1|BLD|DELETED|2|BLD Blocked|2026-01-07
+CBTQ|t_cbtq_cust_user_prof_device_err|||DELETED|1|Pending activation otp sending pending authorization|2026-01-07
+CBTQ|t_cbtq_cust_user_prof_device_err|USER1|AC1|DELETED|68|AC1 Active|2026-01-07
+CBTQ|t_cbtq_prof_auth_attributes_err|||DELETED|4|Pending activation otp sending pending authorization|2026-01-07
+CBTQ|t_cbtq_prof_auth_attributes_err|||UPDATED|11|Pending activation otp sending pending authorization|2026-01-07
+CBTQ|t_cbtq_user_err|||UPDATED|20|Pending activation otp sending pending authorization|2026-01-07
+CBTQ|t_cbtq_user_err|||DELETED|1|Pending activation otp sending pending authorization|2026-01-07
+CBTQ|t_cbtq_cust_usr_prof_channel_err|||DELETED|1134|Pending activation otp sending pending authorization|2026-02-07
+CBTQ|t_cbtq_cust_user_prof_device_err|||DELETED|162|Pending activation otp sending pending authorization|2026-02-07
+CBTQ|t_cbtq_cust_user_prof_device_err|USER1|AC1|DELETED|27|AC1 Active|2026-02-07
+CBTQ|t_cbtq_cust_user_prof_device_err|USER1|BLD|DELETED|1|BLD Blocked|2026-02-07
+CBTQ|t_cbtq_coexistence_user_err|||DELETED|162|Pending activation otp sending pending authorization|2026-02-07
+CBTQ|t_cbtq_cust_user_profile_err|||UPDATED|2|Pending activation otp sending pending authorization|2026-02-07
+CBTQ|t_cbtq_cust_user_profile_err|USER2|APA|UPDATED|2|APA Active pending activation|2026-02-07
+CBTQ|t_cbtq_cust_user_profile_err|USER2|AC1|UPDATED|32|AC1 Active|2026-02-07
+CBTQ|t_cbtq_cust_user_prof_device_err|USER1|CA1|DELETED|1|CA1 Cancelled|2026-02-23
+CBTQ|t_cbtq_cust_user_prof_device_err|||DELETED|11|Pending activation otp sending pending authorization|2026-02-23
+CBTQ|t_cbtq_cust_user_prof_device_err|USER1|BLD|DELETED|1|BLD Blocked|2026-02-23
+CBTQ|t_cbtq_cust_user_prof_device_err|USER1|AC1|DELETED|72|AC1 Active|2026-02-23
+CBTQ|t_cbtq_user_err|USER2|AC1|UPDATED|13|AC1 Active|2026-02-23
+CBTQ|t_cbtq_user_err|USER2|AC1|INSERTED|41045|AC1 Active|2026-02-23
+CBTQ|t_cbtq_user_err|USER2|BLD|INSERTED|1405|BLD Blocked|2026-02-23
+CBTQ|t_cbtq_cust_usr_prof_channel_err|USER2|BLD|INSERTED|9835|BLD Blocked|2026-02-23
+CBTQ|t_cbtq_cust_usr_prof_channel_err|USER2|AC1|INSERTED|287315|AC1 Active|2026-02-23
+CBTQ|t_cbtq_prof_auth_attributes_err|USER2|BLD|INSERTED|1405|BLD Blocked|2026-02-23
+CBTQ|t_cbtq_prof_auth_attributes_err|USER2|AC1|INSERTED|41045|AC1 Active|2026-02-23
+CBTQ|t_cbtq_prof_auth_attributes_err|USER2|AC1|UPDATED|13|AC1 Active|2026-02-23
+CBTQ|t_cbtq_cust_user_profile_err|USER2|AC1|INSERTED|41045|AC1 Active|2026-02-23
+CBTQ|t_cbtq_cust_user_profile_err|||UPDATED|1|Pending activation otp sending pending authorization|2026-02-23
+CBTQ|t_cbtq_cust_user_profile_err|USER2|AC1|UPDATED|197|AC1 Active|2026-02-23
+CBTQ|t_cbtq_cust_user_profile_err|USER2|BLD|INSERTED|1405|BLD Blocked|2026-02-23
+CBTQ|t_cbtq_cust_user_profile_err|USER2|APA|UPDATED|1|APA Active pending activation|2026-02-23
+CBTQ|t_cbtq_prof_auth_attributes_err|USER2|AC1|UPDATED|1|AC1 Active|2025-12-17
+CBTQ|t_cbtq_prof_auth_attributes_err|||UPDATED|214|Pending activation otp sending pending authorization|2025-12-17
+CBTQ|t_cbtq_prof_auth_attributes_err|||DELETED|189|Pending activation otp sending pending authorization|2025-12-17
+CBTQ|t_cbtq_cust_user_profile_err|USER1|IC1|UPDATED|11784|IC1 Inactive cancelled|2025-12-17
+CBTQ|t_cbtq_cust_user_profile_err|USER1|AC1|UPDATED|41721|AC1 Active|2025-12-17
+CBTQ|t_cbtq_cust_user_profile_err|USER1|IPG|UPDATED|2|IPG Inactive generated password|2025-12-17
+CBTQ|t_cbtq_cust_user_profile_err|USER1|DEX|UPDATED|21423|DEX Deleted logical|2025-12-17
+CBTQ|t_cbtq_cust_user_profile_err|USER1|BLH|UPDATED|88|BLH Active blocked by helpdesk|2025-12-17
+CBTQ|t_cbtq_cust_user_profile_err|USER1|IBD|UPDATED|348|IBD Inactive blocked|2025-12-17
+CBTQ|t_cbtq_cust_user_profile_err|USER1|IBX|UPDATED|5098|IBX Inactive deleted logical|2025-12-17
+CBTQ|t_cbtq_cust_user_profile_err|||DELETED|563|Pending activation otp sending pending authorization|2025-12-17
+CBTQ|t_cbtq_cust_user_profile_err|USER1|IBH|UPDATED|8|IBH Inactive blocked by helpdesk|2025-12-17
+CBTQ|t_cbtq_cust_user_profile_err|USER1|ABL|UPDATED|1491|ABL Active blocked|2025-12-17
+CBTQ|t_cbtq_cust_user_profile_err|USER1|PAC|UPDATED|14|PAC Pending activation cancelled|2025-12-17
+CBTQ|t_cbtq_cust_user_profile_err|USER1|IPA|UPDATED|10817|IPA Inactive pending activation|2025-12-17
+CBTQ|t_cbtq_cust_user_profile_err|USER1|PEA|UPDATED|2268|PEA Pending activation|2025-12-17
+CBTQ|t_cbtq_cust_user_profile_err|||UPDATED|1285|Pending activation otp sending pending authorization|2025-12-17
+CBTQ|t_cbtq_cust_user_profile_err|USER1|IA1|UPDATED|41516|IA1 Inactive active|2025-12-17
+CBTQ|t_cbtq_cust_user_profile_err|USER1|CA1|UPDATED|12601|CA1 Cancelled|2025-12-17
+CBTQ|t_cbtq_cust_user_profile_err|USER2|AC1|INSERTED|185|AC1 Active|2025-12-17
+CBTQ|t_cbtq_cust_user_profile_err|||INSERTED|262|Pending activation otp sending pending authorization|2025-12-17
+CBTQ|t_cbtq_cust_user_profile_err|USER2|APA|UPDATED|9|APA Active pending activation|2025-12-17
+CBTQ|t_cbtq_cust_user_profile_err|USER1|PEV|UPDATED|33|PEV Pending validation|2025-12-17
+CBTQ|t_cbtq_cust_user_profile_err|USER2|BLD|UPDATED|146|BLD Blocked|2025-12-17
+CBTQ|t_cbtq_cust_user_profile_err|USER1|PEI|UPDATED|50|PEI Pending information|2025-12-17
+CBTQ|t_cbtq_cust_user_profile_err|USER1|CAN|UPDATED|34880|CAN Cancelled by business|2025-12-17
+CBTQ|t_cbtq_cust_user_profile_err|USER2|AC1|UPDATED|331552|AC1 Active|2025-12-17
+CBTQ|t_cbtq_cust_user_profile_err|USER1|BLD|UPDATED|515|BLD Blocked|2025-12-17
+CBTQ|t_cbtq_coexistence_user_err|||DELETED|3|Pending activation otp sending pending authorization|2025-12-17
+CBTQ|t_cbtq_coexistence_user_err|||UPDATED|1|Pending activation otp sending pending authorization|2025-12-17
+CBTQ|t_cbtq_user_err|||DELETED|188|Pending activation otp sending pending authorization|2025-12-17
+CBTQ|t_cbtq_user_err|||UPDATED|223|Pending activation otp sending pending authorization|2025-12-17
+CBTQ|t_cbtq_cust_usr_prof_channel_err|||DELETED|4312|Pending activation otp sending pending authorization|2025-12-17
+CBTQ|t_cbtq_cust_usr_prof_channel_err|USER2|AC1|UPDATED|4|AC1 Active|2025-12-17
+CBTQ|t_cbtq_cust_usr_prof_channel_err|||UPDATED|63|Pending activation otp sending pending authorization|2025-12-17
+CBTQ|t_cbtq_cust_user_prof_device_err|USER1|CA1|DELETED|2|CA1 Cancelled|2025-12-17
+CBTQ|t_cbtq_cust_user_prof_device_err|USER1|BLD|DELETED|5|BLD Blocked|2025-12-17
+CBTQ|t_cbtq_cust_user_prof_device_err|USER1|DEX|DELETED|1|DEX Deleted logical|2025-12-17
+CBTQ|t_cbtq_cust_user_prof_device_err|USER1|AC1|DELETED|84|AC1 Active|2025-12-17
+CBTQ|t_cbtq_cust_user_prof_device_err|||DELETED|3|Pending activation otp sending pending authorization|2025-12-17
+CBTQ|t_cbtq_cust_user_profile_err|USER2|AC1|UPDATED|29|AC1 Active|2026-03-15
+CBTQ|t_cbtq_cust_user_profile_err|||UPDATED|7|Pending activation otp sending pending authorization|2026-03-15
+CBTQ|t_cbtq_cust_usr_prof_channel_err|USER2|AC1|UPDATED|1|AC1 Active|2026-02-12
+CBTQ|t_cbtq_cust_usr_prof_channel_err|||DELETED|777|Pending activation otp sending pending authorization|2026-02-12
+CBTQ|t_cbtq_cust_usr_prof_channel_err|||UPDATED|2|Pending activation otp sending pending authorization|2026-02-12
+CBTQ|t_cbtq_cust_user_profile_err|||DELETED|147|Pending activation otp sending pending authorization|2026-02-12
+CBTQ|t_cbtq_cust_user_profile_err|USER2|AC1|UPDATED|46|AC1 Active|2026-02-12
+CBTQ|t_cbtq_cust_user_profile_err|||UPDATED|148|Pending activation otp sending pending authorization|2026-02-12
+CBTQ|t_cbtq_cust_user_profile_err|USER2|APA|UPDATED|1|APA Active pending activation|2026-02-12
+CBTQ|t_cbtq_prof_auth_attributes_err|||UPDATED|147|Pending activation otp sending pending authorization|2026-02-12
+CBTQ|t_cbtq_prof_auth_attributes_err|||DELETED|147|Pending activation otp sending pending authorization|2026-02-12
+CBTQ|t_cbtq_prof_auth_attributes_err|USER2|AC1|UPDATED|1|AC1 Active|2026-02-12
+CBTQ|t_cbtq_cust_user_prof_device_err|USER1|CA1|DELETED|1|CA1 Cancelled|2026-02-12
+CBTQ|t_cbtq_cust_user_prof_device_err|USER1|DEX|DELETED|2|DEX Deleted logical|2026-02-12
+CBTQ|t_cbtq_cust_user_prof_device_err|USER1|BLD|DELETED|1|BLD Blocked|2026-02-12
+CBTQ|t_cbtq_cust_user_prof_device_err|USER1|AC1|DELETED|71|AC1 Active|2026-02-12
+CBTQ|t_cbtq_user_err|||DELETED|147|Pending activation otp sending pending authorization|2026-02-12
+CBTQ|t_cbtq_user_err|||UPDATED|147|Pending activation otp sending pending authorization|2026-02-12
+CBTQ|t_cbtq_coexistence_user_err|||DELETED|111|Pending activation otp sending pending authorization|2026-02-12
+CBTQ|t_cbtq_cust_user_prof_device_err|||DELETED|5|Pending activation otp sending pending authorization|2026-02-25
+CBTQ|t_cbtq_cust_user_prof_device_err|USER1|AC1|DELETED|62|AC1 Active|2026-02-25
+CBTQ|t_cbtq_cust_user_prof_device_err|USER1|BLD|DELETED|1|BLD Blocked|2026-02-25
+CBTQ|t_cbtq_cust_user_profile_err|USER2|AC1|UPDATED|38|AC1 Active|2026-02-25
+CBTQ|t_cbtq_cust_user_profile_err|USER2|APA|UPDATED|1|APA Active pending activation|2026-02-25
+CBTQ|t_cbtq_cust_user_profile_err|||UPDATED|4|Pending activation otp sending pending authorization|2026-02-25
+CBTQ|t_cbtq_cust_user_profile_err|USER1|PEA|UPDATED|1|PEA Pending activation|2026-02-25
+CBTQ|t_cbtq_cust_usr_prof_channel_err|||UPDATED|21|Pending activation otp sending pending authorization|2026-02-24
+CBTQ|t_cbtq_cust_user_profile_err|USER2|APA|UPDATED|1|APA Active pending activation|2026-02-24
+CBTQ|t_cbtq_cust_user_profile_err|||UPDATED|5|Pending activation otp sending pending authorization|2026-02-24
+CBTQ|t_cbtq_cust_user_profile_err|USER2|AC1|UPDATED|40|AC1 Active|2026-02-24
+CBTQ|t_cbtq_cust_user_prof_device_err|USER1|CA1|DELETED|2|CA1 Cancelled|2026-02-24
+CBTQ|t_cbtq_cust_user_prof_device_err|||DELETED|7|Pending activation otp sending pending authorization|2026-02-24
+CBTQ|t_cbtq_cust_user_prof_device_err|USER1|AC1|DELETED|79|AC1 Active|2026-02-24
+CBTQ|t_cbtq_coexistence_user_err|||UPDATED|3|Pending activation otp sending pending authorization|2026-02-24
+CBTQ|t_cbtq_prof_auth_attributes_err|USER2|AC1|UPDATED|2|AC1 Active|2026-02-24
+CBTQ|t_cbtq_prof_auth_attributes_err|||UPDATED|3|Pending activation otp sending pending authorization|2026-02-24
+CBTQ|t_cbtq_user_err|||UPDATED|3|Pending activation otp sending pending authorization|2026-02-24
+CBTQ|t_cbtq_prof_auth_attributes_err|||DELETED|1|Pending activation otp sending pending authorization|2026-03-02
+CBTQ|t_cbtq_cust_user_profile_err|USER2|APA|UPDATED|1|APA Active pending activation|2026-03-02
+CBTQ|t_cbtq_cust_user_profile_err|||DELETED|1|Pending activation otp sending pending authorization|2026-03-02
+CBTQ|t_cbtq_cust_user_profile_err|||UPDATED|7|Pending activation otp sending pending authorization|2026-03-02
+CBTQ|t_cbtq_cust_user_profile_err|USER2|AC1|UPDATED|48|AC1 Active|2026-03-02
+CBTQ|t_cbtq_cust_usr_prof_channel_err|||DELETED|7|Pending activation otp sending pending authorization|2026-03-02
+CBTQ|t_cbtq_user_err|||DELETED|1|Pending activation otp sending pending authorization|2026-03-02
+CBTQ|t_cbtq_coexistence_user_err|||DELETED|1|Pending activation otp sending pending authorization|2026-03-02
+CBTQ|t_cbtq_cust_user_prof_device_err|USER1|AC1|DELETED|100|AC1 Active|2026-03-02
+CBTQ|t_cbtq_cust_user_prof_device_err|USER1|BLD|DELETED|1|BLD Blocked|2026-03-02
+CBTQ|t_cbtq_user_err|||UPDATED|113|Pending activation otp sending pending authorization|2026-02-11
+CBTQ|t_cbtq_user_err|||DELETED|114|Pending activation otp sending pending authorization|2026-02-11
+CBTQ|t_cbtq_cust_user_profile_err|USER2|AC1|UPDATED|29|AC1 Active|2026-02-11
+CBTQ|t_cbtq_cust_user_profile_err|||DELETED|114|Pending activation otp sending pending authorization|2026-02-11
+CBTQ|t_cbtq_cust_user_profile_err|USER2|APA|UPDATED|1|APA Active pending activation|2026-02-11
+CBTQ|t_cbtq_cust_user_profile_err|||UPDATED|114|Pending activation otp sending pending authorization|2026-02-11
+CBTQ|t_cbtq_cust_user_prof_device_err|USER1|BLD|DELETED|2|BLD Blocked|2026-02-11
+CBTQ|t_cbtq_cust_user_prof_device_err|USER1|AC1|DELETED|93|AC1 Active|2026-02-11
+CBTQ|t_cbtq_prof_auth_attributes_err|||DELETED|114|Pending activation otp sending pending authorization|2026-02-11
+CBTQ|t_cbtq_prof_auth_attributes_err|USER2|AC1|UPDATED|1|AC1 Active|2026-02-11
+CBTQ|t_cbtq_prof_auth_attributes_err|||UPDATED|113|Pending activation otp sending pending authorization|2026-02-11
+CBTQ|t_cbtq_cust_usr_prof_channel_err|||DELETED|896|Pending activation otp sending pending authorization|2026-02-11
+CBTQ|t_cbtq_prof_auth_attributes_err|USER2|AC1|UPDATED|2|AC1 Active|2025-12-24
+CBTQ|t_cbtq_prof_auth_attributes_err|||DELETED|242|Pending activation otp sending pending authorization|2025-12-24
+CBTQ|t_cbtq_prof_auth_attributes_err|USER2|AC1|INSERTED|1|AC1 Active|2025-12-24
+CBTQ|t_cbtq_prof_auth_attributes_err|||UPDATED|252|Pending activation otp sending pending authorization|2025-12-24
+CBTQ|t_cbtq_cust_usr_prof_channel_err|||DELETED|1792|Pending activation otp sending pending authorization|2025-12-24
+CBTQ|t_cbtq_cust_usr_prof_channel_err|USER2|AC1|UPDATED|2|AC1 Active|2025-12-24
+CBTQ|t_cbtq_cust_usr_prof_channel_err|||UPDATED|7|Pending activation otp sending pending authorization|2025-12-24
+CBTQ|t_cbtq_cust_usr_prof_channel_err|USER2|AC1|INSERTED|6|AC1 Active|2025-12-24
+CBTQ|t_cbtq_cust_user_profile_err|USER1|PEI|UPDATED|41|PEI Pending information|2025-12-24
+CBTQ|t_cbtq_cust_user_profile_err|||UPDATED|1576|Pending activation otp sending pending authorization|2025-12-24
+CBTQ|t_cbtq_cust_user_profile_err|USER1|BLH|UPDATED|88|BLH Active blocked by helpdesk|2025-12-24
+CBTQ|t_cbtq_cust_user_profile_err|USER1|PEA|UPDATED|2252|PEA Pending activation|2025-12-24
+CBTQ|t_cbtq_cust_user_profile_err|||DELETED|390|Pending activation otp sending pending authorization|2025-12-24
+CBTQ|t_cbtq_cust_user_profile_err|USER1|IPA|UPDATED|10811|IPA Inactive pending activation|2025-12-24
+CBTQ|t_cbtq_cust_user_profile_err|USER1|ABL|UPDATED|1492|ABL Active blocked|2025-12-24
+CBTQ|t_cbtq_cust_user_profile_err|USER1|IBX|UPDATED|5093|IBX Inactive deleted logical|2025-12-24
+CBTQ|t_cbtq_cust_user_profile_err|USER1|IBD|UPDATED|348|IBD Inactive blocked|2025-12-24
+CBTQ|t_cbtq_cust_user_profile_err|USER1|PAC|UPDATED|9|PAC Pending activation cancelled|2025-12-24
+CBTQ|t_cbtq_cust_user_profile_err|USER1|IPG|UPDATED|2|IPG Inactive generated password|2025-12-24
+CBTQ|t_cbtq_cust_user_profile_err|USER2|BLD|UPDATED|117|BLD Blocked|2025-12-24
+CBTQ|t_cbtq_cust_user_profile_err|USER1|IBH|UPDATED|8|IBH Inactive blocked by helpdesk|2025-12-24
+CBTQ|t_cbtq_cust_user_profile_err|USER1|BLD|UPDATED|542|BLD Blocked|2025-12-24
+CBTQ|t_cbtq_cust_user_profile_err|USER2|APA|UPDATED|5|APA Active pending activation|2025-12-24
+CBTQ|t_cbtq_cust_user_profile_err|USER1|IC1|UPDATED|11769|IC1 Inactive cancelled|2025-12-24
+CBTQ|t_cbtq_cust_user_profile_err|USER1|AC1|UPDATED|41816|AC1 Active|2025-12-24
+CBTQ|t_cbtq_cust_user_profile_err|||INSERTED|188|Pending activation otp sending pending authorization|2025-12-24
+CBTQ|t_cbtq_cust_user_profile_err|USER1|DEX|UPDATED|21446|DEX Deleted logical|2025-12-24
+CBTQ|t_cbtq_cust_user_profile_err|USER2|AC1|INSERTED|89|AC1 Active|2025-12-24
+CBTQ|t_cbtq_cust_user_profile_err|USER1|IA1|UPDATED|41478|IA1 Inactive active|2025-12-24
+CBTQ|t_cbtq_cust_user_profile_err|USER1|CA1|UPDATED|12636|CA1 Cancelled|2025-12-24
+CBTQ|t_cbtq_cust_user_profile_err|USER2|AC1|UPDATED|333836|AC1 Active|2025-12-24
+CBTQ|t_cbtq_cust_user_profile_err|USER1|PEV|UPDATED|34|PEV Pending validation|2025-12-24
+CBTQ|t_cbtq_cust_user_profile_err|USER1|CAN|UPDATED|34938|CAN Cancelled by business|2025-12-24
+CBTQ|t_cbtq_cust_user_profile_err|USER2|BLD|INSERTED|1|BLD Blocked|2025-12-24
+CBTQ|t_cbtq_user_err|USER2|AC1|INSERTED|1|AC1 Active|2025-12-24
+CBTQ|t_cbtq_user_err|||DELETED|242|Pending activation otp sending pending authorization|2025-12-24
+CBTQ|t_cbtq_user_err|||UPDATED|261|Pending activation otp sending pending authorization|2025-12-24
+CBTQ|t_cbtq_cust_user_prof_device_err|USER1|BLD|DELETED|4|BLD Blocked|2025-12-24
+CBTQ|t_cbtq_cust_user_prof_device_err|USER1|CA1|DELETED|1|CA1 Cancelled|2025-12-24
+CBTQ|t_cbtq_cust_user_prof_device_err|||DELETED|1|Pending activation otp sending pending authorization|2025-12-24
+CBTQ|t_cbtq_cust_user_prof_device_err|USER1|AC1|DELETED|53|AC1 Active|2025-12-24
+CBTQ|t_cbtq_coexistence_user_err|USER2|AC1|INSERTED|1|AC1 Active|2025-12-24
+CBTQ|t_cbtq_coexistence_user_err|||DELETED|255|Pending activation otp sending pending authorization|2025-12-24
+CBTQ|t_cbtq_cust_user_profile_err|USER2|AC1|UPDATED|36|AC1 Active|2026-03-07
+CBTQ|t_cbtq_cust_user_profile_err|||UPDATED|8|Pending activation otp sending pending authorization|2026-03-07
+CBTQ|t_cbtq_user_err|USER2|AC1|INSERTED|761|AC1 Active|2026-03-06
+CBTQ|t_cbtq_user_err|USER2|BLD|INSERTED|10|BLD Blocked|2026-03-06
+CBTQ|t_cbtq_user_err|USER2|AC1|UPDATED|6|AC1 Active|2026-03-06
+CBTQ|t_cbtq_cust_usr_prof_channel_err|USER2|BLD|INSERTED|70|BLD Blocked|2026-03-06
+CBTQ|t_cbtq_cust_usr_prof_channel_err|USER2|AC1|INSERTED|5321|AC1 Active|2026-03-06
+CBTQ|t_cbtq_cust_user_profile_err|USER2|BLD|INSERTED|10|BLD Blocked|2026-03-06
+CBTQ|t_cbtq_cust_user_profile_err|USER2|AC1|INSERTED|761|AC1 Active|2026-03-06
+CBTQ|t_cbtq_cust_user_profile_err|||UPDATED|7|Pending activation otp sending pending authorization|2026-03-06
+CBTQ|t_cbtq_cust_user_profile_err|USER2|AC1|UPDATED|146|AC1 Active|2026-03-06
+CBTQ|t_cbtq_prof_auth_attributes_err|USER2|AC1|UPDATED|5|AC1 Active|2026-03-06
+CBTQ|t_cbtq_prof_auth_attributes_err|USER2|BLD|INSERTED|10|BLD Blocked|2026-03-06
+CBTQ|t_cbtq_prof_auth_attributes_err|USER2|AC1|INSERTED|761|AC1 Active|2026-03-06
+CBTQ|t_cbtq_cust_user_prof_device_err|USER1|CA1|DELETED|1|CA1 Cancelled|2026-03-06
+CBTQ|t_cbtq_cust_user_prof_device_err|USER1|BLD|DELETED|1|BLD Blocked|2026-03-06
+CBTQ|t_cbtq_cust_user_prof_device_err|USER1|AC1|DELETED|67|AC1 Active|2026-03-06
+CBTQ|t_cbtq_user_err|||UPDATED|7|Pending activation otp sending pending authorization|2025-12-25
+CBTQ|t_cbtq_cust_usr_prof_channel_err|||DELETED|1694|Pending activation otp sending pending authorization|2025-12-25
+CBTQ|t_cbtq_cust_user_prof_device_err|USER1|AC1|DELETED|12|AC1 Active|2025-12-25
+CBTQ|t_cbtq_coexistence_user_err|||DELETED|242|Pending activation otp sending pending authorization|2025-12-25
+CBTQ|t_cbtq_cust_user_profile_err|USER1|AC1|UPDATED|56|AC1 Active|2025-12-25
+CBTQ|t_cbtq_cust_user_profile_err|USER1|CA1|UPDATED|6|CA1 Cancelled|2025-12-25
+CBTQ|t_cbtq_cust_user_profile_err|USER1|DEX|UPDATED|1|DEX Deleted logical|2025-12-25
+CBTQ|t_cbtq_cust_user_profile_err|USER1|BLH|UPDATED|2|BLH Active blocked by helpdesk|2025-12-25
+CBTQ|t_cbtq_cust_user_profile_err|USER2|AC1|UPDATED|17|AC1 Active|2025-12-25
+CBTQ|t_cbtq_cust_user_profile_err|USER1|IA1|UPDATED|19|IA1 Inactive active|2025-12-25
+CBTQ|t_cbtq_cust_user_profile_err|USER2|BLD|UPDATED|20|BLD Blocked|2025-12-25
+CBTQ|t_cbtq_cust_user_profile_err|USER1|ABL|UPDATED|11|ABL Active blocked|2025-12-25
+CBTQ|t_cbtq_cust_user_profile_err|USER1|BLD|UPDATED|138|BLD Blocked|2025-12-25
+CBTQ|t_cbtq_cust_user_profile_err|||DELETED|92|Pending activation otp sending pending authorization|2025-12-25
+CBTQ|t_cbtq_cust_user_profile_err|USER1|PEA|UPDATED|40|PEA Pending activation|2025-12-25
+CBTQ|t_cbtq_cust_user_profile_err|USER1|IBX|UPDATED|1|IBX Inactive deleted logical|2025-12-25
+CBTQ|t_cbtq_cust_user_profile_err|USER2|APA|UPDATED|4|APA Active pending activation|2025-12-25
+CBTQ|t_cbtq_cust_user_profile_err|USER1|IPA|UPDATED|2|IPA Inactive pending activation|2025-12-25
+CBTQ|t_cbtq_cust_user_profile_err|USER1|PEV|UPDATED|4|PEV Pending validation|2025-12-25
+CBTQ|t_cbtq_cust_user_profile_err|USER1|IC1|UPDATED|9|IC1 Inactive cancelled|2025-12-25
+CBTQ|t_cbtq_cust_user_profile_err|||UPDATED|1039|Pending activation otp sending pending authorization|2025-12-25
+CBTQ|t_cbtq_prof_auth_attributes_err|||UPDATED|4|Pending activation otp sending pending authorization|2025-12-25
+CBTQ|t_cbtq_cust_user_prof_device_err|USER1|AC1|DELETED|95|AC1 Active|2025-12-19
+CBTQ|t_cbtq_cust_user_prof_device_err|USER1|BLD|DELETED|6|BLD Blocked|2025-12-19
+CBTQ|t_cbtq_cust_usr_prof_channel_err|||DELETED|1750|Pending activation otp sending pending authorization|2025-12-19
+CBTQ|t_cbtq_cust_usr_prof_channel_err|||UPDATED|28|Pending activation otp sending pending authorization|2025-12-19
+CBTQ|t_cbtq_coexistence_user_err|||UPDATED|1|Pending activation otp sending pending authorization|2025-12-19
+CBTQ|t_cbtq_coexistence_user_err|||DELETED|250|Pending activation otp sending pending authorization|2025-12-19
+CBTQ|t_cbtq_prof_auth_attributes_err|USER2|AC1|UPDATED|1|AC1 Active|2025-12-19
+CBTQ|t_cbtq_prof_auth_attributes_err|||UPDATED|283|Pending activation otp sending pending authorization|2025-12-19
+CBTQ|t_cbtq_prof_auth_attributes_err|||DELETED|255|Pending activation otp sending pending authorization|2025-12-19
+CBTQ|t_cbtq_user_err|||DELETED|255|Pending activation otp sending pending authorization|2025-12-19
+CBTQ|t_cbtq_user_err|||UPDATED|293|Pending activation otp sending pending authorization|2025-12-19
+CBTQ|t_cbtq_coexistence_user_err|||DELETED|177|Pending activation otp sending pending authorization|2026-02-14
+CBTQ|t_cbtq_cust_user_prof_device_err|||DELETED|177|Pending activation otp sending pending authorization|2026-02-14
+CBTQ|t_cbtq_cust_user_prof_device_err|USER1|AC1|DELETED|24|AC1 Active|2026-02-14
+CBTQ|t_cbtq_cust_user_prof_device_err|USER1|BLD|DELETED|1|BLD Blocked|2026-02-14
+CBTQ|t_cbtq_cust_user_profile_err|USER2|AC1|UPDATED|38|AC1 Active|2026-02-14
+CBTQ|t_cbtq_cust_user_profile_err|USER2|APA|UPDATED|1|APA Active pending activation|2026-02-14
+CBTQ|t_cbtq_cust_user_profile_err|||UPDATED|2|Pending activation otp sending pending authorization|2026-02-14
+CBTQ|t_cbtq_cust_usr_prof_channel_err|||DELETED|1239|Pending activation otp sending pending authorization|2026-02-14
+CBTQ|t_cbtq_prof_auth_attributes_err|USER2|AC1|UPDATED|1|AC1 Active|2026-02-14
+CBTQ|t_cbtq_prof_auth_attributes_err|USER2|BLD|DELETED|30|BLD Blocked|2025-12-16
+CBTQ|t_cbtq_user_err|||DELETED|90|Pending activation otp sending pending authorization|2025-12-16
+CBTQ|t_cbtq_user_err|USER2|BLD|DELETED|30|BLD Blocked|2025-12-16
+CBTQ|t_cbtq_user_err|USER2|AC1|DELETED|497|AC1 Active|2025-12-16
+CBTQ|t_cbtq_user_err|||UPDATED|133|Pending activation otp sending pending authorization|2025-12-16
+CBTQ|t_cbtq_user_err|USER2|BLD|UPDATED|30|BLD Blocked|2025-12-16
+CBTQ|t_cbtq_user_err|USER2|AC1|UPDATED|497|AC1 Active|2025-12-16
+CBTQ|t_cbtq_cust_usr_prof_channel_err|||DELETED|1526|Pending activation otp sending pending authorization|2026-03-13
+CBTQ|t_cbtq_cust_usr_prof_channel_err|USER2|AC1|UPDATED|1|AC1 Active|2026-03-13
+CBTQ|t_cbtq_cust_user_profile_err|||DELETED|218|Pending activation otp sending pending authorization|2026-03-13
+CBTQ|t_cbtq_cust_user_profile_err|||UPDATED|7|Pending activation otp sending pending authorization|2026-03-13
+CBTQ|t_cbtq_cust_user_profile_err|USER2|AC1|UPDATED|58|AC1 Active|2026-03-13
+CBTQ|t_cbtq_user_err|||DELETED|218|Pending activation otp sending pending authorization|2026-03-13
+CBTQ|t_cbtq_prof_auth_attributes_err|USER2|AC1|UPDATED|1|AC1 Active|2026-03-13
+CBTQ|t_cbtq_prof_auth_attributes_err|||DELETED|218|Pending activation otp sending pending authorization|2026-03-13
+CBTQ|t_cbtq_coexistence_user_err|||DELETED|218|Pending activation otp sending pending authorization|2026-03-13

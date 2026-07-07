@@ -1,0 +1,2661 @@
+{
+  "blueprint_version": "6.0_Dossier_Hierarchy_Unified",
+  "mstr_object_type": "DOSSIER",
+  "report_id": "6FB24C0F0647BCDB0A44C7869657DA59",
+  "report_name": "Alpha_Errores_V3.0",
+  "infrastructure_validation_summary": {
+    "target_aws_default_schema": "bbva_poc_migration",
+    "required_tables_in_aws_catalog": [
+      "t_engi_alpha_errors_kusu_his",
+      "t_engi_alpha_errors_canales_v2"
+    ],
+    "pre_flight_telemetry_check": {
+      "status": "SUCCESSFUL",
+      "validated_at": "2026-06-22 19:04:03",
+      "missing_tables_in_aws_inventory": [],
+      "cube_assessment_alerts": "Verified."
+    }
+  },
+  "resolved_multi_source_datasets_mapping": {
+    "BE36FE8B6E45FF54C6907E8099E259CA": {
+      "mstr_db_instance": "pg-engi-sandbox",
+      "resolved_quicksight_datasource_arn": "arn:aws:quicksight:us-east-1:258827140833:datasource/dbe1e65e-ec67-4b6b-a1a7-702efa423934"
+    },
+    "9E0117AC45492C1196F5EBBF4DD45364": {
+      "mstr_db_instance": "pg-engi-sandbox",
+      "resolved_quicksight_datasource_arn": "arn:aws:quicksight:us-east-1:258827140833:datasource/dbe1e65e-ec67-4b6b-a1a7-702efa423934"
+    }
+  },
+  "report_datasets_pool": {
+    "BE36FE8B6E45FF54C6907E8099E259CA": {
+      "source_info": {
+        "mstr_id": "BE36FE8B6E45FF54C6907E8099E259CA",
+        "name": "cb_pg_engi_alpha_errors_canales_v3",
+        "type": "SQL_DIRECT",
+        "raw_sql": "select \"application_unit_id\",\n          \"count\",\n          \"estado_usuario\",\n          \"gf_cutoff_date\",\n          \"object_name\",\n          \"record_update_type\",\n          \"user_local_id_format_type\",\n          \"user_status_type\"\nfrom   \"public\".\"t_engi_alpha_errors_canales_v2\"",
+        "source_schema": "public",
+        "source_table": "t_engi_alpha_errors_canales_v2",
+        "sql_generation_required": false
+      },
+      "fields": [
+        {
+          "mstr_id": "6F9981B41A4C3CEB5F0A44AAB6531131",
+          "type": "DIMENSION",
+          "name": "Application Unit Id",
+          "physical_name": "application_unit_id",
+          "data_type": "STRING",
+          "formula": null,
+          "is_calculated": false
+        },
+        {
+          "mstr_id": "60ECB38B934149A4524B6EB2A332B867",
+          "type": "DIMENSION",
+          "name": "Estado Usuario",
+          "physical_name": "estado_usuario",
+          "data_type": "STRING",
+          "formula": null,
+          "is_calculated": false
+        },
+        {
+          "mstr_id": "395894BBC341F7A12B939590E940FE5F",
+          "type": "DIMENSION",
+          "name": "Gf Cutoff Date",
+          "physical_name": "gf_cutoff_date",
+          "data_type": "DATETIME",
+          "formula": null,
+          "is_calculated": false
+        },
+        {
+          "mstr_id": "CB00FF11124B4A7C19E15EB298695D5A",
+          "type": "DIMENSION",
+          "name": "Object Name",
+          "physical_name": "object_name",
+          "data_type": "STRING",
+          "formula": null,
+          "is_calculated": false
+        },
+        {
+          "mstr_id": "09CDAAEE57447061BC9F2A93A0EED58E",
+          "type": "DIMENSION",
+          "name": "Record Update Type",
+          "physical_name": "record_update_type",
+          "data_type": "STRING",
+          "formula": null,
+          "is_calculated": false
+        },
+        {
+          "mstr_id": "2849B4255A4FAFAA19E3F0A757FAE464",
+          "type": "DIMENSION",
+          "name": "User Local Id Format Type",
+          "physical_name": "user_local_id_format_type",
+          "data_type": "STRING",
+          "formula": null,
+          "is_calculated": false
+        },
+        {
+          "mstr_id": "B1D5445ACE4695ADF0470E8FE4298F84",
+          "type": "DIMENSION",
+          "name": "User Status Type",
+          "physical_name": "user_status_type",
+          "data_type": "STRING",
+          "formula": null,
+          "is_calculated": false
+        },
+        {
+          "mstr_id": "9E61222FAE4E222741BD3085BF1DF34E",
+          "type": "MEASURE",
+          "name": "Count",
+          "physical_name": "count",
+          "data_type": "INTEGER",
+          "formula": null,
+          "is_calculated": false
+        },
+        {
+          "mstr_id": "83745E3D7E4C7A9103D31FB24DDBB708",
+          "type": "DIMENSION",
+          "name": "Gf Cutoff Date (Día de la semana)",
+          "physical_name": "Gf Cutoff Date (Día de la semana)",
+          "data_type": "STRING",
+          "formula": "extract('WD', {gf_cutoff_date})",
+          "is_calculated": true,
+          "mstr_object_type": "CALCULATED_DIMENSION",
+          "mstr_original_formula": "DayOfWeek([Gf Cutoff Date]@ID)"
+        }
+      ],
+      "visual_metrics": [],
+      "sql_semantic_layer": {
+        "WJXBFS1": {
+          "physical_column_source": "count",
+          "aggregation_function": "SUM",
+          "is_calculated_metric": true
+        }
+      },
+      "suggested_quicksight_payload": {
+        "AwsAccountId": "258827140833",
+        "DataSetId": "be36fe8b6e45ff54c6907e8099e259ca",
+        "Name": "cb_pg_engi_alpha_errors_canales_v3",
+        "PhysicalTableMap": {
+          "TablaFisicaMSTR": {
+            "CustomSql": {
+              "DataSourceArn": "arn:aws:quicksight:us-east-1:258827140833:datasource/dbe1e65e-ec67-4b6b-a1a7-702efa423934",
+              "Name": "CustomSQL_MSTR",
+              "SqlQuery": "select \"application_unit_id\",\n          \"count\",\n          \"estado_usuario\",\n          \"gf_cutoff_date\",\n          \"object_name\",\n          \"record_update_type\",\n          \"user_local_id_format_type\",\n          \"user_status_type\"\nfrom   \"public\".\"t_engi_alpha_errors_canales_v2\"",
+              "Columns": [
+                {
+                  "Name": "application_unit_id",
+                  "Type": "STRING"
+                },
+                {
+                  "Name": "estado_usuario",
+                  "Type": "STRING"
+                },
+                {
+                  "Name": "gf_cutoff_date",
+                  "Type": "DATETIME"
+                },
+                {
+                  "Name": "object_name",
+                  "Type": "STRING"
+                },
+                {
+                  "Name": "record_update_type",
+                  "Type": "STRING"
+                },
+                {
+                  "Name": "user_local_id_format_type",
+                  "Type": "STRING"
+                },
+                {
+                  "Name": "user_status_type",
+                  "Type": "STRING"
+                },
+                {
+                  "Name": "count",
+                  "Type": "INTEGER"
+                }
+              ]
+            }
+          }
+        },
+        "LogicalTableMap": {
+          "TablaLogicaMSTR": {
+            "Alias": "Datos_Reporte",
+            "Source": {
+              "PhysicalTableId": "TablaFisicaMSTR"
+            },
+            "DataTransforms": [
+              {
+                "CreateColumnsOperation": {
+                  "Columns": [
+                    {
+                      "ColumnName": "Gf Cutoff Date (Día de la semana)",
+                      "ColumnId": "calc_5a78456d",
+                      "Expression": "extract('WD', {gf_cutoff_date})"
+                    }
+                  ]
+                }
+              },
+              {
+                "ProjectOperation": {
+                  "ProjectedColumns": [
+                    "application_unit_id",
+                    "estado_usuario",
+                    "gf_cutoff_date",
+                    "object_name",
+                    "record_update_type",
+                    "user_local_id_format_type",
+                    "user_status_type",
+                    "count",
+                    "Gf Cutoff Date (Día de la semana)"
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        "ImportMode": "DIRECT_QUERY"
+      },
+      "is_mstr_cube": false,
+      "resolved_infrastructure": {
+        "mstr_db_instance": "pg-engi-sandbox",
+        "resolved_quicksight_datasource_arn": "arn:aws:quicksight:us-east-1:258827140833:datasource/dbe1e65e-ec67-4b6b-a1a7-702efa423934"
+      }
+    },
+    "9E0117AC45492C1196F5EBBF4DD45364": {
+      "source_info": {
+        "mstr_id": "9E0117AC45492C1196F5EBBF4DD45364",
+        "name": "cb_pg_engi_alpha_errors_kusu_his",
+        "type": "SQL_DIRECT",
+        "raw_sql": "select * \nfrom t_engi_alpha_errors_kusu_his",
+        "source_schema": "public",
+        "source_table": "t_engi_alpha_errors_kusu_his",
+        "sql_generation_required": false
+      },
+      "fields": [
+        {
+          "mstr_id": "423B0BE13E440AA013FF3692FC670C40",
+          "type": "DIMENSION",
+          "name": "User Local Id Format Type",
+          "physical_name": "user_local_id_format_type",
+          "data_type": "STRING",
+          "formula": null,
+          "is_calculated": false
+        },
+        {
+          "mstr_id": "453DEE5473498A7392D3A0AC3DB7055C",
+          "type": "DIMENSION",
+          "name": "User Status Type",
+          "physical_name": "user_status_type",
+          "data_type": "STRING",
+          "formula": null,
+          "is_calculated": false
+        },
+        {
+          "mstr_id": "805DC10BB4422C38A9F587A28C3F8937",
+          "type": "DIMENSION",
+          "name": "Gf Cutoff Date",
+          "physical_name": "gf_cutoff_date",
+          "data_type": "DATETIME",
+          "formula": null,
+          "is_calculated": false
+        },
+        {
+          "mstr_id": "EA801004DF48DAE01A494D9D0731C4DD",
+          "type": "MEASURE",
+          "name": "Count",
+          "physical_name": "count",
+          "data_type": "INTEGER",
+          "formula": null,
+          "is_calculated": false
+        }
+      ],
+      "visual_metrics": [],
+      "sql_semantic_layer": {},
+      "suggested_quicksight_payload": {
+        "AwsAccountId": "258827140833",
+        "DataSetId": "9e0117ac45492c1196f5ebbf4dd45364",
+        "Name": "cb_pg_engi_alpha_errors_kusu_his",
+        "PhysicalTableMap": {
+          "TablaFisicaMSTR": {
+            "CustomSql": {
+              "DataSourceArn": "arn:aws:quicksight:us-east-1:258827140833:datasource/dbe1e65e-ec67-4b6b-a1a7-702efa423934",
+              "Name": "CustomSQL_MSTR",
+              "SqlQuery": "select * \nfrom t_engi_alpha_errors_kusu_his",
+              "Columns": [
+                {
+                  "Name": "user_local_id_format_type",
+                  "Type": "STRING"
+                },
+                {
+                  "Name": "user_status_type",
+                  "Type": "STRING"
+                },
+                {
+                  "Name": "gf_cutoff_date",
+                  "Type": "DATETIME"
+                },
+                {
+                  "Name": "count",
+                  "Type": "INTEGER"
+                }
+              ]
+            }
+          }
+        },
+        "LogicalTableMap": {
+          "TablaLogicaMSTR": {
+            "Alias": "Datos_Reporte",
+            "Source": {
+              "PhysicalTableId": "TablaFisicaMSTR"
+            },
+            "DataTransforms": [
+              {
+                "ProjectOperation": {
+                  "ProjectedColumns": [
+                    "user_local_id_format_type",
+                    "user_status_type",
+                    "gf_cutoff_date",
+                    "count"
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        "ImportMode": "DIRECT_QUERY"
+      },
+      "is_mstr_cube": false,
+      "resolved_infrastructure": {
+        "mstr_db_instance": "pg-engi-sandbox",
+        "resolved_quicksight_datasource_arn": "arn:aws:quicksight:us-east-1:258827140833:datasource/dbe1e65e-ec67-4b6b-a1a7-702efa423934"
+      }
+    }
+  },
+  "semantic_symbol_table": {
+    "6F9981B41A4C3CEB5F0A44AAB6531131": {
+      "mstr_id": "6F9981B41A4C3CEB5F0A44AAB6531131",
+      "type": "DIMENSION",
+      "name": "Application Unit Id",
+      "is_derived": false,
+      "raw_formula": null,
+      "quicksight_formula": null,
+      "dependencies_guids": [],
+      "is_aggregated": false,
+      "physical_name": "application_unit_id"
+    },
+    "60ECB38B934149A4524B6EB2A332B867": {
+      "mstr_id": "60ECB38B934149A4524B6EB2A332B867",
+      "type": "DIMENSION",
+      "name": "Estado Usuario",
+      "is_derived": false,
+      "raw_formula": null,
+      "quicksight_formula": null,
+      "dependencies_guids": [],
+      "is_aggregated": false,
+      "physical_name": "estado_usuario"
+    },
+    "395894BBC341F7A12B939590E940FE5F": {
+      "mstr_id": "395894BBC341F7A12B939590E940FE5F",
+      "type": "DIMENSION",
+      "name": "Gf Cutoff Date",
+      "is_derived": false,
+      "raw_formula": null,
+      "quicksight_formula": null,
+      "dependencies_guids": [],
+      "is_aggregated": false,
+      "physical_name": "gf_cutoff_date"
+    },
+    "CB00FF11124B4A7C19E15EB298695D5A": {
+      "mstr_id": "CB00FF11124B4A7C19E15EB298695D5A",
+      "type": "DIMENSION",
+      "name": "Object Name",
+      "is_derived": false,
+      "raw_formula": null,
+      "quicksight_formula": null,
+      "dependencies_guids": [],
+      "is_aggregated": false,
+      "physical_name": "object_name"
+    },
+    "09CDAAEE57447061BC9F2A93A0EED58E": {
+      "mstr_id": "09CDAAEE57447061BC9F2A93A0EED58E",
+      "type": "DIMENSION",
+      "name": "Record Update Type",
+      "is_derived": false,
+      "raw_formula": null,
+      "quicksight_formula": null,
+      "dependencies_guids": [],
+      "is_aggregated": false,
+      "physical_name": "record_update_type"
+    },
+    "2849B4255A4FAFAA19E3F0A757FAE464": {
+      "mstr_id": "2849B4255A4FAFAA19E3F0A757FAE464",
+      "type": "DIMENSION",
+      "name": "User Local Id Format Type",
+      "is_derived": false,
+      "raw_formula": null,
+      "quicksight_formula": null,
+      "dependencies_guids": [],
+      "is_aggregated": false,
+      "physical_name": "user_local_id_format_type"
+    },
+    "B1D5445ACE4695ADF0470E8FE4298F84": {
+      "mstr_id": "B1D5445ACE4695ADF0470E8FE4298F84",
+      "type": "DIMENSION",
+      "name": "User Status Type",
+      "is_derived": false,
+      "raw_formula": null,
+      "quicksight_formula": null,
+      "dependencies_guids": [],
+      "is_aggregated": false,
+      "physical_name": "user_status_type"
+    },
+    "83745E3D7E4C7A9103D31FB24DDBB708": {
+      "mstr_id": "83745E3D7E4C7A9103D31FB24DDBB708",
+      "type": "DIMENSION",
+      "name": "Gf Cutoff Date (Día de la semana)",
+      "is_derived": true,
+      "raw_formula": "DayOfWeek([Gf Cutoff Date]@ID)",
+      "quicksight_formula": "extract('WD', {gf_cutoff_date})",
+      "dependencies_guids": [
+        "395894BBC341F7A12B939590E940FE5F"
+      ],
+      "is_aggregated": false,
+      "base_col": "{gf_cutoff_date}"
+    },
+    "9E61222FAE4E222741BD3085BF1DF34E": {
+      "mstr_id": "9E61222FAE4E222741BD3085BF1DF34E",
+      "type": "MEASURE",
+      "name": "Count",
+      "is_derived": false,
+      "raw_formula": null,
+      "quicksight_formula": null,
+      "dependencies_guids": [],
+      "is_aggregated": false,
+      "physical_name": "count"
+    },
+    "6B68AB4D994E1D2C130EC4AB6D7FDC4A": {
+      "mstr_id": "6B68AB4D994E1D2C130EC4AB6D7FDC4A",
+      "type": "MEASURE",
+      "name": "Recuento de filas - cb_pg_engi_alpha_errors_canales_v2",
+      "is_derived": false,
+      "raw_formula": null,
+      "quicksight_formula": null,
+      "dependencies_guids": [],
+      "is_aggregated": false
+    },
+    "423B0BE13E440AA013FF3692FC670C40": {
+      "mstr_id": "423B0BE13E440AA013FF3692FC670C40",
+      "type": "DIMENSION",
+      "name": "Canal",
+      "is_derived": false,
+      "raw_formula": null,
+      "quicksight_formula": null,
+      "dependencies_guids": [],
+      "is_aggregated": false,
+      "physical_name": "user_local_id_format_type"
+    },
+    "453DEE5473498A7392D3A0AC3DB7055C": {
+      "mstr_id": "453DEE5473498A7392D3A0AC3DB7055C",
+      "type": "DIMENSION",
+      "name": "Estado Usuario",
+      "is_derived": false,
+      "raw_formula": null,
+      "quicksight_formula": null,
+      "dependencies_guids": [],
+      "is_aggregated": false,
+      "physical_name": "user_status_type"
+    },
+    "805DC10BB4422C38A9F587A28C3F8937": {
+      "mstr_id": "805DC10BB4422C38A9F587A28C3F8937",
+      "type": "DIMENSION",
+      "name": "Fecha",
+      "is_derived": false,
+      "raw_formula": null,
+      "quicksight_formula": null,
+      "dependencies_guids": [],
+      "is_aggregated": false,
+      "physical_name": "gf_cutoff_date"
+    },
+    "EA801004DF48DAE01A494D9D0731C4DD": {
+      "mstr_id": "EA801004DF48DAE01A494D9D0731C4DD",
+      "type": "MEASURE",
+      "name": "Conteo",
+      "is_derived": false,
+      "raw_formula": null,
+      "quicksight_formula": null,
+      "dependencies_guids": [],
+      "is_aggregated": false,
+      "physical_name": "count"
+    },
+    "874C1EE1064AA1C19D3A8FAB833893A1": {
+      "mstr_id": "874C1EE1064AA1C19D3A8FAB833893A1",
+      "type": "MEASURE",
+      "name": "Recuento de filas - cb_pg_engi_alpha_errors_kusu_his",
+      "is_derived": false,
+      "raw_formula": null,
+      "quicksight_formula": null,
+      "dependencies_guids": [],
+      "is_aggregated": false
+    }
+  },
+  "dossier_layout_hierarchy": {
+    "chapters": [
+      {
+        "chapter_key": "K36",
+        "chapter_name": "Errores Diarios",
+        "pages_structure": {
+          "Detalle": [
+            {
+              "visual_id": "K9C1868B7374571318BD1FD873628D757",
+              "title": "Errores de Usuario",
+              "visual_type": "TABLE",
+              "dataset_id": "BE36FE8B6E45FF54C6907E8099E259CA",
+              "page_name": "Detalle",
+              "top": 150,
+              "left": 0,
+              "width": 1404,
+              "height": 743,
+              "x_axis": [
+                {
+                  "field_id": "CB00FF11124B4A7C19E15EB298695D5A",
+                  "field_name": "object_name",
+                  "aggregation": null
+                },
+                {
+                  "field_id": "09CDAAEE57447061BC9F2A93A0EED58E",
+                  "field_name": "record_update_type",
+                  "aggregation": null
+                },
+                {
+                  "field_id": "60ECB38B934149A4524B6EB2A332B867",
+                  "field_name": "estado_usuario",
+                  "aggregation": null
+                },
+                {
+                  "field_id": "2849B4255A4FAFAA19E3F0A757FAE464",
+                  "field_name": "user_local_id_format_type",
+                  "aggregation": null
+                },
+                {
+                  "field_id": "395894BBC341F7A12B939590E940FE5F",
+                  "field_name": "gf_cutoff_date",
+                  "aggregation": null
+                }
+              ],
+              "y_axis": [
+                {
+                  "field_id": "9E61222FAE4E222741BD3085BF1DF34E",
+                  "field_name": "count",
+                  "aggregation": null
+                }
+              ],
+              "color_by": [],
+              "filters": [],
+              "additional_metadata": {},
+              "dimensions_used": [
+                {
+                  "mstr_id": "CB00FF11124B4A7C19E15EB298695D5A",
+                  "field_id": "CB00FF11124B4A7C19E15EB298695D5A",
+                  "commercial_name": "object_name",
+                  "source_table": "t_engi_alpha_errors_canales_v2",
+                  "physical_column": "object_name",
+                  "data_type": "STRING",
+                  "axis": "ROW",
+                  "mstr_source_trace": {
+                    "json_path": "datap[0].maps.amps[?(@.aimp.atid=='CB00FF11124B4A7C19E15EB298695D5A')].afmps[0].col.cln"
+                  }
+                },
+                {
+                  "mstr_id": "09CDAAEE57447061BC9F2A93A0EED58E",
+                  "field_id": "09CDAAEE57447061BC9F2A93A0EED58E",
+                  "commercial_name": "record_update_type",
+                  "source_table": "t_engi_alpha_errors_canales_v2",
+                  "physical_column": "record_update_type",
+                  "data_type": "STRING",
+                  "axis": "ROW",
+                  "mstr_source_trace": {
+                    "json_path": "datap[0].maps.amps[?(@.aimp.atid=='09CDAAEE57447061BC9F2A93A0EED58E')].afmps[0].col.cln"
+                  }
+                },
+                {
+                  "mstr_id": "60ECB38B934149A4524B6EB2A332B867",
+                  "field_id": "60ECB38B934149A4524B6EB2A332B867",
+                  "commercial_name": "estado_usuario",
+                  "source_table": "t_engi_alpha_errors_canales_v2",
+                  "physical_column": "estado_usuario",
+                  "data_type": "STRING",
+                  "axis": "ROW",
+                  "mstr_source_trace": {
+                    "json_path": "datap[0].maps.amps[?(@.aimp.atid=='60ECB38B934149A4524B6EB2A332B867')].afmps[0].col.cln"
+                  }
+                },
+                {
+                  "mstr_id": "2849B4255A4FAFAA19E3F0A757FAE464",
+                  "field_id": "2849B4255A4FAFAA19E3F0A757FAE464",
+                  "commercial_name": "user_local_id_format_type",
+                  "source_table": "t_engi_alpha_errors_canales_v2",
+                  "physical_column": "user_local_id_format_type",
+                  "data_type": "STRING",
+                  "axis": "ROW",
+                  "mstr_source_trace": {
+                    "json_path": "datap[0].maps.amps[?(@.aimp.atid=='2849B4255A4FAFAA19E3F0A757FAE464')].afmps[0].col.cln"
+                  }
+                },
+                {
+                  "mstr_id": "395894BBC341F7A12B939590E940FE5F",
+                  "field_id": "395894BBC341F7A12B939590E940FE5F",
+                  "commercial_name": "gf_cutoff_date",
+                  "source_table": "t_engi_alpha_errors_canales_v2",
+                  "physical_column": "gf_cutoff_date",
+                  "data_type": "DATE",
+                  "axis": "COLUMN",
+                  "mstr_source_trace": {
+                    "json_path": "datap[0].maps.amps[?(@.aimp.atid=='395894BBC341F7A12B939590E940FE5F')].afmps[0].col.cln"
+                  }
+                }
+              ],
+              "measures_used": [
+                {
+                  "mstr_id": "9E61222FAE4E222741BD3085BF1DF34E",
+                  "visual_field_id": "9E61222FAE4E222741BD3085BF1DF34E",
+                  "commercial_name": "count",
+                  "data_type": "INTEGER",
+                  "migration_blueprint": {
+                    "mstr_definition_type": "STANDARD_MEASURE",
+                    "mstr_dataset_parent_guid": "BE36FE8B6E45FF54C6907E8099E259CA",
+                    "source_database_origin": {
+                      "origin_table": "t_engi_alpha_errors_canales_v2",
+                      "physical_column_source": "count",
+                      "is_calculated_field": false,
+                      "sql_function_detected": "SUM"
+                    },
+                    "quicksight_target_mapping": {
+                      "field_id_quicksight": "m_count",
+                      "default_aggregation_tag": "SUM",
+                      "calculated_expression_syntax": null
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "mstr_id": "395894BBC341F7A12B939590E940FE5F",
+              "visual_id": "W713D4DC846E346C2B91C2355CBB1EB40",
+              "title": "Gf Cutoff Date",
+              "visual_type": "FILTER_CONTROL",
+              "dataset_id": "BE36FE8B6E45FF54C6907E8099E259CA",
+              "source_table": "t_engi_alpha_errors_canales_v2",
+              "physical_column": "gf_cutoff_date",
+              "data_type": "DATE",
+              "is_multi_select": true,
+              "top": 65,
+              "left": 110,
+              "width": 166,
+              "height": 235
+            },
+            {
+              "mstr_id": "395894BBC341F7A12B939590E940FE5F",
+              "visual_id": "IGK196066904A4514EA034DAF9BFB15E1D9",
+              "title": "Fecha Conteo",
+              "visual_type": "FILTER_CONTROL",
+              "dataset_id": "BE36FE8B6E45FF54C6907E8099E259CA",
+              "source_table": "t_engi_alpha_errors_canales_v2",
+              "physical_column": "gf_cutoff_date",
+              "data_type": "DATE",
+              "is_multi_select": true,
+              "top": 67,
+              "left": 730,
+              "width": 174,
+              "height": 60
+            },
+            {
+              "visual_id": "IGK634C4316C948DBAF506394AB3A06D743",
+              "title": "Texto Estático",
+              "visual_type": "TEXT_BOX",
+              "text_content": "Errores Alpha",
+              "top": 0,
+              "left": 134,
+              "width": 1241,
+              "height": 36
+            },
+            {
+              "mstr_id": "2849B4255A4FAFAA19E3F0A757FAE464",
+              "visual_id": "IGKAEA80610CB448E8EF3E20EB1F5C78C9F",
+              "title": "Canal",
+              "visual_type": "FILTER_CONTROL",
+              "dataset_id": "BE36FE8B6E45FF54C6907E8099E259CA",
+              "source_table": "t_engi_alpha_errors_canales_v2",
+              "physical_column": "user_local_id_format_type",
+              "data_type": "STRING",
+              "is_multi_select": true,
+              "top": 67,
+              "left": 548,
+              "width": 174,
+              "height": 60
+            },
+            {
+              "mstr_id": "09CDAAEE57447061BC9F2A93A0EED58E",
+              "visual_id": "W7CBA3B4E4CA64C7D9D4B606697F1728B",
+              "title": "Tipo Modificación Registro",
+              "visual_type": "FILTER_CONTROL",
+              "dataset_id": "BE36FE8B6E45FF54C6907E8099E259CA",
+              "source_table": "t_engi_alpha_errors_canales_v2",
+              "physical_column": "record_update_type",
+              "data_type": "STRING",
+              "is_multi_select": true,
+              "top": 67,
+              "left": 183,
+              "width": 173,
+              "height": 60
+            },
+            {
+              "mstr_id": "CB00FF11124B4A7C19E15EB298695D5A",
+              "visual_id": "WFDC376600A674156B5476F118A967427",
+              "title": "Objeto",
+              "visual_type": "FILTER_CONTROL",
+              "dataset_id": "BE36FE8B6E45FF54C6907E8099E259CA",
+              "source_table": "t_engi_alpha_errors_canales_v2",
+              "physical_column": "object_name",
+              "data_type": "STRING",
+              "is_multi_select": true,
+              "top": 66,
+              "left": 0,
+              "width": 174,
+              "height": 60
+            },
+            {
+              "mstr_id": "60ECB38B934149A4524B6EB2A332B867",
+              "visual_id": "W57E849B1EA5C4FEFB08FEFCBBEA11D70",
+              "title": "Estado Usuario",
+              "visual_type": "FILTER_CONTROL",
+              "dataset_id": "BE36FE8B6E45FF54C6907E8099E259CA",
+              "source_table": "t_engi_alpha_errors_canales_v2",
+              "physical_column": "estado_usuario",
+              "data_type": "STRING",
+              "is_multi_select": true,
+              "top": 67,
+              "left": 365,
+              "width": 173,
+              "height": 60
+            },
+            {
+              "mstr_id": null,
+              "visual_id": "K55",
+              "title": "Selector1",
+              "visual_type": "FILTER_CONTROL",
+              "dataset_id": "BE36FE8B6E45FF54C6907E8099E259CA",
+              "source_table": "t_engi_alpha_errors_canales_v2",
+              "physical_column": "unknown",
+              "data_type": "STRING",
+              "is_multi_select": false,
+              "top": 65,
+              "left": 648,
+              "width": 157,
+              "height": 60
+            }
+          ],
+          "Grafica Historico": [
+            {
+              "visual_id": "KA2307A1D994A1032264903B21260E989",
+              "title": "Total Errores por Canal",
+              "visual_type": "LINE_CHART",
+              "dataset_id": "BE36FE8B6E45FF54C6907E8099E259CA",
+              "page_name": "Grafica Historico",
+              "top": 189,
+              "left": 1,
+              "width": 702,
+              "height": 593,
+              "x_axis": [
+                {
+                  "field_id": "2849B4255A4FAFAA19E3F0A757FAE464",
+                  "field_name": "user_local_id_format_type",
+                  "aggregation": null
+                },
+                {
+                  "field_id": "395894BBC341F7A12B939590E940FE5F",
+                  "field_name": "gf_cutoff_date",
+                  "aggregation": null
+                }
+              ],
+              "y_axis": [
+                {
+                  "field_id": "9E61222FAE4E222741BD3085BF1DF34E",
+                  "field_name": "count",
+                  "aggregation": null
+                }
+              ],
+              "color_by": [
+                {
+                  "field_id": "2849B4255A4FAFAA19E3F0A757FAE464",
+                  "field_name": "user_local_id_format_type",
+                  "aggregation": null
+                }
+              ],
+              "filters": [
+                {
+                  "filter_type": "VISUAL_LEVEL_CUSTOM",
+                  "expression_raw": "({Object Name} = t_cbtq_coexistence_user_err, t_cbtq_cust_user_prof_device_err, t_cbtq_cust_user_profile_err, t_cbtq_cust_usr_prof_channel_err, t_cbtq_prof_auth_attributes_err, t_cbtq_user_err)"
+                }
+              ],
+              "additional_metadata": {},
+              "dimensions_used": [
+                {
+                  "mstr_id": "2849B4255A4FAFAA19E3F0A757FAE464",
+                  "field_id": "2849B4255A4FAFAA19E3F0A757FAE464",
+                  "commercial_name": "user_local_id_format_type",
+                  "source_table": "t_engi_alpha_errors_canales_v2",
+                  "physical_column": "user_local_id_format_type",
+                  "data_type": "STRING",
+                  "axis": "ROW",
+                  "mstr_source_trace": {
+                    "json_path": "datap[0].maps.amps[?(@.aimp.atid=='2849B4255A4FAFAA19E3F0A757FAE464')].afmps[0].col.cln"
+                  }
+                },
+                {
+                  "mstr_id": "395894BBC341F7A12B939590E940FE5F",
+                  "field_id": "395894BBC341F7A12B939590E940FE5F",
+                  "commercial_name": "gf_cutoff_date",
+                  "source_table": "t_engi_alpha_errors_canales_v2",
+                  "physical_column": "gf_cutoff_date",
+                  "data_type": "DATE",
+                  "axis": "COLUMN",
+                  "mstr_source_trace": {
+                    "json_path": "datap[0].maps.amps[?(@.aimp.atid=='395894BBC341F7A12B939590E940FE5F')].afmps[0].col.cln"
+                  }
+                }
+              ],
+              "measures_used": [
+                {
+                  "mstr_id": "9E61222FAE4E222741BD3085BF1DF34E",
+                  "visual_field_id": "9E61222FAE4E222741BD3085BF1DF34E",
+                  "commercial_name": "count",
+                  "data_type": "INTEGER",
+                  "migration_blueprint": {
+                    "mstr_definition_type": "STANDARD_MEASURE",
+                    "mstr_dataset_parent_guid": "BE36FE8B6E45FF54C6907E8099E259CA",
+                    "source_database_origin": {
+                      "origin_table": "t_engi_alpha_errors_canales_v2",
+                      "physical_column_source": "count",
+                      "is_calculated_field": false,
+                      "sql_function_detected": "SUM"
+                    },
+                    "quicksight_target_mapping": {
+                      "field_id_quicksight": "m_count",
+                      "default_aggregation_tag": "SUM",
+                      "calculated_expression_syntax": null
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "visual_id": "K894FDBDC4E4228A7BE8DB2873B6E1B3A",
+              "title": "Total Errores por Tipo Modificación Registro y Canal",
+              "visual_type": "LINE_CHART",
+              "dataset_id": "BE36FE8B6E45FF54C6907E8099E259CA",
+              "page_name": "Grafica Historico",
+              "top": 189,
+              "left": 719,
+              "width": 689,
+              "height": 593,
+              "x_axis": [
+                {
+                  "field_id": "09CDAAEE57447061BC9F2A93A0EED58E",
+                  "field_name": "record_update_type",
+                  "aggregation": null
+                },
+                {
+                  "field_id": "2849B4255A4FAFAA19E3F0A757FAE464",
+                  "field_name": "user_local_id_format_type",
+                  "aggregation": null
+                },
+                {
+                  "field_id": "395894BBC341F7A12B939590E940FE5F",
+                  "field_name": "gf_cutoff_date",
+                  "aggregation": null
+                }
+              ],
+              "y_axis": [
+                {
+                  "field_id": "9E61222FAE4E222741BD3085BF1DF34E",
+                  "field_name": "count",
+                  "aggregation": null
+                }
+              ],
+              "color_by": [
+                {
+                  "field_id": "09CDAAEE57447061BC9F2A93A0EED58E",
+                  "field_name": "record_update_type",
+                  "aggregation": null
+                },
+                {
+                  "field_id": "2849B4255A4FAFAA19E3F0A757FAE464",
+                  "field_name": "user_local_id_format_type",
+                  "aggregation": null
+                }
+              ],
+              "filters": [],
+              "additional_metadata": {},
+              "dimensions_used": [
+                {
+                  "mstr_id": "09CDAAEE57447061BC9F2A93A0EED58E",
+                  "field_id": "09CDAAEE57447061BC9F2A93A0EED58E",
+                  "commercial_name": "record_update_type",
+                  "source_table": "t_engi_alpha_errors_canales_v2",
+                  "physical_column": "record_update_type",
+                  "data_type": "STRING",
+                  "axis": "ROW",
+                  "mstr_source_trace": {
+                    "json_path": "datap[0].maps.amps[?(@.aimp.atid=='09CDAAEE57447061BC9F2A93A0EED58E')].afmps[0].col.cln"
+                  }
+                },
+                {
+                  "mstr_id": "2849B4255A4FAFAA19E3F0A757FAE464",
+                  "field_id": "2849B4255A4FAFAA19E3F0A757FAE464",
+                  "commercial_name": "user_local_id_format_type",
+                  "source_table": "t_engi_alpha_errors_canales_v2",
+                  "physical_column": "user_local_id_format_type",
+                  "data_type": "STRING",
+                  "axis": "ROW",
+                  "mstr_source_trace": {
+                    "json_path": "datap[0].maps.amps[?(@.aimp.atid=='2849B4255A4FAFAA19E3F0A757FAE464')].afmps[0].col.cln"
+                  }
+                },
+                {
+                  "mstr_id": "395894BBC341F7A12B939590E940FE5F",
+                  "field_id": "395894BBC341F7A12B939590E940FE5F",
+                  "commercial_name": "gf_cutoff_date",
+                  "source_table": "t_engi_alpha_errors_canales_v2",
+                  "physical_column": "gf_cutoff_date",
+                  "data_type": "DATE",
+                  "axis": "COLUMN",
+                  "mstr_source_trace": {
+                    "json_path": "datap[0].maps.amps[?(@.aimp.atid=='395894BBC341F7A12B939590E940FE5F')].afmps[0].col.cln"
+                  }
+                }
+              ],
+              "measures_used": [
+                {
+                  "mstr_id": "9E61222FAE4E222741BD3085BF1DF34E",
+                  "visual_field_id": "9E61222FAE4E222741BD3085BF1DF34E",
+                  "commercial_name": "count",
+                  "data_type": "INTEGER",
+                  "migration_blueprint": {
+                    "mstr_definition_type": "STANDARD_MEASURE",
+                    "mstr_dataset_parent_guid": "BE36FE8B6E45FF54C6907E8099E259CA",
+                    "source_database_origin": {
+                      "origin_table": "t_engi_alpha_errors_canales_v2",
+                      "physical_column_source": "count",
+                      "is_calculated_field": false,
+                      "sql_function_detected": "SUM"
+                    },
+                    "quicksight_target_mapping": {
+                      "field_id_quicksight": "m_count",
+                      "default_aggregation_tag": "SUM",
+                      "calculated_expression_syntax": null
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "mstr_id": "395894BBC341F7A12B939590E940FE5F",
+              "visual_id": "W713D4DC846E346C2B91C2355CBB1EB40",
+              "title": "Gf Cutoff Date",
+              "visual_type": "FILTER_CONTROL",
+              "dataset_id": "BE36FE8B6E45FF54C6907E8099E259CA",
+              "source_table": "t_engi_alpha_errors_canales_v2",
+              "physical_column": "gf_cutoff_date",
+              "data_type": "DATE",
+              "is_multi_select": true,
+              "top": 65,
+              "left": 110,
+              "width": 166,
+              "height": 235
+            },
+            {
+              "mstr_id": "395894BBC341F7A12B939590E940FE5F",
+              "visual_id": "IGK7B0E5360E9415F207FDDD0A71C59A95A",
+              "title": "Fecha Conteo",
+              "visual_type": "FILTER_CONTROL",
+              "dataset_id": "BE36FE8B6E45FF54C6907E8099E259CA",
+              "source_table": "t_engi_alpha_errors_canales_v2",
+              "physical_column": "gf_cutoff_date",
+              "data_type": "DATE",
+              "is_multi_select": true,
+              "top": 90,
+              "left": 737,
+              "width": 174,
+              "height": 79
+            },
+            {
+              "visual_id": "IGKCF0FCE014A4A6B32B664E0BC924EFA5F",
+              "title": "Texto Estático",
+              "visual_type": "TEXT_BOX",
+              "text_content": "Errores",
+              "top": 0,
+              "left": 131,
+              "width": 1252,
+              "height": 50
+            },
+            {
+              "mstr_id": "2849B4255A4FAFAA19E3F0A757FAE464",
+              "visual_id": "IGK0A498FE2204CA9279696B48FDE7A0835",
+              "title": "Canal",
+              "visual_type": "FILTER_CONTROL",
+              "dataset_id": "BE36FE8B6E45FF54C6907E8099E259CA",
+              "source_table": "t_engi_alpha_errors_canales_v2",
+              "physical_column": "user_local_id_format_type",
+              "data_type": "STRING",
+              "is_multi_select": true,
+              "top": 90,
+              "left": 553,
+              "width": 175,
+              "height": 80
+            },
+            {
+              "mstr_id": "60ECB38B934149A4524B6EB2A332B867",
+              "visual_id": "IGKE459832BCA4AFD7E3531B29598B1FF20",
+              "title": "Estado Usuario",
+              "visual_type": "FILTER_CONTROL",
+              "dataset_id": "BE36FE8B6E45FF54C6907E8099E259CA",
+              "source_table": "t_engi_alpha_errors_canales_v2",
+              "physical_column": "estado_usuario",
+              "data_type": "STRING",
+              "is_multi_select": true,
+              "top": 90,
+              "left": 369,
+              "width": 175,
+              "height": 80
+            },
+            {
+              "mstr_id": "CB00FF11124B4A7C19E15EB298695D5A",
+              "visual_id": "W09F875AD4C9D40FD94EB04F1D7B1C93E",
+              "title": "Objeto",
+              "visual_type": "FILTER_CONTROL",
+              "dataset_id": "BE36FE8B6E45FF54C6907E8099E259CA",
+              "source_table": "t_engi_alpha_errors_canales_v2",
+              "physical_column": "object_name",
+              "data_type": "STRING",
+              "is_multi_select": true,
+              "top": 90,
+              "left": 1,
+              "width": 175,
+              "height": 80
+            },
+            {
+              "mstr_id": "09CDAAEE57447061BC9F2A93A0EED58E",
+              "visual_id": "W75FE8467584245119350A13403203AE9",
+              "title": "Tipo Modificación Registro",
+              "visual_type": "FILTER_CONTROL",
+              "dataset_id": "BE36FE8B6E45FF54C6907E8099E259CA",
+              "source_table": "t_engi_alpha_errors_canales_v2",
+              "physical_column": "record_update_type",
+              "data_type": "STRING",
+              "is_multi_select": true,
+              "top": 90,
+              "left": 184,
+              "width": 175,
+              "height": 80
+            },
+            {
+              "mstr_id": null,
+              "visual_id": "K55",
+              "title": "Selector1",
+              "visual_type": "FILTER_CONTROL",
+              "dataset_id": "BE36FE8B6E45FF54C6907E8099E259CA",
+              "source_table": "t_engi_alpha_errors_canales_v2",
+              "physical_column": "unknown",
+              "data_type": "STRING",
+              "is_multi_select": false,
+              "top": 65,
+              "left": 648,
+              "width": 157,
+              "height": 60
+            }
+          ],
+          "Unknown Page": [
+            {
+              "visual_id": "K51",
+              "title": "[REQUIRES RE-EXPORT] ",
+              "visual_type": "TABLE",
+              "dataset_id": null,
+              "page_name": "Unknown Page",
+              "top": 150,
+              "left": 144,
+              "width": 457,
+              "height": 96,
+              "x_axis": [],
+              "y_axis": [],
+              "color_by": [],
+              "filters": [],
+              "additional_metadata": {},
+              "dimensions_used": [],
+              "measures_used": []
+            },
+            {
+              "visual_id": "K48",
+              "title": "[REQUIRES RE-EXPORT] ",
+              "visual_type": "TABLE",
+              "dataset_id": null,
+              "page_name": "Unknown Page",
+              "top": 168,
+              "left": 144,
+              "width": 457,
+              "height": 96,
+              "x_axis": [],
+              "y_axis": [],
+              "color_by": [],
+              "filters": [],
+              "additional_metadata": {},
+              "dimensions_used": [],
+              "measures_used": []
+            },
+            {
+              "mstr_id": "395894BBC341F7A12B939590E940FE5F",
+              "visual_id": "W713D4DC846E346C2B91C2355CBB1EB40",
+              "title": "Gf Cutoff Date",
+              "visual_type": "FILTER_CONTROL",
+              "dataset_id": "BE36FE8B6E45FF54C6907E8099E259CA",
+              "source_table": "t_engi_alpha_errors_canales_v2",
+              "physical_column": "gf_cutoff_date",
+              "data_type": "DATE",
+              "is_multi_select": true,
+              "top": 65,
+              "left": 110,
+              "width": 166,
+              "height": 235
+            },
+            {
+              "mstr_id": null,
+              "visual_id": "K55",
+              "title": "Selector1",
+              "visual_type": "FILTER_CONTROL",
+              "dataset_id": "BE36FE8B6E45FF54C6907E8099E259CA",
+              "source_table": "t_engi_alpha_errors_canales_v2",
+              "physical_column": "unknown",
+              "data_type": "STRING",
+              "is_multi_select": false,
+              "top": 65,
+              "left": 648,
+              "width": 157,
+              "height": 60
+            }
+          ]
+        }
+      },
+      {
+        "chapter_key": "W04D22BE5BF154F10925EA7351DC18302",
+        "chapter_name": "Objetos Basicos",
+        "pages_structure": {
+          "Detalle": [
+            {
+              "visual_id": "KDA76241397466A79C0A12FAF40494DD7",
+              "title": "  Errores Canal Perfil Usuario Cliente",
+              "visual_type": "TABLE",
+              "dataset_id": "BE36FE8B6E45FF54C6907E8099E259CA",
+              "page_name": "Detalle",
+              "top": 643,
+              "left": 1,
+              "width": 1410,
+              "height": 120,
+              "x_axis": [
+                {
+                  "field_id": "09CDAAEE57447061BC9F2A93A0EED58E",
+                  "field_name": "record_update_type",
+                  "aggregation": null
+                },
+                {
+                  "field_id": "60ECB38B934149A4524B6EB2A332B867",
+                  "field_name": "estado_usuario",
+                  "aggregation": null
+                },
+                {
+                  "field_id": "2849B4255A4FAFAA19E3F0A757FAE464",
+                  "field_name": "user_local_id_format_type",
+                  "aggregation": null
+                },
+                {
+                  "field_id": "395894BBC341F7A12B939590E940FE5F",
+                  "field_name": "gf_cutoff_date",
+                  "aggregation": null
+                }
+              ],
+              "y_axis": [
+                {
+                  "field_id": "9E61222FAE4E222741BD3085BF1DF34E",
+                  "field_name": "count",
+                  "aggregation": null
+                }
+              ],
+              "color_by": [],
+              "filters": [
+                {
+                  "filter_type": "VISUAL_LEVEL_CUSTOM",
+                  "expression_raw": "({Object Name} = t_cbtq_cust_usr_prof_channel_err)"
+                }
+              ],
+              "additional_metadata": {},
+              "dimensions_used": [
+                {
+                  "mstr_id": "09CDAAEE57447061BC9F2A93A0EED58E",
+                  "field_id": "09CDAAEE57447061BC9F2A93A0EED58E",
+                  "commercial_name": "record_update_type",
+                  "source_table": "t_engi_alpha_errors_canales_v2",
+                  "physical_column": "record_update_type",
+                  "data_type": "STRING",
+                  "axis": "ROW",
+                  "mstr_source_trace": {
+                    "json_path": "datap[0].maps.amps[?(@.aimp.atid=='09CDAAEE57447061BC9F2A93A0EED58E')].afmps[0].col.cln"
+                  }
+                },
+                {
+                  "mstr_id": "60ECB38B934149A4524B6EB2A332B867",
+                  "field_id": "60ECB38B934149A4524B6EB2A332B867",
+                  "commercial_name": "estado_usuario",
+                  "source_table": "t_engi_alpha_errors_canales_v2",
+                  "physical_column": "estado_usuario",
+                  "data_type": "STRING",
+                  "axis": "ROW",
+                  "mstr_source_trace": {
+                    "json_path": "datap[0].maps.amps[?(@.aimp.atid=='60ECB38B934149A4524B6EB2A332B867')].afmps[0].col.cln"
+                  }
+                },
+                {
+                  "mstr_id": "2849B4255A4FAFAA19E3F0A757FAE464",
+                  "field_id": "2849B4255A4FAFAA19E3F0A757FAE464",
+                  "commercial_name": "user_local_id_format_type",
+                  "source_table": "t_engi_alpha_errors_canales_v2",
+                  "physical_column": "user_local_id_format_type",
+                  "data_type": "STRING",
+                  "axis": "ROW",
+                  "mstr_source_trace": {
+                    "json_path": "datap[0].maps.amps[?(@.aimp.atid=='2849B4255A4FAFAA19E3F0A757FAE464')].afmps[0].col.cln"
+                  }
+                },
+                {
+                  "mstr_id": "395894BBC341F7A12B939590E940FE5F",
+                  "field_id": "395894BBC341F7A12B939590E940FE5F",
+                  "commercial_name": "gf_cutoff_date",
+                  "source_table": "t_engi_alpha_errors_canales_v2",
+                  "physical_column": "gf_cutoff_date",
+                  "data_type": "DATE",
+                  "axis": "COLUMN",
+                  "mstr_source_trace": {
+                    "json_path": "datap[0].maps.amps[?(@.aimp.atid=='395894BBC341F7A12B939590E940FE5F')].afmps[0].col.cln"
+                  }
+                }
+              ],
+              "measures_used": [
+                {
+                  "mstr_id": "9E61222FAE4E222741BD3085BF1DF34E",
+                  "visual_field_id": "9E61222FAE4E222741BD3085BF1DF34E",
+                  "commercial_name": "count",
+                  "data_type": "INTEGER",
+                  "migration_blueprint": {
+                    "mstr_definition_type": "STANDARD_MEASURE",
+                    "mstr_dataset_parent_guid": "BE36FE8B6E45FF54C6907E8099E259CA",
+                    "source_database_origin": {
+                      "origin_table": "t_engi_alpha_errors_canales_v2",
+                      "physical_column_source": "count",
+                      "is_calculated_field": false,
+                      "sql_function_detected": "SUM"
+                    },
+                    "quicksight_target_mapping": {
+                      "field_id_quicksight": "m_count",
+                      "default_aggregation_tag": "SUM",
+                      "calculated_expression_syntax": null
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "visual_id": "K1EA4A51D1E4B67363D51EDAE3BC3ADFD",
+              "title": " Errores de Usuario",
+              "visual_type": "TABLE",
+              "dataset_id": "BE36FE8B6E45FF54C6907E8099E259CA",
+              "page_name": "Detalle",
+              "top": 150,
+              "left": 0,
+              "width": 1410,
+              "height": 205,
+              "x_axis": [
+                {
+                  "field_id": "09CDAAEE57447061BC9F2A93A0EED58E",
+                  "field_name": "record_update_type",
+                  "aggregation": null
+                },
+                {
+                  "field_id": "60ECB38B934149A4524B6EB2A332B867",
+                  "field_name": "estado_usuario",
+                  "aggregation": null
+                },
+                {
+                  "field_id": "2849B4255A4FAFAA19E3F0A757FAE464",
+                  "field_name": "user_local_id_format_type",
+                  "aggregation": null
+                },
+                {
+                  "field_id": "395894BBC341F7A12B939590E940FE5F",
+                  "field_name": "gf_cutoff_date",
+                  "aggregation": null
+                }
+              ],
+              "y_axis": [
+                {
+                  "field_id": "9E61222FAE4E222741BD3085BF1DF34E",
+                  "field_name": "count",
+                  "aggregation": null
+                }
+              ],
+              "color_by": [],
+              "filters": [
+                {
+                  "filter_type": "VISUAL_LEVEL_CUSTOM",
+                  "expression_raw": "({Object Name} = t_cbtq_user_err)"
+                }
+              ],
+              "additional_metadata": {},
+              "dimensions_used": [
+                {
+                  "mstr_id": "09CDAAEE57447061BC9F2A93A0EED58E",
+                  "field_id": "09CDAAEE57447061BC9F2A93A0EED58E",
+                  "commercial_name": "record_update_type",
+                  "source_table": "t_engi_alpha_errors_canales_v2",
+                  "physical_column": "record_update_type",
+                  "data_type": "STRING",
+                  "axis": "ROW",
+                  "mstr_source_trace": {
+                    "json_path": "datap[0].maps.amps[?(@.aimp.atid=='09CDAAEE57447061BC9F2A93A0EED58E')].afmps[0].col.cln"
+                  }
+                },
+                {
+                  "mstr_id": "60ECB38B934149A4524B6EB2A332B867",
+                  "field_id": "60ECB38B934149A4524B6EB2A332B867",
+                  "commercial_name": "estado_usuario",
+                  "source_table": "t_engi_alpha_errors_canales_v2",
+                  "physical_column": "estado_usuario",
+                  "data_type": "STRING",
+                  "axis": "ROW",
+                  "mstr_source_trace": {
+                    "json_path": "datap[0].maps.amps[?(@.aimp.atid=='60ECB38B934149A4524B6EB2A332B867')].afmps[0].col.cln"
+                  }
+                },
+                {
+                  "mstr_id": "2849B4255A4FAFAA19E3F0A757FAE464",
+                  "field_id": "2849B4255A4FAFAA19E3F0A757FAE464",
+                  "commercial_name": "user_local_id_format_type",
+                  "source_table": "t_engi_alpha_errors_canales_v2",
+                  "physical_column": "user_local_id_format_type",
+                  "data_type": "STRING",
+                  "axis": "ROW",
+                  "mstr_source_trace": {
+                    "json_path": "datap[0].maps.amps[?(@.aimp.atid=='2849B4255A4FAFAA19E3F0A757FAE464')].afmps[0].col.cln"
+                  }
+                },
+                {
+                  "mstr_id": "395894BBC341F7A12B939590E940FE5F",
+                  "field_id": "395894BBC341F7A12B939590E940FE5F",
+                  "commercial_name": "gf_cutoff_date",
+                  "source_table": "t_engi_alpha_errors_canales_v2",
+                  "physical_column": "gf_cutoff_date",
+                  "data_type": "DATE",
+                  "axis": "COLUMN",
+                  "mstr_source_trace": {
+                    "json_path": "datap[0].maps.amps[?(@.aimp.atid=='395894BBC341F7A12B939590E940FE5F')].afmps[0].col.cln"
+                  }
+                }
+              ],
+              "measures_used": [
+                {
+                  "mstr_id": "9E61222FAE4E222741BD3085BF1DF34E",
+                  "visual_field_id": "9E61222FAE4E222741BD3085BF1DF34E",
+                  "commercial_name": "count",
+                  "data_type": "INTEGER",
+                  "migration_blueprint": {
+                    "mstr_definition_type": "STANDARD_MEASURE",
+                    "mstr_dataset_parent_guid": "BE36FE8B6E45FF54C6907E8099E259CA",
+                    "source_database_origin": {
+                      "origin_table": "t_engi_alpha_errors_canales_v2",
+                      "physical_column_source": "count",
+                      "is_calculated_field": false,
+                      "sql_function_detected": "SUM"
+                    },
+                    "quicksight_target_mapping": {
+                      "field_id_quicksight": "m_count",
+                      "default_aggregation_tag": "SUM",
+                      "calculated_expression_syntax": null
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "visual_id": "K025332661743337D297E3A9CCB1DCB3A",
+              "title": " Errores Coexistencia (Relación Usuario Host y Alpha)",
+              "visual_type": "TABLE",
+              "dataset_id": "BE36FE8B6E45FF54C6907E8099E259CA",
+              "page_name": "Detalle",
+              "top": 271,
+              "left": 0,
+              "width": 1411,
+              "height": 161,
+              "x_axis": [
+                {
+                  "field_id": "09CDAAEE57447061BC9F2A93A0EED58E",
+                  "field_name": "record_update_type",
+                  "aggregation": null
+                },
+                {
+                  "field_id": "60ECB38B934149A4524B6EB2A332B867",
+                  "field_name": "estado_usuario",
+                  "aggregation": null
+                },
+                {
+                  "field_id": "2849B4255A4FAFAA19E3F0A757FAE464",
+                  "field_name": "user_local_id_format_type",
+                  "aggregation": null
+                },
+                {
+                  "field_id": "395894BBC341F7A12B939590E940FE5F",
+                  "field_name": "gf_cutoff_date",
+                  "aggregation": null
+                }
+              ],
+              "y_axis": [
+                {
+                  "field_id": "9E61222FAE4E222741BD3085BF1DF34E",
+                  "field_name": "count",
+                  "aggregation": null
+                }
+              ],
+              "color_by": [],
+              "filters": [
+                {
+                  "filter_type": "VISUAL_LEVEL_CUSTOM",
+                  "expression_raw": "({Object Name} = t_cbtq_coexistence_user_err)"
+                }
+              ],
+              "additional_metadata": {},
+              "dimensions_used": [
+                {
+                  "mstr_id": "09CDAAEE57447061BC9F2A93A0EED58E",
+                  "field_id": "09CDAAEE57447061BC9F2A93A0EED58E",
+                  "commercial_name": "record_update_type",
+                  "source_table": "t_engi_alpha_errors_canales_v2",
+                  "physical_column": "record_update_type",
+                  "data_type": "STRING",
+                  "axis": "ROW",
+                  "mstr_source_trace": {
+                    "json_path": "datap[0].maps.amps[?(@.aimp.atid=='09CDAAEE57447061BC9F2A93A0EED58E')].afmps[0].col.cln"
+                  }
+                },
+                {
+                  "mstr_id": "60ECB38B934149A4524B6EB2A332B867",
+                  "field_id": "60ECB38B934149A4524B6EB2A332B867",
+                  "commercial_name": "estado_usuario",
+                  "source_table": "t_engi_alpha_errors_canales_v2",
+                  "physical_column": "estado_usuario",
+                  "data_type": "STRING",
+                  "axis": "ROW",
+                  "mstr_source_trace": {
+                    "json_path": "datap[0].maps.amps[?(@.aimp.atid=='60ECB38B934149A4524B6EB2A332B867')].afmps[0].col.cln"
+                  }
+                },
+                {
+                  "mstr_id": "2849B4255A4FAFAA19E3F0A757FAE464",
+                  "field_id": "2849B4255A4FAFAA19E3F0A757FAE464",
+                  "commercial_name": "user_local_id_format_type",
+                  "source_table": "t_engi_alpha_errors_canales_v2",
+                  "physical_column": "user_local_id_format_type",
+                  "data_type": "STRING",
+                  "axis": "ROW",
+                  "mstr_source_trace": {
+                    "json_path": "datap[0].maps.amps[?(@.aimp.atid=='2849B4255A4FAFAA19E3F0A757FAE464')].afmps[0].col.cln"
+                  }
+                },
+                {
+                  "mstr_id": "395894BBC341F7A12B939590E940FE5F",
+                  "field_id": "395894BBC341F7A12B939590E940FE5F",
+                  "commercial_name": "gf_cutoff_date",
+                  "source_table": "t_engi_alpha_errors_canales_v2",
+                  "physical_column": "gf_cutoff_date",
+                  "data_type": "DATE",
+                  "axis": "COLUMN",
+                  "mstr_source_trace": {
+                    "json_path": "datap[0].maps.amps[?(@.aimp.atid=='395894BBC341F7A12B939590E940FE5F')].afmps[0].col.cln"
+                  }
+                }
+              ],
+              "measures_used": [
+                {
+                  "mstr_id": "9E61222FAE4E222741BD3085BF1DF34E",
+                  "visual_field_id": "9E61222FAE4E222741BD3085BF1DF34E",
+                  "commercial_name": "count",
+                  "data_type": "INTEGER",
+                  "migration_blueprint": {
+                    "mstr_definition_type": "STANDARD_MEASURE",
+                    "mstr_dataset_parent_guid": "BE36FE8B6E45FF54C6907E8099E259CA",
+                    "source_database_origin": {
+                      "origin_table": "t_engi_alpha_errors_canales_v2",
+                      "physical_column_source": "count",
+                      "is_calculated_field": false,
+                      "sql_function_detected": "SUM"
+                    },
+                    "quicksight_target_mapping": {
+                      "field_id_quicksight": "m_count",
+                      "default_aggregation_tag": "SUM",
+                      "calculated_expression_syntax": null
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "visual_id": "K5997055366427CE07AEE50A2E5729DE6",
+              "title": "Errores Perfil Usuario Cliente",
+              "visual_type": "TABLE",
+              "dataset_id": "BE36FE8B6E45FF54C6907E8099E259CA",
+              "page_name": "Detalle",
+              "top": 442,
+              "left": 1,
+              "width": 1410,
+              "height": 188,
+              "x_axis": [
+                {
+                  "field_id": "09CDAAEE57447061BC9F2A93A0EED58E",
+                  "field_name": "record_update_type",
+                  "aggregation": null
+                },
+                {
+                  "field_id": "60ECB38B934149A4524B6EB2A332B867",
+                  "field_name": "estado_usuario",
+                  "aggregation": null
+                },
+                {
+                  "field_id": "2849B4255A4FAFAA19E3F0A757FAE464",
+                  "field_name": "user_local_id_format_type",
+                  "aggregation": null
+                },
+                {
+                  "field_id": "395894BBC341F7A12B939590E940FE5F",
+                  "field_name": "gf_cutoff_date",
+                  "aggregation": null
+                }
+              ],
+              "y_axis": [
+                {
+                  "field_id": "9E61222FAE4E222741BD3085BF1DF34E",
+                  "field_name": "count",
+                  "aggregation": null
+                }
+              ],
+              "color_by": [],
+              "filters": [
+                {
+                  "filter_type": "VISUAL_LEVEL_CUSTOM",
+                  "expression_raw": "({Object Name} = t_cbtq_cust_user_profile_err)"
+                }
+              ],
+              "additional_metadata": {},
+              "dimensions_used": [
+                {
+                  "mstr_id": "09CDAAEE57447061BC9F2A93A0EED58E",
+                  "field_id": "09CDAAEE57447061BC9F2A93A0EED58E",
+                  "commercial_name": "record_update_type",
+                  "source_table": "t_engi_alpha_errors_canales_v2",
+                  "physical_column": "record_update_type",
+                  "data_type": "STRING",
+                  "axis": "ROW",
+                  "mstr_source_trace": {
+                    "json_path": "datap[0].maps.amps[?(@.aimp.atid=='09CDAAEE57447061BC9F2A93A0EED58E')].afmps[0].col.cln"
+                  }
+                },
+                {
+                  "mstr_id": "60ECB38B934149A4524B6EB2A332B867",
+                  "field_id": "60ECB38B934149A4524B6EB2A332B867",
+                  "commercial_name": "estado_usuario",
+                  "source_table": "t_engi_alpha_errors_canales_v2",
+                  "physical_column": "estado_usuario",
+                  "data_type": "STRING",
+                  "axis": "ROW",
+                  "mstr_source_trace": {
+                    "json_path": "datap[0].maps.amps[?(@.aimp.atid=='60ECB38B934149A4524B6EB2A332B867')].afmps[0].col.cln"
+                  }
+                },
+                {
+                  "mstr_id": "2849B4255A4FAFAA19E3F0A757FAE464",
+                  "field_id": "2849B4255A4FAFAA19E3F0A757FAE464",
+                  "commercial_name": "user_local_id_format_type",
+                  "source_table": "t_engi_alpha_errors_canales_v2",
+                  "physical_column": "user_local_id_format_type",
+                  "data_type": "STRING",
+                  "axis": "ROW",
+                  "mstr_source_trace": {
+                    "json_path": "datap[0].maps.amps[?(@.aimp.atid=='2849B4255A4FAFAA19E3F0A757FAE464')].afmps[0].col.cln"
+                  }
+                },
+                {
+                  "mstr_id": "395894BBC341F7A12B939590E940FE5F",
+                  "field_id": "395894BBC341F7A12B939590E940FE5F",
+                  "commercial_name": "gf_cutoff_date",
+                  "source_table": "t_engi_alpha_errors_canales_v2",
+                  "physical_column": "gf_cutoff_date",
+                  "data_type": "DATE",
+                  "axis": "COLUMN",
+                  "mstr_source_trace": {
+                    "json_path": "datap[0].maps.amps[?(@.aimp.atid=='395894BBC341F7A12B939590E940FE5F')].afmps[0].col.cln"
+                  }
+                }
+              ],
+              "measures_used": [
+                {
+                  "mstr_id": "9E61222FAE4E222741BD3085BF1DF34E",
+                  "visual_field_id": "9E61222FAE4E222741BD3085BF1DF34E",
+                  "commercial_name": "count",
+                  "data_type": "INTEGER",
+                  "migration_blueprint": {
+                    "mstr_definition_type": "STANDARD_MEASURE",
+                    "mstr_dataset_parent_guid": "BE36FE8B6E45FF54C6907E8099E259CA",
+                    "source_database_origin": {
+                      "origin_table": "t_engi_alpha_errors_canales_v2",
+                      "physical_column_source": "count",
+                      "is_calculated_field": false,
+                      "sql_function_detected": "SUM"
+                    },
+                    "quicksight_target_mapping": {
+                      "field_id_quicksight": "m_count",
+                      "default_aggregation_tag": "SUM",
+                      "calculated_expression_syntax": null
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "visual_id": "W231EF01045014AA0B282D2C3E38D4CE6",
+              "title": "Errores Atributos de Autenticación del Perfil de Usuario",
+              "visual_type": "TABLE",
+              "dataset_id": "BE36FE8B6E45FF54C6907E8099E259CA",
+              "page_name": "Detalle",
+              "top": 777,
+              "left": 0,
+              "width": 1411,
+              "height": 114,
+              "x_axis": [
+                {
+                  "field_id": "09CDAAEE57447061BC9F2A93A0EED58E",
+                  "field_name": "record_update_type",
+                  "aggregation": null
+                },
+                {
+                  "field_id": "60ECB38B934149A4524B6EB2A332B867",
+                  "field_name": "estado_usuario",
+                  "aggregation": null
+                },
+                {
+                  "field_id": "2849B4255A4FAFAA19E3F0A757FAE464",
+                  "field_name": "user_local_id_format_type",
+                  "aggregation": null
+                },
+                {
+                  "field_id": "395894BBC341F7A12B939590E940FE5F",
+                  "field_name": "gf_cutoff_date",
+                  "aggregation": null
+                }
+              ],
+              "y_axis": [
+                {
+                  "field_id": "9E61222FAE4E222741BD3085BF1DF34E",
+                  "field_name": "count",
+                  "aggregation": null
+                }
+              ],
+              "color_by": [],
+              "filters": [
+                {
+                  "filter_type": "VISUAL_LEVEL_CUSTOM",
+                  "expression_raw": "({Object Name} = t_cbtq_prof_auth_attributes_err)"
+                }
+              ],
+              "additional_metadata": {},
+              "dimensions_used": [
+                {
+                  "mstr_id": "09CDAAEE57447061BC9F2A93A0EED58E",
+                  "field_id": "09CDAAEE57447061BC9F2A93A0EED58E",
+                  "commercial_name": "record_update_type",
+                  "source_table": "t_engi_alpha_errors_canales_v2",
+                  "physical_column": "record_update_type",
+                  "data_type": "STRING",
+                  "axis": "ROW",
+                  "mstr_source_trace": {
+                    "json_path": "datap[0].maps.amps[?(@.aimp.atid=='09CDAAEE57447061BC9F2A93A0EED58E')].afmps[0].col.cln"
+                  }
+                },
+                {
+                  "mstr_id": "60ECB38B934149A4524B6EB2A332B867",
+                  "field_id": "60ECB38B934149A4524B6EB2A332B867",
+                  "commercial_name": "estado_usuario",
+                  "source_table": "t_engi_alpha_errors_canales_v2",
+                  "physical_column": "estado_usuario",
+                  "data_type": "STRING",
+                  "axis": "ROW",
+                  "mstr_source_trace": {
+                    "json_path": "datap[0].maps.amps[?(@.aimp.atid=='60ECB38B934149A4524B6EB2A332B867')].afmps[0].col.cln"
+                  }
+                },
+                {
+                  "mstr_id": "2849B4255A4FAFAA19E3F0A757FAE464",
+                  "field_id": "2849B4255A4FAFAA19E3F0A757FAE464",
+                  "commercial_name": "user_local_id_format_type",
+                  "source_table": "t_engi_alpha_errors_canales_v2",
+                  "physical_column": "user_local_id_format_type",
+                  "data_type": "STRING",
+                  "axis": "ROW",
+                  "mstr_source_trace": {
+                    "json_path": "datap[0].maps.amps[?(@.aimp.atid=='2849B4255A4FAFAA19E3F0A757FAE464')].afmps[0].col.cln"
+                  }
+                },
+                {
+                  "mstr_id": "395894BBC341F7A12B939590E940FE5F",
+                  "field_id": "395894BBC341F7A12B939590E940FE5F",
+                  "commercial_name": "gf_cutoff_date",
+                  "source_table": "t_engi_alpha_errors_canales_v2",
+                  "physical_column": "gf_cutoff_date",
+                  "data_type": "DATE",
+                  "axis": "COLUMN",
+                  "mstr_source_trace": {
+                    "json_path": "datap[0].maps.amps[?(@.aimp.atid=='395894BBC341F7A12B939590E940FE5F')].afmps[0].col.cln"
+                  }
+                }
+              ],
+              "measures_used": [
+                {
+                  "mstr_id": "9E61222FAE4E222741BD3085BF1DF34E",
+                  "visual_field_id": "9E61222FAE4E222741BD3085BF1DF34E",
+                  "commercial_name": "count",
+                  "data_type": "INTEGER",
+                  "migration_blueprint": {
+                    "mstr_definition_type": "STANDARD_MEASURE",
+                    "mstr_dataset_parent_guid": "BE36FE8B6E45FF54C6907E8099E259CA",
+                    "source_database_origin": {
+                      "origin_table": "t_engi_alpha_errors_canales_v2",
+                      "physical_column_source": "count",
+                      "is_calculated_field": false,
+                      "sql_function_detected": "SUM"
+                    },
+                    "quicksight_target_mapping": {
+                      "field_id_quicksight": "m_count",
+                      "default_aggregation_tag": "SUM",
+                      "calculated_expression_syntax": null
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "mstr_id": "83745E3D7E4C7A9103D31FB24DDBB708",
+              "visual_id": "W01F4AD577BAC42B1A3433EF258539EEC",
+              "title": "Gf Cutoff Date (Día de la semana)",
+              "visual_type": "FILTER_CONTROL",
+              "dataset_id": "BE36FE8B6E45FF54C6907E8099E259CA",
+              "source_table": "t_engi_alpha_errors_canales_v2",
+              "physical_column": "gf_cutoff_date",
+              "data_type": "DATE",
+              "is_multi_select": true,
+              "top": 65,
+              "left": 110,
+              "width": 166,
+              "height": 235
+            },
+            {
+              "visual_id": "IGK96B1403442454FD03EC936AB0EACFCA7",
+              "title": "Texto Estático",
+              "visual_type": "TEXT_BOX",
+              "text_content": "Errores Alpha Objetos Basicos",
+              "top": 0,
+              "left": 135,
+              "width": 1235,
+              "height": 0
+            },
+            {
+              "mstr_id": "09CDAAEE57447061BC9F2A93A0EED58E",
+              "visual_id": "IGKEB7E002B474D0C2C536E56B3B7310D19",
+              "title": "Tipo Modificación Registro",
+              "visual_type": "FILTER_CONTROL",
+              "dataset_id": "BE36FE8B6E45FF54C6907E8099E259CA",
+              "source_table": "t_engi_alpha_errors_canales_v2",
+              "physical_column": "record_update_type",
+              "data_type": "STRING",
+              "is_multi_select": true,
+              "top": 65,
+              "left": 1,
+              "width": 173,
+              "height": 22
+            },
+            {
+              "mstr_id": "2849B4255A4FAFAA19E3F0A757FAE464",
+              "visual_id": "IGK40E831321B4CA00E3CABD29AD93C346A",
+              "title": "Canal",
+              "visual_type": "FILTER_CONTROL",
+              "dataset_id": "BE36FE8B6E45FF54C6907E8099E259CA",
+              "source_table": "t_engi_alpha_errors_canales_v2",
+              "physical_column": "user_local_id_format_type",
+              "data_type": "STRING",
+              "is_multi_select": true,
+              "top": 65,
+              "left": 369,
+              "width": 173,
+              "height": 22
+            },
+            {
+              "mstr_id": "395894BBC341F7A12B939590E940FE5F",
+              "visual_id": "W2DF78EF9F4D7417397AEA6144EA72B69",
+              "title": "Fecha Conteo",
+              "visual_type": "FILTER_CONTROL",
+              "dataset_id": "BE36FE8B6E45FF54C6907E8099E259CA",
+              "source_table": "t_engi_alpha_errors_canales_v2",
+              "physical_column": "gf_cutoff_date",
+              "data_type": "DATE",
+              "is_multi_select": true,
+              "top": 65,
+              "left": 551,
+              "width": 174,
+              "height": 24
+            },
+            {
+              "mstr_id": "60ECB38B934149A4524B6EB2A332B867",
+              "visual_id": "WBAAAF8C1D3514ECD8EB38DC95665AEF6",
+              "title": "Estado Usuario",
+              "visual_type": "FILTER_CONTROL",
+              "dataset_id": "BE36FE8B6E45FF54C6907E8099E259CA",
+              "source_table": "t_engi_alpha_errors_canales_v2",
+              "physical_column": "estado_usuario",
+              "data_type": "STRING",
+              "is_multi_select": true,
+              "top": 65,
+              "left": 185,
+              "width": 174,
+              "height": 24
+            },
+            {
+              "mstr_id": null,
+              "visual_id": "IGK7CC363EE5D4A9EF4ED5110B42895DC3B",
+              "title": "Selector1",
+              "visual_type": "FILTER_CONTROL",
+              "dataset_id": "BE36FE8B6E45FF54C6907E8099E259CA",
+              "source_table": "t_engi_alpha_errors_canales_v2",
+              "physical_column": "unknown",
+              "data_type": "STRING",
+              "is_multi_select": false,
+              "top": 65,
+              "left": 648,
+              "width": 157,
+              "height": 60
+            }
+          ],
+          "Estado Usuario": [
+            {
+              "visual_id": "WB5795225D0164F3EB075F212DD9D6246",
+              "title": "Estado Usuario",
+              "visual_type": "TABLE",
+              "dataset_id": "9E0117AC45492C1196F5EBBF4DD45364",
+              "page_name": "Estado Usuario",
+              "top": 165,
+              "left": 0,
+              "width": 1412,
+              "height": 646,
+              "x_axis": [
+                {
+                  "field_id": "423B0BE13E440AA013FF3692FC670C40",
+                  "field_name": "user_local_id_format_type",
+                  "aggregation": null
+                },
+                {
+                  "field_id": "453DEE5473498A7392D3A0AC3DB7055C",
+                  "field_name": "user_status_type",
+                  "aggregation": null
+                },
+                {
+                  "field_id": "805DC10BB4422C38A9F587A28C3F8937",
+                  "field_name": "gf_cutoff_date",
+                  "aggregation": null
+                }
+              ],
+              "y_axis": [
+                {
+                  "field_id": "EA801004DF48DAE01A494D9D0731C4DD",
+                  "field_name": "count",
+                  "aggregation": null
+                }
+              ],
+              "color_by": [],
+              "filters": [],
+              "additional_metadata": {},
+              "dimensions_used": [
+                {
+                  "mstr_id": "423B0BE13E440AA013FF3692FC670C40",
+                  "field_id": "423B0BE13E440AA013FF3692FC670C40",
+                  "commercial_name": "user_local_id_format_type",
+                  "source_table": "t_engi_alpha_errors_kusu_his",
+                  "physical_column": "user_local_id_format_type",
+                  "data_type": "STRING",
+                  "axis": "ROW",
+                  "mstr_source_trace": {
+                    "json_path": "datap[0].maps.amps[?(@.aimp.atid=='423B0BE13E440AA013FF3692FC670C40')].afmps[0].col.cln"
+                  }
+                },
+                {
+                  "mstr_id": "453DEE5473498A7392D3A0AC3DB7055C",
+                  "field_id": "453DEE5473498A7392D3A0AC3DB7055C",
+                  "commercial_name": "user_status_type",
+                  "source_table": "t_engi_alpha_errors_kusu_his",
+                  "physical_column": "user_status_type",
+                  "data_type": "STRING",
+                  "axis": "ROW",
+                  "mstr_source_trace": {
+                    "json_path": "datap[0].maps.amps[?(@.aimp.atid=='453DEE5473498A7392D3A0AC3DB7055C')].afmps[0].col.cln"
+                  }
+                },
+                {
+                  "mstr_id": "805DC10BB4422C38A9F587A28C3F8937",
+                  "field_id": "805DC10BB4422C38A9F587A28C3F8937",
+                  "commercial_name": "gf_cutoff_date",
+                  "source_table": "t_engi_alpha_errors_kusu_his",
+                  "physical_column": "gf_cutoff_date",
+                  "data_type": "DATE",
+                  "axis": "COLUMN",
+                  "mstr_source_trace": {
+                    "json_path": "datap[0].maps.amps[?(@.aimp.atid=='805DC10BB4422C38A9F587A28C3F8937')].afmps[0].col.cln"
+                  }
+                }
+              ],
+              "measures_used": [
+                {
+                  "mstr_id": "EA801004DF48DAE01A494D9D0731C4DD",
+                  "visual_field_id": "EA801004DF48DAE01A494D9D0731C4DD",
+                  "commercial_name": "count",
+                  "data_type": "INTEGER",
+                  "migration_blueprint": {
+                    "mstr_definition_type": "STANDARD_MEASURE",
+                    "mstr_dataset_parent_guid": "9E0117AC45492C1196F5EBBF4DD45364",
+                    "source_database_origin": {
+                      "origin_table": "t_engi_alpha_errors_kusu_his",
+                      "physical_column_source": "count",
+                      "is_calculated_field": false,
+                      "sql_function_detected": "SUM"
+                    },
+                    "quicksight_target_mapping": {
+                      "field_id_quicksight": "m_count",
+                      "default_aggregation_tag": "SUM",
+                      "calculated_expression_syntax": null
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "mstr_id": "83745E3D7E4C7A9103D31FB24DDBB708",
+              "visual_id": "W01F4AD577BAC42B1A3433EF258539EEC",
+              "title": "Gf Cutoff Date (Día de la semana)",
+              "visual_type": "FILTER_CONTROL",
+              "dataset_id": "BE36FE8B6E45FF54C6907E8099E259CA",
+              "source_table": "t_engi_alpha_errors_canales_v2",
+              "physical_column": "gf_cutoff_date",
+              "data_type": "DATE",
+              "is_multi_select": true,
+              "top": 65,
+              "left": 110,
+              "width": 166,
+              "height": 235
+            },
+            {
+              "visual_id": "IGK3C033B823348989A242F2B8590CD224A",
+              "title": "Texto Estático",
+              "visual_type": "TEXT_BOX",
+              "text_content": "Estado Usuario",
+              "top": 0,
+              "left": 134,
+              "width": 1241,
+              "height": 47
+            },
+            {
+              "mstr_id": "423B0BE13E440AA013FF3692FC670C40",
+              "visual_id": "W41D2192CD15E4B03960C8E9120DF2703",
+              "title": "Canal",
+              "visual_type": "FILTER_CONTROL",
+              "dataset_id": "9E0117AC45492C1196F5EBBF4DD45364",
+              "source_table": "t_engi_alpha_errors_kusu_his",
+              "physical_column": "user_local_id_format_type",
+              "data_type": "STRING",
+              "is_multi_select": true,
+              "top": 73,
+              "left": 0,
+              "width": 280,
+              "height": 79
+            },
+            {
+              "mstr_id": "453DEE5473498A7392D3A0AC3DB7055C",
+              "visual_id": "WDC23BA15A09443508D4361262190C7D0",
+              "title": "Estado Usuario",
+              "visual_type": "FILTER_CONTROL",
+              "dataset_id": "9E0117AC45492C1196F5EBBF4DD45364",
+              "source_table": "t_engi_alpha_errors_kusu_his",
+              "physical_column": "user_status_type",
+              "data_type": "STRING",
+              "is_multi_select": true,
+              "top": 73,
+              "left": 292,
+              "width": 280,
+              "height": 78
+            },
+            {
+              "mstr_id": "805DC10BB4422C38A9F587A28C3F8937",
+              "visual_id": "WD3DAD5A2EE1F44FBAC170BC550841D0D",
+              "title": "Fecha",
+              "visual_type": "FILTER_CONTROL",
+              "dataset_id": "9E0117AC45492C1196F5EBBF4DD45364",
+              "source_table": "t_engi_alpha_errors_kusu_his",
+              "physical_column": "gf_cutoff_date",
+              "data_type": "DATE",
+              "is_multi_select": true,
+              "top": 73,
+              "left": 587,
+              "width": 280,
+              "height": 79
+            },
+            {
+              "mstr_id": null,
+              "visual_id": "IGK7CC363EE5D4A9EF4ED5110B42895DC3B",
+              "title": "Selector1",
+              "visual_type": "FILTER_CONTROL",
+              "dataset_id": "BE36FE8B6E45FF54C6907E8099E259CA",
+              "source_table": "t_engi_alpha_errors_canales_v2",
+              "physical_column": "unknown",
+              "data_type": "STRING",
+              "is_multi_select": false,
+              "top": 65,
+              "left": 648,
+              "width": 157,
+              "height": 60
+            }
+          ],
+          "Resumen": [
+            {
+              "visual_id": "W41B22FA9802B4FB896A4BC3CF334CE22",
+              "title": "Total Errores por Canal",
+              "visual_type": "LINE_CHART",
+              "dataset_id": "BE36FE8B6E45FF54C6907E8099E259CA",
+              "page_name": "Resumen",
+              "top": 401,
+              "left": 1,
+              "width": 702,
+              "height": 493,
+              "x_axis": [
+                {
+                  "field_id": "2849B4255A4FAFAA19E3F0A757FAE464",
+                  "field_name": "user_local_id_format_type",
+                  "aggregation": null
+                },
+                {
+                  "field_id": "395894BBC341F7A12B939590E940FE5F",
+                  "field_name": "gf_cutoff_date",
+                  "aggregation": null
+                }
+              ],
+              "y_axis": [
+                {
+                  "field_id": "9E61222FAE4E222741BD3085BF1DF34E",
+                  "field_name": "count",
+                  "aggregation": null
+                }
+              ],
+              "color_by": [
+                {
+                  "field_id": "2849B4255A4FAFAA19E3F0A757FAE464",
+                  "field_name": "user_local_id_format_type",
+                  "aggregation": null
+                }
+              ],
+              "filters": [
+                {
+                  "filter_type": "VISUAL_LEVEL_CUSTOM",
+                  "expression_raw": "({User Local Id Format Type} = GEMAUSER, GLOMUSER) And ({Object Name} = t_kusu_coexistence_user_err, t_kusu_cust_user_prof_chan_err, t_kusu_cust_user_profile_err, t_kusu_user_err, t_kusu_prof_auth_attributes_err, t_cbtq_coexistence_user_err, t_cbtq_cust_user_profile_err, t_cbtq_cust_usr_prof_channel_err, t_cbtq_prof_auth_attributes_err, t_cbtq_user_err, t_cbtq_cust_user_prof_device_err)"
+                }
+              ],
+              "additional_metadata": {},
+              "dimensions_used": [
+                {
+                  "mstr_id": "2849B4255A4FAFAA19E3F0A757FAE464",
+                  "field_id": "2849B4255A4FAFAA19E3F0A757FAE464",
+                  "commercial_name": "user_local_id_format_type",
+                  "source_table": "t_engi_alpha_errors_canales_v2",
+                  "physical_column": "user_local_id_format_type",
+                  "data_type": "STRING",
+                  "axis": "ROW",
+                  "mstr_source_trace": {
+                    "json_path": "datap[0].maps.amps[?(@.aimp.atid=='2849B4255A4FAFAA19E3F0A757FAE464')].afmps[0].col.cln"
+                  }
+                },
+                {
+                  "mstr_id": "395894BBC341F7A12B939590E940FE5F",
+                  "field_id": "395894BBC341F7A12B939590E940FE5F",
+                  "commercial_name": "gf_cutoff_date",
+                  "source_table": "t_engi_alpha_errors_canales_v2",
+                  "physical_column": "gf_cutoff_date",
+                  "data_type": "DATE",
+                  "axis": "COLUMN",
+                  "mstr_source_trace": {
+                    "json_path": "datap[0].maps.amps[?(@.aimp.atid=='395894BBC341F7A12B939590E940FE5F')].afmps[0].col.cln"
+                  }
+                }
+              ],
+              "measures_used": [
+                {
+                  "mstr_id": "9E61222FAE4E222741BD3085BF1DF34E",
+                  "visual_field_id": "9E61222FAE4E222741BD3085BF1DF34E",
+                  "commercial_name": "count",
+                  "data_type": "INTEGER",
+                  "migration_blueprint": {
+                    "mstr_definition_type": "STANDARD_MEASURE",
+                    "mstr_dataset_parent_guid": "BE36FE8B6E45FF54C6907E8099E259CA",
+                    "source_database_origin": {
+                      "origin_table": "t_engi_alpha_errors_canales_v2",
+                      "physical_column_source": "count",
+                      "is_calculated_field": false,
+                      "sql_function_detected": "SUM"
+                    },
+                    "quicksight_target_mapping": {
+                      "field_id_quicksight": "m_count",
+                      "default_aggregation_tag": "SUM",
+                      "calculated_expression_syntax": null
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "visual_id": "W73003654F9034789BEDECEC9B17B48CE",
+              "title": "Total Errores por Tipo Modificación Registro y Canal",
+              "visual_type": "LINE_CHART",
+              "dataset_id": "BE36FE8B6E45FF54C6907E8099E259CA",
+              "page_name": "Resumen",
+              "top": 403,
+              "left": 719,
+              "width": 689,
+              "height": 481,
+              "x_axis": [
+                {
+                  "field_id": "09CDAAEE57447061BC9F2A93A0EED58E",
+                  "field_name": "record_update_type",
+                  "aggregation": null
+                },
+                {
+                  "field_id": "2849B4255A4FAFAA19E3F0A757FAE464",
+                  "field_name": "user_local_id_format_type",
+                  "aggregation": null
+                },
+                {
+                  "field_id": "395894BBC341F7A12B939590E940FE5F",
+                  "field_name": "gf_cutoff_date",
+                  "aggregation": null
+                }
+              ],
+              "y_axis": [
+                {
+                  "field_id": "9E61222FAE4E222741BD3085BF1DF34E",
+                  "field_name": "count",
+                  "aggregation": null
+                }
+              ],
+              "color_by": [
+                {
+                  "field_id": "09CDAAEE57447061BC9F2A93A0EED58E",
+                  "field_name": "record_update_type",
+                  "aggregation": null
+                },
+                {
+                  "field_id": "2849B4255A4FAFAA19E3F0A757FAE464",
+                  "field_name": "user_local_id_format_type",
+                  "aggregation": null
+                }
+              ],
+              "filters": [
+                {
+                  "filter_type": "VISUAL_LEVEL_CUSTOM",
+                  "expression_raw": "({User Local Id Format Type} = GEMAUSER, GLOMUSER) And ({Object Name} = t_kusu_coexistence_user_err, t_kusu_cust_user_prof_chan_err, t_kusu_cust_user_profile_err, t_kusu_user_err, t_kusu_prof_auth_attributes_err, t_cbtq_coexistence_user_err, t_cbtq_cust_user_profile_err, t_cbtq_cust_usr_prof_channel_err, t_cbtq_prof_auth_attributes_err, t_cbtq_user_err, t_cbtq_cust_user_prof_device_err)"
+                }
+              ],
+              "additional_metadata": {},
+              "dimensions_used": [
+                {
+                  "mstr_id": "09CDAAEE57447061BC9F2A93A0EED58E",
+                  "field_id": "09CDAAEE57447061BC9F2A93A0EED58E",
+                  "commercial_name": "record_update_type",
+                  "source_table": "t_engi_alpha_errors_canales_v2",
+                  "physical_column": "record_update_type",
+                  "data_type": "STRING",
+                  "axis": "ROW",
+                  "mstr_source_trace": {
+                    "json_path": "datap[0].maps.amps[?(@.aimp.atid=='09CDAAEE57447061BC9F2A93A0EED58E')].afmps[0].col.cln"
+                  }
+                },
+                {
+                  "mstr_id": "2849B4255A4FAFAA19E3F0A757FAE464",
+                  "field_id": "2849B4255A4FAFAA19E3F0A757FAE464",
+                  "commercial_name": "user_local_id_format_type",
+                  "source_table": "t_engi_alpha_errors_canales_v2",
+                  "physical_column": "user_local_id_format_type",
+                  "data_type": "STRING",
+                  "axis": "ROW",
+                  "mstr_source_trace": {
+                    "json_path": "datap[0].maps.amps[?(@.aimp.atid=='2849B4255A4FAFAA19E3F0A757FAE464')].afmps[0].col.cln"
+                  }
+                },
+                {
+                  "mstr_id": "395894BBC341F7A12B939590E940FE5F",
+                  "field_id": "395894BBC341F7A12B939590E940FE5F",
+                  "commercial_name": "gf_cutoff_date",
+                  "source_table": "t_engi_alpha_errors_canales_v2",
+                  "physical_column": "gf_cutoff_date",
+                  "data_type": "DATE",
+                  "axis": "COLUMN",
+                  "mstr_source_trace": {
+                    "json_path": "datap[0].maps.amps[?(@.aimp.atid=='395894BBC341F7A12B939590E940FE5F')].afmps[0].col.cln"
+                  }
+                }
+              ],
+              "measures_used": [
+                {
+                  "mstr_id": "9E61222FAE4E222741BD3085BF1DF34E",
+                  "visual_field_id": "9E61222FAE4E222741BD3085BF1DF34E",
+                  "commercial_name": "count",
+                  "data_type": "INTEGER",
+                  "migration_blueprint": {
+                    "mstr_definition_type": "STANDARD_MEASURE",
+                    "mstr_dataset_parent_guid": "BE36FE8B6E45FF54C6907E8099E259CA",
+                    "source_database_origin": {
+                      "origin_table": "t_engi_alpha_errors_canales_v2",
+                      "physical_column_source": "count",
+                      "is_calculated_field": false,
+                      "sql_function_detected": "SUM"
+                    },
+                    "quicksight_target_mapping": {
+                      "field_id_quicksight": "m_count",
+                      "default_aggregation_tag": "SUM",
+                      "calculated_expression_syntax": null
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "visual_id": "WEABF9E046B9048079D1601716E162FF1",
+              "title": "Canal por Objeto",
+              "visual_type": "TABLE",
+              "dataset_id": "BE36FE8B6E45FF54C6907E8099E259CA",
+              "page_name": "Resumen",
+              "top": 150,
+              "left": 875,
+              "width": 533,
+              "height": 234,
+              "x_axis": [
+                {
+                  "field_id": "CB00FF11124B4A7C19E15EB298695D5A",
+                  "field_name": "object_name",
+                  "aggregation": null
+                },
+                {
+                  "field_id": "2849B4255A4FAFAA19E3F0A757FAE464",
+                  "field_name": "user_local_id_format_type",
+                  "aggregation": null
+                }
+              ],
+              "y_axis": [
+                {
+                  "field_id": "9E61222FAE4E222741BD3085BF1DF34E",
+                  "field_name": "count",
+                  "aggregation": null
+                }
+              ],
+              "color_by": [],
+              "filters": [
+                {
+                  "filter_type": "VISUAL_LEVEL_CUSTOM",
+                  "expression_raw": "({Object Name} = t_kusu_coexistence_user_err, t_kusu_user_err, t_kusu_cust_user_profile_err, t_kusu_cust_user_prof_chan_err, t_kusu_prof_auth_attributes_err, t_cbtq_coexistence_user_err, t_cbtq_cust_usr_prof_channel_err, t_cbtq_cust_user_profile_err, t_cbtq_prof_auth_attributes_err, t_cbtq_user_err, t_cbtq_cust_user_prof_device_err)"
+                }
+              ],
+              "additional_metadata": {},
+              "dimensions_used": [
+                {
+                  "mstr_id": "CB00FF11124B4A7C19E15EB298695D5A",
+                  "field_id": "CB00FF11124B4A7C19E15EB298695D5A",
+                  "commercial_name": "object_name",
+                  "source_table": "t_engi_alpha_errors_canales_v2",
+                  "physical_column": "object_name",
+                  "data_type": "STRING",
+                  "axis": "ROW",
+                  "mstr_source_trace": {
+                    "json_path": "datap[0].maps.amps[?(@.aimp.atid=='CB00FF11124B4A7C19E15EB298695D5A')].afmps[0].col.cln"
+                  }
+                },
+                {
+                  "mstr_id": "2849B4255A4FAFAA19E3F0A757FAE464",
+                  "field_id": "2849B4255A4FAFAA19E3F0A757FAE464",
+                  "commercial_name": "user_local_id_format_type",
+                  "source_table": "t_engi_alpha_errors_canales_v2",
+                  "physical_column": "user_local_id_format_type",
+                  "data_type": "STRING",
+                  "axis": "COLUMN",
+                  "mstr_source_trace": {
+                    "json_path": "datap[0].maps.amps[?(@.aimp.atid=='2849B4255A4FAFAA19E3F0A757FAE464')].afmps[0].col.cln"
+                  }
+                }
+              ],
+              "measures_used": [
+                {
+                  "mstr_id": "9E61222FAE4E222741BD3085BF1DF34E",
+                  "visual_field_id": "9E61222FAE4E222741BD3085BF1DF34E",
+                  "commercial_name": "count",
+                  "data_type": "INTEGER",
+                  "migration_blueprint": {
+                    "mstr_definition_type": "STANDARD_MEASURE",
+                    "mstr_dataset_parent_guid": "BE36FE8B6E45FF54C6907E8099E259CA",
+                    "source_database_origin": {
+                      "origin_table": "t_engi_alpha_errors_canales_v2",
+                      "physical_column_source": "count",
+                      "is_calculated_field": false,
+                      "sql_function_detected": "SUM"
+                    },
+                    "quicksight_target_mapping": {
+                      "field_id_quicksight": "m_count",
+                      "default_aggregation_tag": "SUM",
+                      "calculated_expression_syntax": null
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "visual_id": "W7AEBA092B9F3463BBF8B38546A51BF6B",
+              "title": "Tipo Modificación Registro por Canal",
+              "visual_type": "DONUT_CHART",
+              "dataset_id": "BE36FE8B6E45FF54C6907E8099E259CA",
+              "page_name": "Resumen",
+              "top": 150,
+              "left": 1,
+              "width": 423,
+              "height": 234,
+              "x_axis": [
+                {
+                  "field_id": "09CDAAEE57447061BC9F2A93A0EED58E",
+                  "field_name": "record_update_type",
+                  "aggregation": null
+                }
+              ],
+              "y_axis": [
+                {
+                  "field_id": "9E61222FAE4E222741BD3085BF1DF34E",
+                  "field_name": "count",
+                  "aggregation": null
+                }
+              ],
+              "color_by": [
+                {
+                  "field_id": "09CDAAEE57447061BC9F2A93A0EED58E",
+                  "field_name": "record_update_type",
+                  "aggregation": null
+                }
+              ],
+              "filters": [
+                {
+                  "filter_type": "VISUAL_LEVEL_CUSTOM",
+                  "expression_raw": "({Object Name} = t_kusu_coexistence_user_err, t_kusu_cust_user_prof_chan_err, t_kusu_cust_user_profile_err, t_kusu_user_err, t_kusu_prof_auth_attributes_err, t_cbtq_coexistence_user_err, t_cbtq_cust_usr_prof_channel_err, t_cbtq_cust_user_profile_err, t_cbtq_prof_auth_attributes_err, t_cbtq_user_err, t_cbtq_cust_user_prof_device_err)"
+                }
+              ],
+              "additional_metadata": {},
+              "dimensions_used": [
+                {
+                  "mstr_id": "09CDAAEE57447061BC9F2A93A0EED58E",
+                  "field_id": "09CDAAEE57447061BC9F2A93A0EED58E",
+                  "commercial_name": "record_update_type",
+                  "source_table": "t_engi_alpha_errors_canales_v2",
+                  "physical_column": "record_update_type",
+                  "data_type": "STRING",
+                  "axis": "ROW",
+                  "mstr_source_trace": {
+                    "json_path": "datap[0].maps.amps[?(@.aimp.atid=='09CDAAEE57447061BC9F2A93A0EED58E')].afmps[0].col.cln"
+                  }
+                }
+              ],
+              "measures_used": [
+                {
+                  "mstr_id": "9E61222FAE4E222741BD3085BF1DF34E",
+                  "visual_field_id": "9E61222FAE4E222741BD3085BF1DF34E",
+                  "commercial_name": "count",
+                  "data_type": "INTEGER",
+                  "migration_blueprint": {
+                    "mstr_definition_type": "STANDARD_MEASURE",
+                    "mstr_dataset_parent_guid": "BE36FE8B6E45FF54C6907E8099E259CA",
+                    "source_database_origin": {
+                      "origin_table": "t_engi_alpha_errors_canales_v2",
+                      "physical_column_source": "count",
+                      "is_calculated_field": false,
+                      "sql_function_detected": "SUM"
+                    },
+                    "quicksight_target_mapping": {
+                      "field_id_quicksight": "m_count",
+                      "default_aggregation_tag": "SUM",
+                      "calculated_expression_syntax": null
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "visual_id": "WB396B85D9C1E4C43A412CD06B857D5AB",
+              "title": "Tipo Modificación Registro por Canal",
+              "visual_type": "TABLE",
+              "dataset_id": "BE36FE8B6E45FF54C6907E8099E259CA",
+              "page_name": "Resumen",
+              "top": 150,
+              "left": 437,
+              "width": 427,
+              "height": 234,
+              "x_axis": [
+                {
+                  "field_id": "09CDAAEE57447061BC9F2A93A0EED58E",
+                  "field_name": "record_update_type",
+                  "aggregation": null
+                },
+                {
+                  "field_id": "2849B4255A4FAFAA19E3F0A757FAE464",
+                  "field_name": "user_local_id_format_type",
+                  "aggregation": null
+                }
+              ],
+              "y_axis": [
+                {
+                  "field_id": "9E61222FAE4E222741BD3085BF1DF34E",
+                  "field_name": "count",
+                  "aggregation": null
+                }
+              ],
+              "color_by": [],
+              "filters": [
+                {
+                  "filter_type": "VISUAL_LEVEL_CUSTOM",
+                  "expression_raw": "({Object Name} = t_kusu_coexistence_user_err, t_kusu_user_err, t_kusu_cust_user_profile_err, t_kusu_cust_user_prof_chan_err, t_kusu_prof_auth_attributes_err, t_cbtq_coexistence_user_err, t_cbtq_cust_usr_prof_channel_err, t_cbtq_cust_user_profile_err, t_cbtq_prof_auth_attributes_err, t_cbtq_user_err, t_cbtq_cust_user_prof_device_err)"
+                }
+              ],
+              "additional_metadata": {},
+              "dimensions_used": [
+                {
+                  "mstr_id": "09CDAAEE57447061BC9F2A93A0EED58E",
+                  "field_id": "09CDAAEE57447061BC9F2A93A0EED58E",
+                  "commercial_name": "record_update_type",
+                  "source_table": "t_engi_alpha_errors_canales_v2",
+                  "physical_column": "record_update_type",
+                  "data_type": "STRING",
+                  "axis": "ROW",
+                  "mstr_source_trace": {
+                    "json_path": "datap[0].maps.amps[?(@.aimp.atid=='09CDAAEE57447061BC9F2A93A0EED58E')].afmps[0].col.cln"
+                  }
+                },
+                {
+                  "mstr_id": "2849B4255A4FAFAA19E3F0A757FAE464",
+                  "field_id": "2849B4255A4FAFAA19E3F0A757FAE464",
+                  "commercial_name": "user_local_id_format_type",
+                  "source_table": "t_engi_alpha_errors_canales_v2",
+                  "physical_column": "user_local_id_format_type",
+                  "data_type": "STRING",
+                  "axis": "COLUMN",
+                  "mstr_source_trace": {
+                    "json_path": "datap[0].maps.amps[?(@.aimp.atid=='2849B4255A4FAFAA19E3F0A757FAE464')].afmps[0].col.cln"
+                  }
+                }
+              ],
+              "measures_used": [
+                {
+                  "mstr_id": "9E61222FAE4E222741BD3085BF1DF34E",
+                  "visual_field_id": "9E61222FAE4E222741BD3085BF1DF34E",
+                  "commercial_name": "count",
+                  "data_type": "INTEGER",
+                  "migration_blueprint": {
+                    "mstr_definition_type": "STANDARD_MEASURE",
+                    "mstr_dataset_parent_guid": "BE36FE8B6E45FF54C6907E8099E259CA",
+                    "source_database_origin": {
+                      "origin_table": "t_engi_alpha_errors_canales_v2",
+                      "physical_column_source": "count",
+                      "is_calculated_field": false,
+                      "sql_function_detected": "SUM"
+                    },
+                    "quicksight_target_mapping": {
+                      "field_id_quicksight": "m_count",
+                      "default_aggregation_tag": "SUM",
+                      "calculated_expression_syntax": null
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "mstr_id": "83745E3D7E4C7A9103D31FB24DDBB708",
+              "visual_id": "W01F4AD577BAC42B1A3433EF258539EEC",
+              "title": "Gf Cutoff Date (Día de la semana)",
+              "visual_type": "FILTER_CONTROL",
+              "dataset_id": "BE36FE8B6E45FF54C6907E8099E259CA",
+              "source_table": "t_engi_alpha_errors_canales_v2",
+              "physical_column": "gf_cutoff_date",
+              "data_type": "DATE",
+              "is_multi_select": true,
+              "top": 65,
+              "left": 110,
+              "width": 166,
+              "height": 235
+            },
+            {
+              "mstr_id": "395894BBC341F7A12B939590E940FE5F",
+              "visual_id": "IGK071CABBD8C4F7966B5AA89937FE7AC9C",
+              "title": "Fecha Conteo",
+              "visual_type": "FILTER_CONTROL",
+              "dataset_id": "BE36FE8B6E45FF54C6907E8099E259CA",
+              "source_table": "t_engi_alpha_errors_canales_v2",
+              "physical_column": "gf_cutoff_date",
+              "data_type": "DATE",
+              "is_multi_select": true,
+              "top": 67,
+              "left": 383,
+              "width": 175,
+              "height": 64
+            },
+            {
+              "visual_id": "IGK794119BA954D2347DD235CB3F1EDFC02",
+              "title": "Texto Estático",
+              "visual_type": "TEXT_BOX",
+              "text_content": "Resumen Errores Objetos Basicos",
+              "top": 0,
+              "left": 131,
+              "width": 1252,
+              "height": 38
+            },
+            {
+              "mstr_id": "2849B4255A4FAFAA19E3F0A757FAE464",
+              "visual_id": "W76043EF89906477896F12952678B6D72",
+              "title": "Canal",
+              "visual_type": "FILTER_CONTROL",
+              "dataset_id": "BE36FE8B6E45FF54C6907E8099E259CA",
+              "source_table": "t_engi_alpha_errors_canales_v2",
+              "physical_column": "user_local_id_format_type",
+              "data_type": "STRING",
+              "is_multi_select": true,
+              "top": 68,
+              "left": 0,
+              "width": 175,
+              "height": 64
+            },
+            {
+              "mstr_id": "60ECB38B934149A4524B6EB2A332B867",
+              "visual_id": "W6735D2B30091401A9904576844509662",
+              "title": "Estado Usuario",
+              "visual_type": "FILTER_CONTROL",
+              "dataset_id": "BE36FE8B6E45FF54C6907E8099E259CA",
+              "source_table": "t_engi_alpha_errors_canales_v2",
+              "physical_column": "estado_usuario",
+              "data_type": "STRING",
+              "is_multi_select": true,
+              "top": 68,
+              "left": 190,
+              "width": 175,
+              "height": 64
+            },
+            {
+              "mstr_id": null,
+              "visual_id": "IGK7CC363EE5D4A9EF4ED5110B42895DC3B",
+              "title": "Selector1",
+              "visual_type": "FILTER_CONTROL",
+              "dataset_id": "BE36FE8B6E45FF54C6907E8099E259CA",
+              "source_table": "t_engi_alpha_errors_canales_v2",
+              "physical_column": "unknown",
+              "data_type": "STRING",
+              "is_multi_select": false,
+              "top": 65,
+              "left": 648,
+              "width": 157,
+              "height": 60
+            }
+          ],
+          "Unknown Page": [
+            {
+              "visual_id": "K9B2F49DD2D4AE9A42517929D0BFBE7D1",
+              "title": "[REQUIRES RE-EXPORT] ",
+              "visual_type": "TABLE",
+              "dataset_id": null,
+              "page_name": "Unknown Page",
+              "top": 150,
+              "left": 144,
+              "width": 457,
+              "height": 96,
+              "x_axis": [],
+              "y_axis": [],
+              "color_by": [],
+              "filters": [],
+              "additional_metadata": {},
+              "dimensions_used": [],
+              "measures_used": []
+            },
+            {
+              "visual_id": "KC555C4BC57458B4D1D35B288D764F41A",
+              "title": "[REQUIRES RE-EXPORT] ",
+              "visual_type": "TABLE",
+              "dataset_id": null,
+              "page_name": "Unknown Page",
+              "top": 168,
+              "left": 144,
+              "width": 457,
+              "height": 96,
+              "x_axis": [],
+              "y_axis": [],
+              "color_by": [],
+              "filters": [],
+              "additional_metadata": {},
+              "dimensions_used": [],
+              "measures_used": []
+            },
+            {
+              "mstr_id": "83745E3D7E4C7A9103D31FB24DDBB708",
+              "visual_id": "W01F4AD577BAC42B1A3433EF258539EEC",
+              "title": "Gf Cutoff Date (Día de la semana)",
+              "visual_type": "FILTER_CONTROL",
+              "dataset_id": "BE36FE8B6E45FF54C6907E8099E259CA",
+              "source_table": "t_engi_alpha_errors_canales_v2",
+              "physical_column": "gf_cutoff_date",
+              "data_type": "DATE",
+              "is_multi_select": true,
+              "top": 65,
+              "left": 110,
+              "width": 166,
+              "height": 235
+            },
+            {
+              "mstr_id": null,
+              "visual_id": "IGK7CC363EE5D4A9EF4ED5110B42895DC3B",
+              "title": "Selector1",
+              "visual_type": "FILTER_CONTROL",
+              "dataset_id": "BE36FE8B6E45FF54C6907E8099E259CA",
+              "source_table": "t_engi_alpha_errors_canales_v2",
+              "physical_column": "unknown",
+              "data_type": "STRING",
+              "is_multi_select": false,
+              "top": 65,
+              "left": 648,
+              "width": 157,
+              "height": 60
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "AwsAccountId": "258827140833",
+  "DataSetId": "ds-9e0117ac45492c1196f5ebbf4dd45364_v2",
+  "Name": "cb_pg_engi_alpha_errors_kusu_his_v2",
+  "PhysicalTableMap": {
+    "TablaFisicaMSTR": {
+      "CustomSql": {
+        "DataSourceArn": "arn:aws:quicksight:us-east-1:258827140833:datasource/dbe1e65e-ec67-4b6b-a1a7-702efa423934",
+        "Name": "CustomSQL_MSTR",
+        "SqlQuery": "select * \nfrom t_engi_alpha_errors_kusu_his",
+        "Columns": [
+          {
+            "Name": "user_local_id_format_type",
+            "Type": "STRING"
+          },
+          {
+            "Name": "user_status_type",
+            "Type": "STRING"
+          },
+          {
+            "Name": "gf_cutoff_date",
+            "Type": "DATETIME"
+          },
+          {
+            "Name": "count",
+            "Type": "INTEGER"
+          }
+        ]
+      }
+    }
+  },
+  "LogicalTableMap": {
+    "TablaLogicaMSTR": {
+      "Alias": "Datos_Reporte",
+      "Source": {
+        "PhysicalTableId": "TablaFisicaMSTR"
+      },
+      "DataTransforms": [
+        {
+          "ProjectOperation": {
+            "ProjectedColumns": [
+              "user_local_id_format_type",
+              "user_status_type",
+              "gf_cutoff_date",
+              "count"
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "ImportMode": "DIRECT_QUERY",
+  "Permissions": [
+    {
+      "Principal": "arn:aws:quicksight:us-east-1:258827140833:user/default/AWSReservedSSO_PowerUserAccess_8d5513c8215c6d44/emiliano.rodriguez@bluetab.net",
+      "Actions": [
+        "quicksight:DescribeDataSet",
+        "quicksight:DescribeDataSetPermissions",
+        "quicksight:PassDataSet",
+        "quicksight:DescribeIngestion",
+        "quicksight:ListIngestions",
+        "quicksight:UpdateDataSet",
+        "quicksight:DeleteDataSet",
+        "quicksight:CreateIngestion",
+        "quicksight:CancelIngestion",
+        "quicksight:UpdateDataSetPermissions"
+      ]
+    },
+    {
+      "Principal": "arn:aws:quicksight:us-east-1:258827140833:user/default/AWSReservedSSO_PowerUserAccess_8d5513c8215c6d44/luis.sanchez@bluetab.net",
+      "Actions": [
+        "quicksight:DescribeDataSet",
+        "quicksight:DescribeDataSetPermissions",
+        "quicksight:PassDataSet",
+        "quicksight:DescribeIngestion",
+        "quicksight:ListIngestions",
+        "quicksight:UpdateDataSet",
+        "quicksight:DeleteDataSet",
+        "quicksight:CreateIngestion",
+        "quicksight:CancelIngestion",
+        "quicksight:UpdateDataSetPermissions"
+      ]
+    },
+    {
+      "Principal": "arn:aws:quicksight:us-east-1:258827140833:user/default/AWSReservedSSO_PowerUserAccess_8d5513c8215c6d44/cesar.apaico@bluetab.net",
+      "Actions": [
+        "quicksight:DescribeDataSet",
+        "quicksight:DescribeDataSetPermissions",
+        "quicksight:PassDataSet",
+        "quicksight:DescribeIngestion",
+        "quicksight:ListIngestions",
+        "quicksight:UpdateDataSet",
+        "quicksight:DeleteDataSet",
+        "quicksight:CreateIngestion",
+        "quicksight:CancelIngestion",
+        "quicksight:UpdateDataSetPermissions"
+      ]
+    }
+  ]
+}

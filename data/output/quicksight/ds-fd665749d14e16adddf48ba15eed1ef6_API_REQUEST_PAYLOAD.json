@@ -1,0 +1,331 @@
+{
+  "AwsAccountId": "258827140833",
+  "DataSetId": "ds-fd665749d14e16adddf48ba15eed1ef6",
+  "Name": "t_eng1_report_pqrs",
+  "PhysicalTableMap": {
+    "TablaFisicaMSTR": {
+      "CustomSql": {
+        "DataSourceArn": "arn:aws:quicksight:us-east-1:258827140833:datasource/dbe1e65e-ec67-4b6b-a1a7-702efa423934",
+        "Name": "CustomSQL_MSTR",
+        "SqlQuery": "SELECT * FROM public.report_pqrs",
+        "Columns": [
+          {
+            "Name": "threadID",
+            "Type": "STRING"
+          },
+          {
+            "Name": "caseId",
+            "Type": "DECIMAL"
+          },
+          {
+            "Name": "chatbotId",
+            "Type": "STRING"
+          },
+          {
+            "Name": "timestart",
+            "Type": "STRING"
+          },
+          {
+            "Name": "userId",
+            "Type": "INTEGER"
+          },
+          {
+            "Name": "fecha_dia",
+            "Type": "DATETIME"
+          },
+          {
+            "Name": "nombre",
+            "Type": "STRING"
+          },
+          {
+            "Name": "area",
+            "Type": "STRING"
+          },
+          {
+            "Name": "interactionId",
+            "Type": "STRING"
+          },
+          {
+            "Name": "role",
+            "Type": "STRING"
+          },
+          {
+            "Name": "userEvaluation",
+            "Type": "STRING"
+          },
+          {
+            "Name": "userComment",
+            "Type": "STRING"
+          },
+          {
+            "Name": "timestamp",
+            "Type": "STRING"
+          },
+          {
+            "Name": "endtime",
+            "Type": "STRING"
+          },
+          {
+            "Name": "doc_sales",
+            "Type": "STRING"
+          },
+          {
+            "Name": "isDocument",
+            "Type": "STRING"
+          },
+          {
+            "Name": "typologyName",
+            "Type": "STRING"
+          },
+          {
+            "Name": "requiresConcept",
+            "Type": "STRING"
+          },
+          {
+            "Name": "rango_tiempo",
+            "Type": "INTEGER"
+          },
+          {
+            "Name": "id_norm",
+            "Type": "INTEGER"
+          },
+          {
+            "Name": "pqr_specific_topic_type",
+            "Type": "STRING"
+          },
+          {
+            "Name": "tiempos_minimos",
+            "Type": "INTEGER"
+          },
+          {
+            "Name": "dur_total_chat",
+            "Type": "DECIMAL"
+          },
+          {
+            "Name": "dur_total_caso",
+            "Type": "DECIMAL"
+          },
+          {
+            "Name": "dur_interaccion",
+            "Type": "DECIMAL"
+          }
+        ]
+      }
+    }
+  },
+  "LogicalTableMap": {
+    "TablaLogicaMSTR": {
+      "Alias": "Datos_Reporte",
+      "Source": {
+        "PhysicalTableId": "TablaFisicaMSTR"
+      },
+      "DataTransforms": [
+        {
+          "CreateColumnsOperation": {
+            "Columns": [
+              {
+                "ColumnName": "Fecha Dia 1",
+                "ColumnId": "calc_328474f8244b",
+                "Expression": "parseDate(toString({fecha_dia}), 'yyyy-MM-dd HH:mm:ss')"
+              },
+              {
+                "ColumnName": "Mes",
+                "ColumnId": "calc_ddac76126541",
+                "Expression": "truncDate('MM', parseDate(toString({fecha_dia}), 'yyyy-MM-dd HH:mm:ss'))"
+              },
+              {
+                "ColumnName": "Dur Total Caso",
+                "ColumnId": "calc_96c67b6ae74d",
+                "Expression": "({dur_total_caso} / 60)"
+              },
+              {
+                "ColumnName": "Número de casos",
+                "ColumnId": "calc_8eb3f0c1854b",
+                "Expression": "count({caseId})"
+              },
+              {
+                "ColumnName": "Agente",
+                "ColumnId": "calc_c329fd7e3b40",
+                "Expression": "countIf({caseId}, {isDocument} = 'Sí')"
+              },
+              {
+                "ColumnName": "Salesforce",
+                "ColumnId": "calc_fea742121241",
+                "Expression": "countIf({caseId}, {doc_sales} = 'si')"
+              },
+              {
+                "ColumnName": "Creacion documento",
+                "ColumnId": "calc_584c9bc52541",
+                "Expression": "countIf({caseId}, {isDocument} = 'Sí')"
+              },
+              {
+                "ColumnName": "Con tipologia",
+                "ColumnId": "calc_b6e699c80d4e",
+                "Expression": "countIf({caseId}, {typologyName} = '')"
+              },
+              {
+                "ColumnName": "N° interacciones",
+                "ColumnId": "calc_381298f3d14b",
+                "Expression": "countIf({interactionId}, {role} = 'agent')"
+              },
+              {
+                "ColumnName": "Evaluaciones",
+                "ColumnId": "calc_211e9de42a4b",
+                "Expression": "countIf({interactionId}, in({userEvaluation}, ['positive', 'negative']))"
+              },
+              {
+                "ColumnName": "N° casos no cerrados en Salesforce",
+                "ColumnId": "calc_a2116822ca4e",
+                "Expression": "(count({caseId}) - countIf({caseId}, {doc_sales} = 'si'))"
+              },
+              {
+                "ColumnName": "Avg Interaccion",
+                "ColumnId": "calc_124a4063ff4c",
+                "Expression": "avg({dur_interaccion})"
+              },
+              {
+                "ColumnName": "Sum Dur Chat",
+                "ColumnId": "calc_1998ed3d7445",
+                "Expression": "sum({dur_total_chat})"
+              },
+              {
+                "ColumnName": "AVG chat",
+                "ColumnId": "calc_ce2572932447",
+                "Expression": "(sum({dur_total_chat}) / count({caseId}))"
+              },
+              {
+                "ColumnName": "Sum caso dur",
+                "ColumnId": "calc_a962edc0ab49",
+                "Expression": "sum({dur_total_caso})"
+              },
+              {
+                "ColumnName": "AVG time cierre",
+                "ColumnId": "calc_fe8530f93648",
+                "Expression": "(sum({dur_total_caso}) / count({caseId}))"
+              },
+              {
+                "ColumnName": "N° casos consultados y cerrados en salesforce",
+                "ColumnId": "calc_17fa26cd0f45",
+                "Expression": "countIf({caseId}, {doc_sales} = 'si')"
+              },
+              {
+                "ColumnName": "N° tipologias",
+                "ColumnId": "calc_d1ac122a954f",
+                "Expression": "count({pqr_specific_topic_type})"
+              },
+              {
+                "ColumnName": "N° personas",
+                "ColumnId": "calc_1de991180243",
+                "Expression": "count({nombre})"
+              },
+              {
+                "ColumnName": "Porcentaje de efectividad",
+                "ColumnId": "calc_2a384ad24245",
+                "Expression": "(countIf({caseId}, {doc_sales} = 'si') / count({caseId}))"
+              }
+            ]
+          }
+        },
+        {
+          "ProjectOperation": {
+            "ProjectedColumns": [
+              "threadID",
+              "caseId",
+              "chatbotId",
+              "timestart",
+              "userId",
+              "fecha_dia",
+              "nombre",
+              "area",
+              "interactionId",
+              "role",
+              "userEvaluation",
+              "userComment",
+              "timestamp",
+              "endtime",
+              "doc_sales",
+              "isDocument",
+              "typologyName",
+              "requiresConcept",
+              "rango_tiempo",
+              "id_norm",
+              "pqr_specific_topic_type",
+              "tiempos_minimos",
+              "dur_total_chat",
+              "dur_total_caso",
+              "dur_interaccion",
+              "Fecha Dia 1",
+              "Mes",
+              "Dur Total Caso",
+              "Número de casos",
+              "Agente",
+              "Salesforce",
+              "Creacion documento",
+              "Con tipologia",
+              "N° interacciones",
+              "Evaluaciones",
+              "N° casos no cerrados en Salesforce",
+              "Avg Interaccion",
+              "Sum Dur Chat",
+              "AVG chat",
+              "Sum caso dur",
+              "AVG time cierre",
+              "N° casos consultados y cerrados en salesforce",
+              "N° tipologias",
+              "N° personas",
+              "Porcentaje de efectividad"
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "ImportMode": "SPICE",
+  "Permissions": [
+    {
+      "Principal": "arn:aws:quicksight:us-east-1:258827140833:user/default/AWSReservedSSO_PowerUserAccess_8d5513c8215c6d44/emiliano.rodriguez@bluetab.net",
+      "Actions": [
+        "quicksight:DescribeDataSet",
+        "quicksight:DescribeDataSetPermissions",
+        "quicksight:PassDataSet",
+        "quicksight:DescribeIngestion",
+        "quicksight:ListIngestions",
+        "quicksight:UpdateDataSet",
+        "quicksight:DeleteDataSet",
+        "quicksight:CreateIngestion",
+        "quicksight:CancelIngestion",
+        "quicksight:UpdateDataSetPermissions"
+      ]
+    },
+    {
+      "Principal": "arn:aws:quicksight:us-east-1:258827140833:user/default/AWSReservedSSO_PowerUserAccess_8d5513c8215c6d44/luis.sanchez@bluetab.net",
+      "Actions": [
+        "quicksight:DescribeDataSet",
+        "quicksight:DescribeDataSetPermissions",
+        "quicksight:PassDataSet",
+        "quicksight:DescribeIngestion",
+        "quicksight:ListIngestions",
+        "quicksight:UpdateDataSet",
+        "quicksight:DeleteDataSet",
+        "quicksight:CreateIngestion",
+        "quicksight:CancelIngestion",
+        "quicksight:UpdateDataSetPermissions"
+      ]
+    },
+    {
+      "Principal": "arn:aws:quicksight:us-east-1:258827140833:user/default/AWSReservedSSO_PowerUserAccess_8d5513c8215c6d44/cesar.apaico@bluetab.net",
+      "Actions": [
+        "quicksight:DescribeDataSet",
+        "quicksight:DescribeDataSetPermissions",
+        "quicksight:PassDataSet",
+        "quicksight:DescribeIngestion",
+        "quicksight:ListIngestions",
+        "quicksight:UpdateDataSet",
+        "quicksight:DeleteDataSet",
+        "quicksight:CreateIngestion",
+        "quicksight:CancelIngestion",
+        "quicksight:UpdateDataSetPermissions"
+      ]
+    }
+  ]
+}

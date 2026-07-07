@@ -1,0 +1,1662 @@
+{
+  "blueprint_version": "6.0_Dossier_Hierarchy_Unified",
+  "mstr_object_type": "DOCUMENT",
+  "report_id": "FD0DDC35AF414AC8EE8077B6B4C1FD6B",
+  "report_name": "Ficha_Cliente_360_-_Liabilities_&_CM_(Adq.)",
+  "infrastructure_validation_summary": {
+    "target_aws_default_schema": "bbva_poc_migration",
+    "required_tables_in_aws_catalog": [
+      "pg_ncib_acquiring360"
+    ],
+    "pre_flight_telemetry_check": {
+      "status": "SUCCESSFUL",
+      "validated_at": "2026-06-02 17:20:02",
+      "missing_tables_in_aws_inventory": [],
+      "cube_assessment_alerts": "Verified."
+    }
+  },
+  "resolved_multi_source_datasets_mapping": {
+    "D0E66686F449E7FDDDEF53945A185DD0": {
+      "mstr_db_instance": "pg-engi-sandbox",
+      "resolved_quicksight_datasource_arn": "arn:aws:quicksight:us-east-1:258827140833:datasource/dbe1e65e-ec67-4b6b-a1a7-702efa423934"
+    }
+  },
+  "report_datasets_pool": {
+    "D0E66686F449E7FDDDEF53945A185DD0": {
+      "source_info": {
+        "mstr_id": "D0E66686F449E7FDDDEF53945A185DD0",
+        "name": "Geographies - Client 360 - acquiring_services",
+        "type": "INTELLIGENT_CUBE",
+        "raw_sql": "SELECT * FROM public.pg_ncib_acquiring360",
+        "source_schema": "public",
+        "source_table": "pg_ncib_acquiring360",
+        "sql_generation_required": false
+      },
+      "fields": [
+        {
+          "mstr_id": "82EDEE8FB44EF8F1D70D68BDB49FD601",
+          "type": "DIMENSION",
+          "name": "Months",
+          "physical_name": "months",
+          "data_type": "DATETIME",
+          "formula": null,
+          "is_calculated": false
+        },
+        {
+          "mstr_id": "87C6E9149A432D7204F7628DD652B289",
+          "type": "DIMENSION",
+          "name": "Medio De Venta",
+          "physical_name": "MEDIO DE VENTA",
+          "data_type": "STRING",
+          "formula": null,
+          "is_calculated": false
+        },
+        {
+          "mstr_id": "29F68A3E3A4597AC9E15A58493BFC995",
+          "type": "DIMENSION",
+          "name": "Company Id",
+          "physical_name": "company_id",
+          "data_type": "INTEGER",
+          "formula": null,
+          "is_calculated": false
+        },
+        {
+          "mstr_id": "55ED46A9A44D7C60C8017AA31FF9AC11",
+          "type": "DIMENSION",
+          "name": "Clientes",
+          "physical_name": "clientes",
+          "data_type": "STRING",
+          "formula": null,
+          "is_calculated": false
+        },
+        {
+          "mstr_id": "4159B6C1664ACD6EA686ECA51D55CFD4",
+          "type": "DIMENSION",
+          "name": "Final Type",
+          "physical_name": "final_type",
+          "data_type": "STRING",
+          "formula": null,
+          "is_calculated": false
+        },
+        {
+          "mstr_id": "1DA1711EAE4D53B9948E27A34E32DEF4",
+          "type": "DIMENSION",
+          "name": "Brand",
+          "physical_name": "Brand",
+          "data_type": "STRING",
+          "formula": null,
+          "is_calculated": false
+        },
+        {
+          "mstr_id": "11F9D94CFC47D48C0B9214954ECEB36A",
+          "type": "DIMENSION",
+          "name": "Tipo Nacion",
+          "physical_name": "tipo_nacion",
+          "data_type": "STRING",
+          "formula": null,
+          "is_calculated": false
+        },
+        {
+          "mstr_id": "9CBBCF10834C064C2B770A93956668CB",
+          "type": "DIMENSION",
+          "name": "Tipo Red",
+          "physical_name": "tipo_red",
+          "data_type": "STRING",
+          "formula": null,
+          "is_calculated": false
+        },
+        {
+          "mstr_id": "0BEEA4D1F84D29FD7AA1E7ACEE94765A",
+          "type": "DIMENSION",
+          "name": "Tipo Propi",
+          "physical_name": "tipo_propi",
+          "data_type": "STRING",
+          "formula": null,
+          "is_calculated": false
+        },
+        {
+          "mstr_id": "04F0C03E30448A896575BDA726B2A9EB",
+          "type": "MEASURE",
+          "name": "Avg(fee Per)",
+          "physical_name": "avg(fee_per)",
+          "data_type": "DECIMAL",
+          "formula": null,
+          "is_calculated": false,
+          "mstr_object_type": "MEASURE"
+        },
+        {
+          "mstr_id": "ECD56F0B924AB3E790640BA1905D9F71",
+          "type": "MEASURE",
+          "name": "Sum(operation Amount)",
+          "physical_name": "sum(operation_amount)",
+          "data_type": "INTEGER",
+          "formula": null,
+          "is_calculated": false,
+          "mstr_object_type": "MEASURE"
+        },
+        {
+          "mstr_id": "B13A4E1F9047D28588ABC0ADC2A050DA",
+          "type": "MEASURE",
+          "name": "Sum(acquirement Alliance Fee Amount)",
+          "physical_name": "sum(acquirement_alliance_fee_amount)",
+          "data_type": "STRING",
+          "formula": null,
+          "is_calculated": false,
+          "mstr_object_type": "MEASURE"
+        },
+        {
+          "mstr_id": "E600D8CDCE4054636275E89BF54BE16F",
+          "type": "MEASURE",
+          "name": "Avg(percent)",
+          "physical_name": "avg(percent)",
+          "data_type": "STRING",
+          "formula": null,
+          "is_calculated": false,
+          "mstr_object_type": "MEASURE"
+        },
+        {
+          "mstr_id": "A226B9E1B14BC3296BBB3A9980107BAB",
+          "type": "MEASURE",
+          "name": "Ticket Medio",
+          "physical_name": "ticket_medio",
+          "data_type": "STRING",
+          "formula": null,
+          "is_calculated": false,
+          "mstr_object_type": "MEASURE"
+        },
+        {
+          "mstr_id": "AFE84F065244E8F7077BC790E11C2E89",
+          "type": "MEASURE",
+          "name": "Count(commerce Id)",
+          "physical_name": "count(commerce_id)",
+          "data_type": "INTEGER",
+          "formula": null,
+          "is_calculated": false,
+          "mstr_object_type": "MEASURE"
+        },
+        {
+          "mstr_id": "07FE319DBE4113156FBBA598335D1046",
+          "type": "MEASURE",
+          "name": "Avg (Avg(fee Per))",
+          "physical_name": "Avg (Avg(fee Per))",
+          "data_type": "DECIMAL",
+          "formula": "avg({avg(fee_per)})",
+          "is_calculated": true,
+          "mstr_object_type": "CALCULATED_MEASURE",
+          "mstr_original_formula": "Avg<UseLookupForAttributes=False >([Avg(fee Per)]){~+}"
+        },
+        {
+          "mstr_id": "2151669B424B6B8FBED78F896C23B7F9",
+          "type": "MEASURE",
+          "name": "Max (Months)",
+          "physical_name": "Max (Months)",
+          "data_type": "DECIMAL",
+          "formula": "max({months})",
+          "is_calculated": true,
+          "mstr_object_type": "CALCULATED_MEASURE",
+          "mstr_original_formula": "Max<UseLookupForAttributes=False >(Months){~+}"
+        }
+      ],
+      "sql_semantic_layer": {},
+      "suggested_quicksight_payload": {
+        "AwsAccountId": "258827140833",
+        "DataSetId": "ds-d0e66686f449e7fdddef53945a185dd0",
+        "Name": "Dataset Migrado - Geographies - Client 360 - acquiring_services",
+        "PhysicalTableMap": {
+          "TablaFisicaMSTR": {
+            "CustomSql": {
+              "DataSourceArn": "arn:aws:quicksight:us-east-1:258827140833:datasource/dbe1e65e-ec67-4b6b-a1a7-702efa423934",
+              "Name": "CustomSQL_MSTR",
+              "SqlQuery": "SELECT * FROM public.pg_ncib_acquiring360",
+              "Columns": [
+                {
+                  "Name": "months",
+                  "Type": "DATETIME"
+                },
+                {
+                  "Name": "MEDIO DE VENTA",
+                  "Type": "STRING"
+                },
+                {
+                  "Name": "company_id",
+                  "Type": "INTEGER"
+                },
+                {
+                  "Name": "clientes",
+                  "Type": "STRING"
+                },
+                {
+                  "Name": "final_type",
+                  "Type": "STRING"
+                },
+                {
+                  "Name": "Brand",
+                  "Type": "STRING"
+                },
+                {
+                  "Name": "tipo_nacion",
+                  "Type": "STRING"
+                },
+                {
+                  "Name": "tipo_red",
+                  "Type": "STRING"
+                },
+                {
+                  "Name": "tipo_propi",
+                  "Type": "STRING"
+                },
+                {
+                  "Name": "avg(fee_per)",
+                  "Type": "DECIMAL"
+                },
+                {
+                  "Name": "sum(operation_amount)",
+                  "Type": "INTEGER"
+                },
+                {
+                  "Name": "sum(acquirement_alliance_fee_amount)",
+                  "Type": "STRING"
+                },
+                {
+                  "Name": "avg(percent)",
+                  "Type": "STRING"
+                },
+                {
+                  "Name": "ticket_medio",
+                  "Type": "STRING"
+                },
+                {
+                  "Name": "count(commerce_id)",
+                  "Type": "INTEGER"
+                }
+              ]
+            }
+          }
+        },
+        "LogicalTableMap": {
+          "TablaLogicaMSTR": {
+            "Alias": "Datos_Reporte",
+            "Source": {
+              "PhysicalTableId": "TablaFisicaMSTR"
+            },
+            "DataTransforms": [
+              {
+                "ProjectOperation": {
+                  "ProjectedColumns": [
+                    "months",
+                    "MEDIO DE VENTA",
+                    "company_id",
+                    "clientes",
+                    "final_type",
+                    "Brand",
+                    "tipo_nacion",
+                    "tipo_red",
+                    "tipo_propi",
+                    "avg(fee_per)",
+                    "sum(operation_amount)",
+                    "sum(acquirement_alliance_fee_amount)",
+                    "avg(percent)",
+                    "ticket_medio",
+                    "count(commerce_id)"
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        "ImportMode": "SPICE"
+      },
+      "is_mstr_cube": true,
+      "resolved_infrastructure": {
+        "mstr_db_instance": "pg-engi-sandbox",
+        "resolved_quicksight_datasource_arn": "arn:aws:quicksight:us-east-1:258827140833:datasource/dbe1e65e-ec67-4b6b-a1a7-702efa423934"
+      },
+      "user_derived_metrics": {
+        "07FE319DBE4113156FBBA598335D1046": {
+          "metric_id": "07FE319DBE4113156FBBA598335D1046",
+          "commercial_name": "Avg (Avg(fee Per))",
+          "quicksight_formula": "avg({avg(fee_per)})"
+        },
+        "2151669B424B6B8FBED78F896C23B7F9": {
+          "metric_id": "2151669B424B6B8FBED78F896C23B7F9",
+          "commercial_name": "Max (Months)",
+          "quicksight_formula": "max({months})"
+        }
+      }
+    }
+  },
+  "dossier_layout_hierarchy": {
+    "chapters": [
+      {
+        "chapter_key": "K36",
+        "chapter_name": "Capítulo_K36",
+        "pages_structure": {
+          "Unknown Page": [
+            {
+              "visual_id": "KE2550F45CE4471902FD2E6AD4094FC35",
+              "title": "[REQUIRES RE-EXPORT] Gráfico de cuadrícula9d0",
+              "visual_type": "TABLE",
+              "dataset_id": null,
+              "page_name": "Unknown Page",
+              "top": 150,
+              "left": 26,
+              "width": 883,
+              "height": 233,
+              "x_axis": [],
+              "y_axis": [],
+              "color_by": [],
+              "filters": [],
+              "additional_metadata": {},
+              "dimensions_used": [],
+              "measures_used": []
+            },
+            {
+              "visual_id": "K3169AA5DAB45ADBBCD7ABDAEC79C4243",
+              "title": "Gráfico de cuadrícula106",
+              "visual_type": "TABLE",
+              "dataset_id": "D0E66686F449E7FDDDEF53945A185DD0",
+              "page_name": "Unknown Page",
+              "top": 312,
+              "left": 31,
+              "width": 877,
+              "height": 25,
+              "x_axis": [
+                {
+                  "field_id": "82EDEE8FB44EF8F1D70D68BDB49FD601",
+                  "field_name": "months",
+                  "aggregation": null
+                }
+              ],
+              "y_axis": [
+                {
+                  "field_id": "AFE84F065244E8F7077BC790E11C2E89",
+                  "field_name": "count(commerce_id)",
+                  "aggregation": null
+                }
+              ],
+              "color_by": [],
+              "filters": [],
+              "additional_metadata": {},
+              "dimensions_used": [
+                {
+                  "mstr_id": "82EDEE8FB44EF8F1D70D68BDB49FD601",
+                  "field_id": "82EDEE8FB44EF8F1D70D68BDB49FD601",
+                  "commercial_name": "months",
+                  "source_table": "pg_ncib_acquiring360",
+                  "physical_column": "months",
+                  "data_type": "STRING",
+                  "axis": "COLUMN",
+                  "mstr_source_trace": {
+                    "json_path": "datap[0].maps.amps[?(@.aimp.atid=='82EDEE8FB44EF8F1D70D68BDB49FD601')].afmps[0].col.cln"
+                  }
+                }
+              ],
+              "measures_used": [
+                {
+                  "mstr_id": "AFE84F065244E8F7077BC790E11C2E89",
+                  "visual_field_id": "AFE84F065244E8F7077BC790E11C2E89",
+                  "commercial_name": "count(commerce_id)",
+                  "data_type": "INTEGER",
+                  "migration_blueprint": {
+                    "mstr_definition_type": "INTELLIGENT_CUBE_LEAF",
+                    "mstr_dataset_parent_guid": "D0E66686F449E7FDDDEF53945A185DD0",
+                    "source_database_origin": {
+                      "origin_table": "pg_ncib_acquiring360",
+                      "physical_column_source": "count(commerce_id)",
+                      "is_calculated_field": false,
+                      "sql_function_detected": "SUM"
+                    },
+                    "quicksight_target_mapping": {
+                      "field_id_quicksight": "m_count(commerce_id)",
+                      "default_aggregation_tag": "SUM",
+                      "calculated_expression_syntax": null
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "visual_id": "W6466084B4B324F02A425CB24C0B9EBCA",
+              "title": "GridGraph646",
+              "visual_type": "TABLE",
+              "dataset_id": "D0E66686F449E7FDDDEF53945A185DD0",
+              "page_name": "Unknown Page",
+              "top": 372,
+              "left": 32,
+              "width": 873,
+              "height": 216,
+              "x_axis": [
+                {
+                  "field_id": "82EDEE8FB44EF8F1D70D68BDB49FD601",
+                  "field_name": "months",
+                  "aggregation": null
+                },
+                {
+                  "field_id": "1DA1711EAE4D53B9948E27A34E32DEF4",
+                  "field_name": "Brand",
+                  "aggregation": null
+                },
+                {
+                  "field_id": "4159B6C1664ACD6EA686ECA51D55CFD4",
+                  "field_name": "final_type",
+                  "aggregation": null
+                },
+                {
+                  "field_id": "87C6E9149A432D7204F7628DD652B289",
+                  "field_name": "MEDIO DE VENTA",
+                  "aggregation": null
+                },
+                {
+                  "field_id": "11F9D94CFC47D48C0B9214954ECEB36A",
+                  "field_name": "tipo_nacion",
+                  "aggregation": null
+                }
+              ],
+              "y_axis": [
+                {
+                  "field_id": "07FE319DBE4113156FBBA598335D1046",
+                  "field_name": "Avg (Avg(fee Per))",
+                  "aggregation": null
+                },
+                {
+                  "field_id": "AFE84F065244E8F7077BC790E11C2E89",
+                  "field_name": "count(commerce_id)",
+                  "aggregation": null
+                },
+                {
+                  "field_id": "A226B9E1B14BC3296BBB3A9980107BAB",
+                  "field_name": "ticket_medio",
+                  "aggregation": null
+                }
+              ],
+              "color_by": [],
+              "filters": [],
+              "additional_metadata": {},
+              "dimensions_used": [
+                {
+                  "mstr_id": "82EDEE8FB44EF8F1D70D68BDB49FD601",
+                  "field_id": "82EDEE8FB44EF8F1D70D68BDB49FD601",
+                  "commercial_name": "months",
+                  "source_table": "pg_ncib_acquiring360",
+                  "physical_column": "months",
+                  "data_type": "STRING",
+                  "axis": "ROW",
+                  "mstr_source_trace": {
+                    "json_path": "datap[0].maps.amps[?(@.aimp.atid=='82EDEE8FB44EF8F1D70D68BDB49FD601')].afmps[0].col.cln"
+                  }
+                },
+                {
+                  "mstr_id": "1DA1711EAE4D53B9948E27A34E32DEF4",
+                  "field_id": "1DA1711EAE4D53B9948E27A34E32DEF4",
+                  "commercial_name": "Brand",
+                  "source_table": "pg_ncib_acquiring360",
+                  "physical_column": "Brand",
+                  "data_type": "STRING",
+                  "axis": "ROW",
+                  "mstr_source_trace": {
+                    "json_path": "datap[0].maps.amps[?(@.aimp.atid=='1DA1711EAE4D53B9948E27A34E32DEF4')].afmps[0].col.cln"
+                  }
+                },
+                {
+                  "mstr_id": "4159B6C1664ACD6EA686ECA51D55CFD4",
+                  "field_id": "4159B6C1664ACD6EA686ECA51D55CFD4",
+                  "commercial_name": "final_type",
+                  "source_table": "pg_ncib_acquiring360",
+                  "physical_column": "final_type",
+                  "data_type": "STRING",
+                  "axis": "ROW",
+                  "mstr_source_trace": {
+                    "json_path": "datap[0].maps.amps[?(@.aimp.atid=='4159B6C1664ACD6EA686ECA51D55CFD4')].afmps[0].col.cln"
+                  }
+                },
+                {
+                  "mstr_id": "87C6E9149A432D7204F7628DD652B289",
+                  "field_id": "87C6E9149A432D7204F7628DD652B289",
+                  "commercial_name": "MEDIO DE VENTA",
+                  "source_table": "pg_ncib_acquiring360",
+                  "physical_column": "MEDIO DE VENTA",
+                  "data_type": "STRING",
+                  "axis": "COLUMN",
+                  "mstr_source_trace": {
+                    "json_path": "datap[0].maps.amps[?(@.aimp.atid=='87C6E9149A432D7204F7628DD652B289')].afmps[0].col.cln"
+                  }
+                },
+                {
+                  "mstr_id": "11F9D94CFC47D48C0B9214954ECEB36A",
+                  "field_id": "11F9D94CFC47D48C0B9214954ECEB36A",
+                  "commercial_name": "tipo_nacion",
+                  "source_table": "pg_ncib_acquiring360",
+                  "physical_column": "tipo_nacion",
+                  "data_type": "STRING",
+                  "axis": "COLUMN",
+                  "mstr_source_trace": {
+                    "json_path": "datap[0].maps.amps[?(@.aimp.atid=='11F9D94CFC47D48C0B9214954ECEB36A')].afmps[0].col.cln"
+                  }
+                }
+              ],
+              "measures_used": [
+                {
+                  "mstr_id": "07FE319DBE4113156FBBA598335D1046",
+                  "visual_field_id": "07FE319DBE4113156FBBA598335D1046",
+                  "commercial_name": "Avg (Avg(fee Per))",
+                  "data_type": "DECIMAL",
+                  "migration_blueprint": {
+                    "mstr_definition_type": "USER_DERIVED_METRIC",
+                    "mstr_dataset_parent_guid": "D0E66686F449E7FDDDEF53945A185DD0",
+                    "source_database_origin": {
+                      "origin_table": "pg_ncib_acquiring360",
+                      "physical_column_source": "unknown",
+                      "is_calculated_field": true,
+                      "sql_function_detected": "COUNT"
+                    },
+                    "quicksight_target_mapping": {
+                      "field_id_quicksight": "m_unknown",
+                      "default_aggregation_tag": "COUNT",
+                      "calculated_expression_syntax": null
+                    }
+                  }
+                },
+                {
+                  "mstr_id": "AFE84F065244E8F7077BC790E11C2E89",
+                  "visual_field_id": "AFE84F065244E8F7077BC790E11C2E89",
+                  "commercial_name": "count(commerce_id)",
+                  "data_type": "INTEGER",
+                  "migration_blueprint": {
+                    "mstr_definition_type": "INTELLIGENT_CUBE_LEAF",
+                    "mstr_dataset_parent_guid": "D0E66686F449E7FDDDEF53945A185DD0",
+                    "source_database_origin": {
+                      "origin_table": "pg_ncib_acquiring360",
+                      "physical_column_source": "count(commerce_id)",
+                      "is_calculated_field": false,
+                      "sql_function_detected": "SUM"
+                    },
+                    "quicksight_target_mapping": {
+                      "field_id_quicksight": "m_count(commerce_id)",
+                      "default_aggregation_tag": "SUM",
+                      "calculated_expression_syntax": null
+                    }
+                  }
+                },
+                {
+                  "mstr_id": "A226B9E1B14BC3296BBB3A9980107BAB",
+                  "visual_field_id": "A226B9E1B14BC3296BBB3A9980107BAB",
+                  "commercial_name": "ticket_medio",
+                  "data_type": "INTEGER",
+                  "migration_blueprint": {
+                    "mstr_definition_type": "INTELLIGENT_CUBE_LEAF",
+                    "mstr_dataset_parent_guid": "D0E66686F449E7FDDDEF53945A185DD0",
+                    "source_database_origin": {
+                      "origin_table": "pg_ncib_acquiring360",
+                      "physical_column_source": "ticket_medio",
+                      "is_calculated_field": false,
+                      "sql_function_detected": "SUM"
+                    },
+                    "quicksight_target_mapping": {
+                      "field_id_quicksight": "m_ticket_medio",
+                      "default_aggregation_tag": "SUM",
+                      "calculated_expression_syntax": null
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "visual_id": "KD394E22A3B4884E167A6AD9C220A82FF",
+              "title": "[REQUIRES RE-EXPORT] Gráfico de cuadrícula9d0",
+              "visual_type": "TABLE",
+              "dataset_id": null,
+              "page_name": "Unknown Page",
+              "top": 150,
+              "left": 28,
+              "width": 880,
+              "height": 233,
+              "x_axis": [],
+              "y_axis": [],
+              "color_by": [],
+              "filters": [],
+              "additional_metadata": {},
+              "dimensions_used": [],
+              "measures_used": []
+            },
+            {
+              "visual_id": "K3D562AC6F6481505050265BD413DD480",
+              "title": "[REQUIRES RE-EXPORT] Gráfico de cuadrículaa16",
+              "visual_type": "TABLE",
+              "dataset_id": null,
+              "page_name": "Unknown Page",
+              "top": 300,
+              "left": 19,
+              "width": 876,
+              "height": 22,
+              "x_axis": [],
+              "y_axis": [],
+              "color_by": [],
+              "filters": [],
+              "additional_metadata": {},
+              "dimensions_used": [],
+              "measures_used": []
+            },
+            {
+              "visual_id": "W19B54655171E44EF82525340E2207251",
+              "title": "[REQUIRES RE-EXPORT] GridGraph19b",
+              "visual_type": "TABLE",
+              "dataset_id": null,
+              "page_name": "Unknown Page",
+              "top": 339,
+              "left": 27,
+              "width": 881,
+              "height": 249,
+              "x_axis": [],
+              "y_axis": [],
+              "color_by": [],
+              "filters": [],
+              "additional_metadata": {},
+              "dimensions_used": [],
+              "measures_used": []
+            },
+            {
+              "visual_id": "W8D2653C3D18143AFA91635BC96BD2BC1",
+              "title": "[REQUIRES RE-EXPORT] GridGraph8d2",
+              "visual_type": "TABLE",
+              "dataset_id": null,
+              "page_name": "Unknown Page",
+              "top": 441,
+              "left": 36,
+              "width": 882,
+              "height": 249,
+              "x_axis": [],
+              "y_axis": [],
+              "color_by": [],
+              "filters": [],
+              "additional_metadata": {},
+              "dimensions_used": [],
+              "measures_used": []
+            },
+            {
+              "visual_id": "WDDB586FD5A4B49399482E18A7ABBA8ED",
+              "title": "GridGraphddb",
+              "visual_type": "TABLE",
+              "dataset_id": "D0E66686F449E7FDDDEF53945A185DD0",
+              "page_name": "Unknown Page",
+              "top": 456,
+              "left": 24,
+              "width": 591,
+              "height": 225,
+              "x_axis": [
+                {
+                  "field_id": "82EDEE8FB44EF8F1D70D68BDB49FD601",
+                  "field_name": "months",
+                  "aggregation": null
+                },
+                {
+                  "field_id": "1DA1711EAE4D53B9948E27A34E32DEF4",
+                  "field_name": "Brand",
+                  "aggregation": null
+                },
+                {
+                  "field_id": "87C6E9149A432D7204F7628DD652B289",
+                  "field_name": "MEDIO DE VENTA",
+                  "aggregation": null
+                },
+                {
+                  "field_id": "11F9D94CFC47D48C0B9214954ECEB36A",
+                  "field_name": "tipo_nacion",
+                  "aggregation": null
+                }
+              ],
+              "y_axis": [
+                {
+                  "field_id": "04F0C03E30448A896575BDA726B2A9EB",
+                  "field_name": "avg(fee_per)",
+                  "aggregation": null
+                },
+                {
+                  "field_id": "A226B9E1B14BC3296BBB3A9980107BAB",
+                  "field_name": "ticket_medio",
+                  "aggregation": null
+                }
+              ],
+              "color_by": [],
+              "filters": [],
+              "additional_metadata": {},
+              "dimensions_used": [
+                {
+                  "mstr_id": "82EDEE8FB44EF8F1D70D68BDB49FD601",
+                  "field_id": "82EDEE8FB44EF8F1D70D68BDB49FD601",
+                  "commercial_name": "months",
+                  "source_table": "pg_ncib_acquiring360",
+                  "physical_column": "months",
+                  "data_type": "STRING",
+                  "axis": "ROW",
+                  "mstr_source_trace": {
+                    "json_path": "datap[0].maps.amps[?(@.aimp.atid=='82EDEE8FB44EF8F1D70D68BDB49FD601')].afmps[0].col.cln"
+                  }
+                },
+                {
+                  "mstr_id": "1DA1711EAE4D53B9948E27A34E32DEF4",
+                  "field_id": "1DA1711EAE4D53B9948E27A34E32DEF4",
+                  "commercial_name": "Brand",
+                  "source_table": "pg_ncib_acquiring360",
+                  "physical_column": "Brand",
+                  "data_type": "STRING",
+                  "axis": "ROW",
+                  "mstr_source_trace": {
+                    "json_path": "datap[0].maps.amps[?(@.aimp.atid=='1DA1711EAE4D53B9948E27A34E32DEF4')].afmps[0].col.cln"
+                  }
+                },
+                {
+                  "mstr_id": "87C6E9149A432D7204F7628DD652B289",
+                  "field_id": "87C6E9149A432D7204F7628DD652B289",
+                  "commercial_name": "MEDIO DE VENTA",
+                  "source_table": "pg_ncib_acquiring360",
+                  "physical_column": "MEDIO DE VENTA",
+                  "data_type": "STRING",
+                  "axis": "COLUMN",
+                  "mstr_source_trace": {
+                    "json_path": "datap[0].maps.amps[?(@.aimp.atid=='87C6E9149A432D7204F7628DD652B289')].afmps[0].col.cln"
+                  }
+                },
+                {
+                  "mstr_id": "11F9D94CFC47D48C0B9214954ECEB36A",
+                  "field_id": "11F9D94CFC47D48C0B9214954ECEB36A",
+                  "commercial_name": "tipo_nacion",
+                  "source_table": "pg_ncib_acquiring360",
+                  "physical_column": "tipo_nacion",
+                  "data_type": "STRING",
+                  "axis": "COLUMN",
+                  "mstr_source_trace": {
+                    "json_path": "datap[0].maps.amps[?(@.aimp.atid=='11F9D94CFC47D48C0B9214954ECEB36A')].afmps[0].col.cln"
+                  }
+                }
+              ],
+              "measures_used": [
+                {
+                  "mstr_id": "04F0C03E30448A896575BDA726B2A9EB",
+                  "visual_field_id": "04F0C03E30448A896575BDA726B2A9EB",
+                  "commercial_name": "avg(fee_per)",
+                  "data_type": "INTEGER",
+                  "migration_blueprint": {
+                    "mstr_definition_type": "INTELLIGENT_CUBE_LEAF",
+                    "mstr_dataset_parent_guid": "D0E66686F449E7FDDDEF53945A185DD0",
+                    "source_database_origin": {
+                      "origin_table": "pg_ncib_acquiring360",
+                      "physical_column_source": "avg(fee_per)",
+                      "is_calculated_field": false,
+                      "sql_function_detected": "SUM"
+                    },
+                    "quicksight_target_mapping": {
+                      "field_id_quicksight": "m_avg(fee_per)",
+                      "default_aggregation_tag": "SUM",
+                      "calculated_expression_syntax": null
+                    }
+                  }
+                },
+                {
+                  "mstr_id": "A226B9E1B14BC3296BBB3A9980107BAB",
+                  "visual_field_id": "A226B9E1B14BC3296BBB3A9980107BAB",
+                  "commercial_name": "ticket_medio",
+                  "data_type": "INTEGER",
+                  "migration_blueprint": {
+                    "mstr_definition_type": "INTELLIGENT_CUBE_LEAF",
+                    "mstr_dataset_parent_guid": "D0E66686F449E7FDDDEF53945A185DD0",
+                    "source_database_origin": {
+                      "origin_table": "pg_ncib_acquiring360",
+                      "physical_column_source": "ticket_medio",
+                      "is_calculated_field": false,
+                      "sql_function_detected": "SUM"
+                    },
+                    "quicksight_target_mapping": {
+                      "field_id_quicksight": "m_ticket_medio",
+                      "default_aggregation_tag": "SUM",
+                      "calculated_expression_syntax": null
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "visual_id": "WFF459698BF5B471C9972278F00B7827F",
+              "title": "GridGraphff4",
+              "visual_type": "TABLE",
+              "dataset_id": "D0E66686F449E7FDDDEF53945A185DD0",
+              "page_name": "Unknown Page",
+              "top": 468,
+              "left": 36,
+              "width": 591,
+              "height": 225,
+              "x_axis": [
+                {
+                  "field_id": "82EDEE8FB44EF8F1D70D68BDB49FD601",
+                  "field_name": "months",
+                  "aggregation": null
+                },
+                {
+                  "field_id": "1DA1711EAE4D53B9948E27A34E32DEF4",
+                  "field_name": "Brand",
+                  "aggregation": null
+                },
+                {
+                  "field_id": "87C6E9149A432D7204F7628DD652B289",
+                  "field_name": "MEDIO DE VENTA",
+                  "aggregation": null
+                },
+                {
+                  "field_id": "11F9D94CFC47D48C0B9214954ECEB36A",
+                  "field_name": "tipo_nacion",
+                  "aggregation": null
+                }
+              ],
+              "y_axis": [
+                {
+                  "field_id": "04F0C03E30448A896575BDA726B2A9EB",
+                  "field_name": "avg(fee_per)",
+                  "aggregation": null
+                },
+                {
+                  "field_id": "A226B9E1B14BC3296BBB3A9980107BAB",
+                  "field_name": "ticket_medio",
+                  "aggregation": null
+                }
+              ],
+              "color_by": [],
+              "filters": [],
+              "additional_metadata": {},
+              "dimensions_used": [
+                {
+                  "mstr_id": "82EDEE8FB44EF8F1D70D68BDB49FD601",
+                  "field_id": "82EDEE8FB44EF8F1D70D68BDB49FD601",
+                  "commercial_name": "months",
+                  "source_table": "pg_ncib_acquiring360",
+                  "physical_column": "months",
+                  "data_type": "STRING",
+                  "axis": "ROW",
+                  "mstr_source_trace": {
+                    "json_path": "datap[0].maps.amps[?(@.aimp.atid=='82EDEE8FB44EF8F1D70D68BDB49FD601')].afmps[0].col.cln"
+                  }
+                },
+                {
+                  "mstr_id": "1DA1711EAE4D53B9948E27A34E32DEF4",
+                  "field_id": "1DA1711EAE4D53B9948E27A34E32DEF4",
+                  "commercial_name": "Brand",
+                  "source_table": "pg_ncib_acquiring360",
+                  "physical_column": "Brand",
+                  "data_type": "STRING",
+                  "axis": "ROW",
+                  "mstr_source_trace": {
+                    "json_path": "datap[0].maps.amps[?(@.aimp.atid=='1DA1711EAE4D53B9948E27A34E32DEF4')].afmps[0].col.cln"
+                  }
+                },
+                {
+                  "mstr_id": "87C6E9149A432D7204F7628DD652B289",
+                  "field_id": "87C6E9149A432D7204F7628DD652B289",
+                  "commercial_name": "MEDIO DE VENTA",
+                  "source_table": "pg_ncib_acquiring360",
+                  "physical_column": "MEDIO DE VENTA",
+                  "data_type": "STRING",
+                  "axis": "COLUMN",
+                  "mstr_source_trace": {
+                    "json_path": "datap[0].maps.amps[?(@.aimp.atid=='87C6E9149A432D7204F7628DD652B289')].afmps[0].col.cln"
+                  }
+                },
+                {
+                  "mstr_id": "11F9D94CFC47D48C0B9214954ECEB36A",
+                  "field_id": "11F9D94CFC47D48C0B9214954ECEB36A",
+                  "commercial_name": "tipo_nacion",
+                  "source_table": "pg_ncib_acquiring360",
+                  "physical_column": "tipo_nacion",
+                  "data_type": "STRING",
+                  "axis": "COLUMN",
+                  "mstr_source_trace": {
+                    "json_path": "datap[0].maps.amps[?(@.aimp.atid=='11F9D94CFC47D48C0B9214954ECEB36A')].afmps[0].col.cln"
+                  }
+                }
+              ],
+              "measures_used": [
+                {
+                  "mstr_id": "04F0C03E30448A896575BDA726B2A9EB",
+                  "visual_field_id": "04F0C03E30448A896575BDA726B2A9EB",
+                  "commercial_name": "avg(fee_per)",
+                  "data_type": "INTEGER",
+                  "migration_blueprint": {
+                    "mstr_definition_type": "INTELLIGENT_CUBE_LEAF",
+                    "mstr_dataset_parent_guid": "D0E66686F449E7FDDDEF53945A185DD0",
+                    "source_database_origin": {
+                      "origin_table": "pg_ncib_acquiring360",
+                      "physical_column_source": "avg(fee_per)",
+                      "is_calculated_field": false,
+                      "sql_function_detected": "SUM"
+                    },
+                    "quicksight_target_mapping": {
+                      "field_id_quicksight": "m_avg(fee_per)",
+                      "default_aggregation_tag": "SUM",
+                      "calculated_expression_syntax": null
+                    }
+                  }
+                },
+                {
+                  "mstr_id": "A226B9E1B14BC3296BBB3A9980107BAB",
+                  "visual_field_id": "A226B9E1B14BC3296BBB3A9980107BAB",
+                  "commercial_name": "ticket_medio",
+                  "data_type": "INTEGER",
+                  "migration_blueprint": {
+                    "mstr_definition_type": "INTELLIGENT_CUBE_LEAF",
+                    "mstr_dataset_parent_guid": "D0E66686F449E7FDDDEF53945A185DD0",
+                    "source_database_origin": {
+                      "origin_table": "pg_ncib_acquiring360",
+                      "physical_column_source": "ticket_medio",
+                      "is_calculated_field": false,
+                      "sql_function_detected": "SUM"
+                    },
+                    "quicksight_target_mapping": {
+                      "field_id_quicksight": "m_ticket_medio",
+                      "default_aggregation_tag": "SUM",
+                      "calculated_expression_syntax": null
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "visual_id": "KC7F06820164C3BDB4F5274B228E772DD",
+              "title": "[REQUIRES RE-EXPORT] Gráfico de cuadrícula49d",
+              "visual_type": "TABLE",
+              "dataset_id": null,
+              "page_name": "Unknown Page",
+              "top": 150,
+              "left": 8,
+              "width": 316,
+              "height": 288,
+              "x_axis": [],
+              "y_axis": [],
+              "color_by": [],
+              "filters": [],
+              "additional_metadata": {},
+              "dimensions_used": [],
+              "measures_used": []
+            },
+            {
+              "visual_id": "WEF90C3E06248431F9D2F262FD866CF8D",
+              "title": "[REQUIRES RE-EXPORT] Gráfico de cuadrículaef9",
+              "visual_type": "TABLE",
+              "dataset_id": null,
+              "page_name": "Unknown Page",
+              "top": 150,
+              "left": 38,
+              "width": 192,
+              "height": 57,
+              "x_axis": [],
+              "y_axis": [],
+              "color_by": [],
+              "filters": [],
+              "additional_metadata": {},
+              "dimensions_used": [],
+              "measures_used": []
+            },
+            {
+              "visual_id": "KC599A2BF2840C1A5EAAAB8ACA03DEA2E",
+              "title": "[REQUIRES RE-EXPORT] Gráfico de cuadrícula49d",
+              "visual_type": "TABLE",
+              "dataset_id": null,
+              "page_name": "Unknown Page",
+              "top": 150,
+              "left": 8,
+              "width": 316,
+              "height": 288,
+              "x_axis": [],
+              "y_axis": [],
+              "color_by": [],
+              "filters": [],
+              "additional_metadata": {},
+              "dimensions_used": [],
+              "measures_used": []
+            },
+            {
+              "visual_id": "W9E766DEB3A7241CEB3DF552DD800F18B",
+              "title": "[REQUIRES RE-EXPORT] GridGraph9e7",
+              "visual_type": "TABLE",
+              "dataset_id": null,
+              "page_name": "Unknown Page",
+              "top": 150,
+              "left": 5,
+              "width": 325,
+              "height": null,
+              "x_axis": [],
+              "y_axis": [],
+              "color_by": [],
+              "filters": [],
+              "additional_metadata": {},
+              "dimensions_used": [],
+              "measures_used": []
+            },
+            {
+              "visual_id": "WF17B0085F4364C6AB4DC5474F032A38C",
+              "title": "[REQUIRES RE-EXPORT] Gráfico de cuadrículaf17",
+              "visual_type": "TABLE",
+              "dataset_id": null,
+              "page_name": "Unknown Page",
+              "top": 190,
+              "left": 76,
+              "width": 502,
+              "height": 228,
+              "x_axis": [],
+              "y_axis": [],
+              "color_by": [],
+              "filters": [],
+              "additional_metadata": {},
+              "dimensions_used": [],
+              "measures_used": []
+            },
+            {
+              "visual_id": "W8F1A303401DB4F2682C53F28E7E28A72",
+              "title": "[REQUIRES RE-EXPORT] Gráfico de cuadrícula8f1",
+              "visual_type": "TABLE",
+              "dataset_id": null,
+              "page_name": "Unknown Page",
+              "top": 171,
+              "left": 190,
+              "width": 192,
+              "height": 21,
+              "x_axis": [],
+              "y_axis": [],
+              "color_by": [],
+              "filters": [],
+              "additional_metadata": {},
+              "dimensions_used": [],
+              "measures_used": []
+            },
+            {
+              "visual_id": "WA3D9C04E28F947D485AD834B84DE8E6D",
+              "title": "Texto Estático",
+              "visual_type": "TEXT_BOX",
+              "text_content": "GTB Client 360",
+              "top": 6,
+              "left": 133,
+              "width": 196,
+              "height": 60
+            },
+            {
+              "visual_id": "W7CE2D153B620444A953CCAC608EED998",
+              "title": "Texto Estático",
+              "visual_type": "TEXT_BOX",
+              "text_content": "Office:",
+              "top": 45,
+              "left": 9,
+              "width": 49,
+              "height": 60
+            },
+            {
+              "visual_id": "W3D3E980418524720BF4397BA4BEBFA4B",
+              "title": "Texto Estático",
+              "visual_type": "TEXT_BOX",
+              "text_content": "Transactional Banker:",
+              "top": 69,
+              "left": 2,
+              "width": 56,
+              "height": 60
+            },
+            {
+              "visual_id": "WB0745A886C9D44768CEBFE6A23E3BBC3",
+              "title": "Texto Estático",
+              "visual_type": "TEXT_BOX",
+              "text_content": "Sector:",
+              "top": 45,
+              "left": 235,
+              "width": 49,
+              "height": 60
+            },
+            {
+              "visual_id": "W612FDAAB62714C429B6125AE32A1D982",
+              "title": "Texto Estático",
+              "visual_type": "TEXT_BOX",
+              "text_content": "Group:",
+              "top": 45,
+              "left": 459,
+              "width": 49,
+              "height": 60
+            },
+            {
+              "visual_id": "WC246F301E5F94B868A180A3FB9EEC1B8",
+              "title": "Texto Estático",
+              "visual_type": "TEXT_BOX",
+              "text_content": "Client:",
+              "top": 45,
+              "left": 711,
+              "width": 49,
+              "height": 60
+            },
+            {
+              "visual_id": "W7FEE7E5FAAC845CBAF6A67E72F994BCF",
+              "title": "Texto Estático",
+              "visual_type": "TEXT_BOX",
+              "text_content": "Cash Banker:",
+              "top": 72,
+              "left": 216,
+              "width": 70,
+              "height": 22
+            },
+            {
+              "visual_id": "W0F8A3285EB4D44A3B8AFFBACB160F8EB",
+              "title": "Texto Estático",
+              "visual_type": "TEXT_BOX",
+              "text_content": "Click on links to navigate",
+              "top": 115,
+              "left": 778,
+              "width": 160,
+              "height": 60
+            },
+            {
+              "visual_id": "W738ADFF145564FE397784D5F767E8B47",
+              "title": "Texto Estático",
+              "visual_type": "TEXT_BOX",
+              "text_content": "Liabilities &amp; CM",
+              "top": 0,
+              "left": 559,
+              "width": 79,
+              "height": 60
+            },
+            {
+              "visual_id": "WFB2DB072EBFA4473AA9DBD3A988974A7",
+              "title": "Texto Estático",
+              "visual_type": "TEXT_BOX",
+              "text_content": "Assets<br />(WC + GTF)",
+              "top": 0,
+              "left": 460,
+              "width": 79,
+              "height": 60
+            },
+            {
+              "visual_id": "WEB3ED00E98B3418B9D44EB703CFEF1CD",
+              "title": "Texto Estático",
+              "visual_type": "TEXT_BOX",
+              "text_content": "Finance",
+              "top": 17,
+              "left": 380,
+              "width": 79,
+              "height": 60
+            },
+            {
+              "visual_id": "WC032AB31A1734E1AAB9EA45F04D16215",
+              "title": "Texto Estático",
+              "visual_type": "TEXT_BOX",
+              "text_content": "Recommendations",
+              "top": 19,
+              "left": 659,
+              "width": 114,
+              "height": 60
+            },
+            {
+              "visual_id": "WC89829261C8A4A37BA3A2D1125768049",
+              "title": "Texto Estático",
+              "visual_type": "TEXT_BOX",
+              "text_content": "Alerts",
+              "top": 19,
+              "left": 779,
+              "width": 42,
+              "height": 60
+            },
+            {
+              "visual_id": "WD4B32BC91DB9499C8DD46A0150480BC9",
+              "title": "Texto Estático",
+              "visual_type": "TEXT_BOX",
+              "text_content": "Commercial Intelligence",
+              "top": 4,
+              "left": 678,
+              "width": 125,
+              "height": 60
+            },
+            {
+              "visual_id": "W4C6B0963D60D4938826A231F3C723469",
+              "title": "Texto Estático",
+              "visual_type": "TEXT_BOX",
+              "text_content": "Text4c6",
+              "top": 13,
+              "left": 656,
+              "width": 165,
+              "height": 7
+            },
+            {
+              "visual_id": "WE9F8B532085545E4B0FCCAB6E139C68F",
+              "title": "Texto Estático",
+              "visual_type": "TEXT_BOX",
+              "text_content": "Overview",
+              "top": 18,
+              "left": 836,
+              "width": 107,
+              "height": 60
+            },
+            {
+              "visual_id": "WE74ABDFC690544D89D59E45457CA882E",
+              "title": "Texto Estático",
+              "visual_type": "TEXT_BOX",
+              "text_content": "Product",
+              "top": 116,
+              "left": 42,
+              "width": 35,
+              "height": 60
+            },
+            {
+              "visual_id": "IGKA8530AD5DF47DE6990E753A96D6FBBF7",
+              "title": "Texto Estático",
+              "visual_type": "TEXT_BOX",
+              "text_content": "Transactions",
+              "top": 300,
+              "left": 412,
+              "width": 61,
+              "height": 8
+            },
+            {
+              "visual_id": "IGK00067B418E42AC2732BB90BF2E091C4C",
+              "title": "Texto Estático",
+              "visual_type": "TEXT_BOX",
+              "text_content": "Avg Ticket",
+              "top": 35,
+              "left": 316,
+              "width": 64,
+              "height": 13
+            },
+            {
+              "visual_id": "W78EF6D92EA1243FC90BF3F1F20B11548",
+              "title": "Texto Estático",
+              "visual_type": "TEXT_BOX",
+              "text_content": "Channel",
+              "top": 20,
+              "left": 445,
+              "width": 64,
+              "height": 13
+            },
+            {
+              "visual_id": "W0D2A5F0CD26E472E903A1CAC7EB2ED61",
+              "title": "Texto Estático",
+              "visual_type": "TEXT_BOX",
+              "text_content": "Red Type",
+              "top": 20,
+              "left": 558,
+              "width": 64,
+              "height": 13
+            },
+            {
+              "mstr_id": null,
+              "visual_id": "W1ADE0D32408F4B59BF92D467A8A8EFE2",
+              "title": "Selector1ad",
+              "visual_type": "FILTER_CONTROL",
+              "dataset_id": "",
+              "source_table": "unknown_table",
+              "physical_column": "unknown",
+              "data_type": "STRING",
+              "is_multi_select": false,
+              "top": 65,
+              "left": 436,
+              "width": 81,
+              "height": 60
+            },
+            {
+              "mstr_id": null,
+              "visual_id": "W08A6687A6ACF4C58B421C1ECB0F9D364",
+              "title": "Selector08a",
+              "visual_type": "FILTER_CONTROL",
+              "dataset_id": "",
+              "source_table": "unknown_table",
+              "physical_column": "unknown",
+              "data_type": "STRING",
+              "is_multi_select": false,
+              "top": 65,
+              "left": 552,
+              "width": 60,
+              "height": 60
+            },
+            {
+              "visual_id": "IGKBBB37B776641668782AB3099DD08902D",
+              "title": "Texto Estático",
+              "visual_type": "TEXT_BOX",
+              "text_content": "Transactions",
+              "top": 291,
+              "left": 413,
+              "width": 61,
+              "height": 8
+            },
+            {
+              "visual_id": "WB5238CE4CBCE480C868284A70FDBCEFC",
+              "title": "Texto Estático",
+              "visual_type": "TEXT_BOX",
+              "text_content": "Revenues",
+              "top": 35,
+              "left": 403,
+              "width": 44,
+              "height": 12
+            },
+            {
+              "visual_id": "W61CDCD452C87445A95B04E714FD57E2D",
+              "title": "Texto Estático",
+              "visual_type": "TEXT_BOX",
+              "text_content": "Expenses",
+              "top": 35,
+              "left": 477,
+              "width": 44,
+              "height": 12
+            },
+            {
+              "visual_id": "WC0A7A906F2784784B5AC82ECEC703766",
+              "title": "Texto Estático",
+              "visual_type": "TEXT_BOX",
+              "text_content": "Volume",
+              "top": 35,
+              "left": 549,
+              "width": 44,
+              "height": 12
+            },
+            {
+              "visual_id": "W2943B646E24F45FDBAA8E8437D308631",
+              "title": "Texto Estático",
+              "visual_type": "TEXT_BOX",
+              "text_content": "Acquiring Services",
+              "top": 5,
+              "left": 28,
+              "width": 848,
+              "height": 60
+            },
+            {
+              "visual_id": "WF7AA6C0325004D67BAF0C66E59B51E47",
+              "title": "Texto Estático",
+              "visual_type": "TEXT_BOX",
+              "text_content": "Source Data",
+              "top": 348,
+              "left": 27,
+              "width": 111,
+              "height": 12
+            },
+            {
+              "visual_id": "W333508F9A90C4D71861A81978CF33F33",
+              "title": "Texto Estático",
+              "visual_type": "TEXT_BOX",
+              "text_content": "Data as of&nbsp; 2026-03",
+              "top": 239,
+              "left": 3,
+              "width": 112,
+              "height": 9
+            },
+            {
+              "mstr_id": null,
+              "visual_id": "WD5C79B44D6AE41E9B44BD7B222A57EBF",
+              "title": "Selectord5c",
+              "visual_type": "FILTER_CONTROL",
+              "dataset_id": "",
+              "source_table": "unknown_table",
+              "physical_column": "unknown",
+              "data_type": "STRING",
+              "is_multi_select": true,
+              "top": 65,
+              "left": 28,
+              "width": 227,
+              "height": 60
+            },
+            {
+              "visual_id": "IGK622EBBC6FD4A24C1858E3993B0AC8C1C",
+              "title": "Texto Estático",
+              "visual_type": "TEXT_BOX",
+              "text_content": "IVAN YAÑEZ PADILLA",
+              "top": 153,
+              "left": 79,
+              "width": 111,
+              "height": 60
+            },
+            {
+              "visual_id": "IGK7495FE0D394ACFF4A2FD0791D6268B02",
+              "title": "Texto Estático",
+              "visual_type": "TEXT_BOX",
+              "text_content": "Global Transaction Banking",
+              "top": 269,
+              "left": 18,
+              "width": 232,
+              "height": 60
+            },
+            {
+              "visual_id": "IGK1B04C60ADD46D011FED47EA279B483D4",
+              "title": "Texto Estático",
+              "visual_type": "TEXT_BOX",
+              "text_content": "Advanced Analytics Global Tools",
+              "top": 296,
+              "left": 27,
+              "width": 223,
+              "height": 60
+            },
+            {
+              "visual_id": "IGKC78971DCAC43E769173A4C96DEAE647E",
+              "title": "Texto Estático",
+              "visual_type": "TEXT_BOX",
+              "text_content": "Cash<br />Management",
+              "top": 329,
+              "left": 50,
+              "width": 75,
+              "height": 60
+            },
+            {
+              "visual_id": "IGKD4063062D440EBFBB1D6C18F3DB96A39",
+              "title": "Texto Estático",
+              "visual_type": "TEXT_BOX",
+              "text_content": "Working Capital<br />&amp;<br />Trade Finance",
+              "top": 324,
+              "left": 174,
+              "width": 74,
+              "height": 60
+            },
+            {
+              "visual_id": "IGKC919490BF44B0A60C0C313A9AB02B514",
+              "title": "Texto Estático",
+              "visual_type": "TEXT_BOX",
+              "text_content": "Commercial<br />Plans",
+              "top": 371,
+              "left": 50,
+              "width": 74,
+              "height": 60
+            },
+            {
+              "visual_id": "IGK2025BC3B894A929BFCFEDEAF471F63B4",
+              "title": "Texto Estático",
+              "visual_type": "TEXT_BOX",
+              "text_content": "Indicator<br />Dashboards",
+              "top": 371,
+              "left": 174,
+              "width": 74,
+              "height": 60
+            },
+            {
+              "visual_id": "IGK78DAE1C94747336F8F076AA70640025E",
+              "title": "Texto Estático",
+              "visual_type": "TEXT_BOX",
+              "text_content": "Texto6b8",
+              "top": 429,
+              "left": 27,
+              "width": 223,
+              "height": 60
+            },
+            {
+              "visual_id": "IGK9CD9B08DBD49563A40250A85C3D7A5F1",
+              "title": "Texto Estático",
+              "visual_type": "TEXT_BOX",
+              "text_content": "Texto6a6",
+              "top": 452,
+              "left": 50,
+              "width": 98,
+              "height": 60
+            },
+            {
+              "visual_id": "IGK872625DE354110A17736FE957054F5F4",
+              "title": "Texto Estático",
+              "visual_type": "TEXT_BOX",
+              "text_content": "Textof0f",
+              "top": 471,
+              "left": 50,
+              "width": 98,
+              "height": 60
+            },
+            {
+              "visual_id": "IGKF42AF7C0B14E218CC4A2939D5A5C6599",
+              "title": "Texto Estático",
+              "visual_type": "TEXT_BOX",
+              "text_content": "BACKMAN",
+              "top": 410,
+              "left": 59,
+              "width": 48,
+              "height": 60
+            },
+            {
+              "visual_id": "IGKF47B68699A41F8ED0C25049002C92F70",
+              "title": "Texto Estático",
+              "visual_type": "TEXT_BOX",
+              "text_content": "ALVIN",
+              "top": 410,
+              "left": 163,
+              "width": 48,
+              "height": 60
+            },
+            {
+              "visual_id": "WCA5B1BF4DEFB4A14A8C52EC1F0E2355A",
+              "title": "Texto Estático",
+              "visual_type": "TEXT_BOX",
+              "text_content": "Payment Type",
+              "top": 437,
+              "left": 171,
+              "width": 79,
+              "height": 60
+            },
+            {
+              "mstr_id": null,
+              "visual_id": "W70574821F3154FE0A3DAB19453D53D04",
+              "title": "Selector705",
+              "visual_type": "FILTER_CONTROL",
+              "dataset_id": "",
+              "source_table": "unknown_table",
+              "physical_column": "unknown",
+              "data_type": "STRING",
+              "is_multi_select": true,
+              "top": 65,
+              "left": 72,
+              "width": 135,
+              "height": 60
+            },
+            {
+              "mstr_id": null,
+              "visual_id": "WBC70DF9234FF4E1DA12A37AEB047FCF7",
+              "title": "Selectorbc7",
+              "visual_type": "FILTER_CONTROL",
+              "dataset_id": "",
+              "source_table": "unknown_table",
+              "physical_column": "unknown",
+              "data_type": "STRING",
+              "is_multi_select": true,
+              "top": 72,
+              "left": 72,
+              "width": 135,
+              "height": 60
+            },
+            {
+              "mstr_id": null,
+              "visual_id": "W1F1082FB487B478089CEE0E5FCFD090C",
+              "title": "Selector1f1",
+              "visual_type": "FILTER_CONTROL",
+              "dataset_id": "",
+              "source_table": "unknown_table",
+              "physical_column": "unknown",
+              "data_type": "STRING",
+              "is_multi_select": true,
+              "top": 65,
+              "left": 298,
+              "width": 135,
+              "height": 60
+            },
+            {
+              "mstr_id": null,
+              "visual_id": "WD58C1E9F78C6476CB3A2D2915AD0F9C1",
+              "title": "Selectord58",
+              "visual_type": "FILTER_CONTROL",
+              "dataset_id": "",
+              "source_table": "unknown_table",
+              "physical_column": "unknown",
+              "data_type": "STRING",
+              "is_multi_select": true,
+              "top": 65,
+              "left": 522,
+              "width": 160,
+              "height": 45
+            },
+            {
+              "mstr_id": null,
+              "visual_id": "W4087BB232C5E4C97BBDB7A593D43FA2F",
+              "title": "Selector408",
+              "visual_type": "FILTER_CONTROL",
+              "dataset_id": "",
+              "source_table": "unknown_table",
+              "physical_column": "unknown",
+              "data_type": "STRING",
+              "is_multi_select": true,
+              "top": 65,
+              "left": 765,
+              "width": 162,
+              "height": 45
+            },
+            {
+              "mstr_id": null,
+              "visual_id": "WC05B41A4B96845408F044027DB5C05E0",
+              "title": "Selectorc05",
+              "visual_type": "FILTER_CONTROL",
+              "dataset_id": "",
+              "source_table": "unknown_table",
+              "physical_column": "unknown",
+              "data_type": "STRING",
+              "is_multi_select": true,
+              "top": 72,
+              "left": 298,
+              "width": 135,
+              "height": 60
+            },
+            {
+              "visual_id": "IGK3CDC9F6E954306A62F9D70B8F691FDFC",
+              "title": "Texto Estático",
+              "visual_type": "TEXT_BOX",
+              "text_content": "Groups selected:",
+              "top": 7,
+              "left": 10,
+              "width": 312,
+              "height": 60
+            },
+            {
+              "visual_id": "IGK6B7B0BCCA54E8EBDAF4E49AB5E1F487A",
+              "title": "Texto Estático",
+              "visual_type": "TEXT_BOX",
+              "text_content": "Clients selected:",
+              "top": 7,
+              "left": 10,
+              "width": 312,
+              "height": 60
+            },
+            {
+              "mstr_id": null,
+              "visual_id": "W7848E703423D4A59B0B2FDDBEC9FDF77",
+              "title": "Selector784",
+              "visual_type": "FILTER_CONTROL",
+              "dataset_id": "",
+              "source_table": "unknown_table",
+              "physical_column": "unknown",
+              "data_type": "STRING",
+              "is_multi_select": false,
+              "top": 125,
+              "left": 33,
+              "width": 692,
+              "height": 17
+            },
+            {
+              "visual_id": "W0D7FBBF5614E4480BA4C1CC849E29301",
+              "title": "Texto Estático",
+              "visual_type": "TEXT_BOX",
+              "text_content": "by Advanced Analytics CIB Banking",
+              "top": 0,
+              "left": 756,
+              "width": 191,
+              "height": 60
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

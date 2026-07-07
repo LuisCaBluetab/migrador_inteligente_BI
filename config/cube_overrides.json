@@ -1,0 +1,6 @@
+{
+  "D0E66686F449E7FDDDEF53945A185DD01": {
+    "verified_source_table": "pg_ncib_acquiring360_aws",
+    "verified_custom_sql": "SELECT months, medio_de_venta, brand, clientes, ticket_medio FROM public.pg_ncib_acquiring360_aws"
+  }
+}

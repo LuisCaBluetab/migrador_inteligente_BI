@@ -1,0 +1,3377 @@
+{
+  "AwsAccountId": "258827140833",
+  "AnalysisId": "an-alpha-errores-v3-0v2",
+  "Name": "Análisis Migrado - Alpha_Errores_V3.0v2",
+  "Definition": {
+    "DataSetIdentifierDeclarations": [
+      {
+        "Identifier": "ds_be36fe8b6e45ff54c6907e8099e259ca",
+        "DataSetArn": "arn:aws:quicksight:us-east-1:258827140833:dataset/ds-be36fe8b6e45ff54c6907e8099e259ca"
+      },
+      {
+        "Identifier": "ds_9e0117ac45492c1196f5ebbf4dd45364",
+        "DataSetArn": "arn:aws:quicksight:us-east-1:258827140833:dataset/ds-9e0117ac45492c1196f5ebbf4dd45364"
+      }
+    ],
+    "Sheets": [
+      {
+        "SheetId": "sheet-k36-detalle",
+        "Name": "Errores Diarios - Detalle",
+        "Visuals": [
+          {
+            "CustomContentVisual": {
+              "VisualId": "logo_bbva_0279f1",
+              "DataSetIdentifier": "ds_be36fe8b6e45ff54c6907e8099e259ca",
+              "Title": {
+                "Visibility": "HIDDEN"
+              },
+              "ChartConfiguration": {
+                "ContentUrl": "https://cdn.worldvectorlogo.com/logos/bbva-2.svg",
+                "ContentType": "IMAGE"
+              }
+            }
+          },
+          {
+            "TableVisual": {
+              "VisualId": "K9C1868B7374571318BD1FD873628D757",
+              "Title": {
+                "Visibility": "VISIBLE",
+                "FormatText": {
+                  "PlainText": "Errores de Usuario"
+                }
+              },
+              "ChartConfiguration": {
+                "FieldWells": {
+                  "TableAggregatedFieldWells": {
+                    "GroupBy": [
+                      {
+                        "CategoricalDimensionField": {
+                          "FieldId": "dim_f20669ef",
+                          "Column": {
+                            "DataSetIdentifier": "ds_be36fe8b6e45ff54c6907e8099e259ca",
+                            "ColumnName": "object_name"
+                          }
+                        }
+                      },
+                      {
+                        "CategoricalDimensionField": {
+                          "FieldId": "dim_81ee1e20",
+                          "Column": {
+                            "DataSetIdentifier": "ds_be36fe8b6e45ff54c6907e8099e259ca",
+                            "ColumnName": "record_update_type"
+                          }
+                        }
+                      },
+                      {
+                        "CategoricalDimensionField": {
+                          "FieldId": "dim_4837945d",
+                          "Column": {
+                            "DataSetIdentifier": "ds_be36fe8b6e45ff54c6907e8099e259ca",
+                            "ColumnName": "estado_usuario"
+                          }
+                        }
+                      },
+                      {
+                        "CategoricalDimensionField": {
+                          "FieldId": "dim_04083eb1",
+                          "Column": {
+                            "DataSetIdentifier": "ds_be36fe8b6e45ff54c6907e8099e259ca",
+                            "ColumnName": "user_local_id_format_type"
+                          }
+                        }
+                      },
+                      {
+                        "DateDimensionField": {
+                          "FieldId": "dim_195e4ace",
+                          "Column": {
+                            "DataSetIdentifier": "ds_be36fe8b6e45ff54c6907e8099e259ca",
+                            "ColumnName": "gf_cutoff_date"
+                          },
+                          "DateGranularity": "DAY"
+                        }
+                      }
+                    ],
+                    "Values": [
+                      {
+                        "NumericalMeasureField": {
+                          "FieldId": "meas_c6cc1301",
+                          "Column": {
+                            "DataSetIdentifier": "ds_be36fe8b6e45ff54c6907e8099e259ca",
+                            "ColumnName": "count"
+                          },
+                          "AggregationFunction": {
+                            "SimpleNumericalAggregation": "SUM"
+                          }
+                        }
+                      }
+                    ]
+                  }
+                },
+                "TableOptions": {
+                  "RowAlternateColorOptions": {
+                    "Status": "DISABLED"
+                  }
+                }
+              }
+            }
+          },
+          {
+            "InsightVisual": {
+              "VisualId": "IGK634C4316C948DBAF506394AB3A06D743",
+              "DataSetIdentifier": "ds_be36fe8b6e45ff54c6907e8099e259ca",
+              "Title": {
+                "Visibility": "HIDDEN"
+              },
+              "Subtitle": {
+                "Visibility": "VISIBLE",
+                "FormatText": {
+                  "PlainText": "Errores Alpha"
+                }
+              }
+            }
+          },
+          {
+            "EmptyVisual": {
+              "VisualId": "K55",
+              "DataSetIdentifier": "ds_be36fe8b6e45ff54c6907e8099e259ca"
+            }
+          }
+        ],
+        "FilterControls": [
+          {
+            "RelativeDateTime": {
+              "FilterControlId": "ctrl_W713D4DC846E346C2B91C2355CBB1EB40",
+              "Title": "Gf Cutoff Date",
+              "SourceFilterId": "f_W713D4DC846E346C2B91C2355CBB1EB40",
+              "DisplayOptions": {
+                "TitleOptions": {
+                  "Visibility": "VISIBLE"
+                }
+              }
+            }
+          },
+          {
+            "RelativeDateTime": {
+              "FilterControlId": "ctrl_IGK196066904A4514EA034DAF9BFB15E1D9",
+              "Title": "Fecha Conteo",
+              "SourceFilterId": "f_IGK196066904A4514EA034DAF9BFB15E1D9",
+              "DisplayOptions": {
+                "TitleOptions": {
+                  "Visibility": "VISIBLE"
+                }
+              }
+            }
+          },
+          {
+            "Dropdown": {
+              "FilterControlId": "ctrl_IGKAEA80610CB448E8EF3E20EB1F5C78C9F",
+              "Title": "Canal",
+              "SourceFilterId": "f_IGKAEA80610CB448E8EF3E20EB1F5C78C9F",
+              "DisplayOptions": {
+                "SelectAllOptions": {
+                  "Visibility": "VISIBLE"
+                },
+                "TitleOptions": {
+                  "Visibility": "VISIBLE"
+                }
+              }
+            }
+          },
+          {
+            "Dropdown": {
+              "FilterControlId": "ctrl_W7CBA3B4E4CA64C7D9D4B606697F1728B",
+              "Title": "Tipo Modificación Registro",
+              "SourceFilterId": "f_W7CBA3B4E4CA64C7D9D4B606697F1728B",
+              "DisplayOptions": {
+                "SelectAllOptions": {
+                  "Visibility": "VISIBLE"
+                },
+                "TitleOptions": {
+                  "Visibility": "VISIBLE"
+                }
+              }
+            }
+          },
+          {
+            "Dropdown": {
+              "FilterControlId": "ctrl_WFDC376600A674156B5476F118A967427",
+              "Title": "Objeto",
+              "SourceFilterId": "f_WFDC376600A674156B5476F118A967427",
+              "DisplayOptions": {
+                "SelectAllOptions": {
+                  "Visibility": "VISIBLE"
+                },
+                "TitleOptions": {
+                  "Visibility": "VISIBLE"
+                }
+              }
+            }
+          },
+          {
+            "Dropdown": {
+              "FilterControlId": "ctrl_W57E849B1EA5C4FEFB08FEFCBBEA11D70",
+              "Title": "Estado Usuario",
+              "SourceFilterId": "f_W57E849B1EA5C4FEFB08FEFCBBEA11D70",
+              "DisplayOptions": {
+                "SelectAllOptions": {
+                  "Visibility": "VISIBLE"
+                },
+                "TitleOptions": {
+                  "Visibility": "VISIBLE"
+                }
+              }
+            }
+          }
+        ],
+        "Layouts": [
+          {
+            "Configuration": {
+              "FreeFormLayout": {
+                "Elements": [
+                  {
+                    "ElementId": "logo_bbva_0279f1",
+                    "ElementType": "VISUAL",
+                    "XAxisLocation": "0px",
+                    "YAxisLocation": "0px",
+                    "Width": "96px",
+                    "Height": "64px"
+                  },
+                  {
+                    "ElementId": "K9C1868B7374571318BD1FD873628D757",
+                    "ElementType": "VISUAL",
+                    "XAxisLocation": "0px",
+                    "YAxisLocation": "150px",
+                    "Width": "1404px",
+                    "Height": "743px"
+                  },
+                  {
+                    "ElementId": "ctrl_W713D4DC846E346C2B91C2355CBB1EB40",
+                    "ElementType": "FILTER_CONTROL",
+                    "XAxisLocation": "110px",
+                    "YAxisLocation": "65px",
+                    "Width": "166px",
+                    "Height": "235px"
+                  },
+                  {
+                    "ElementId": "ctrl_IGK196066904A4514EA034DAF9BFB15E1D9",
+                    "ElementType": "FILTER_CONTROL",
+                    "XAxisLocation": "730px",
+                    "YAxisLocation": "67px",
+                    "Width": "174px",
+                    "Height": "80px"
+                  },
+                  {
+                    "ElementId": "IGK634C4316C948DBAF506394AB3A06D743",
+                    "ElementType": "VISUAL",
+                    "XAxisLocation": "134px",
+                    "YAxisLocation": "0px",
+                    "Width": "1241px",
+                    "Height": "80px"
+                  },
+                  {
+                    "ElementId": "ctrl_IGKAEA80610CB448E8EF3E20EB1F5C78C9F",
+                    "ElementType": "FILTER_CONTROL",
+                    "XAxisLocation": "548px",
+                    "YAxisLocation": "67px",
+                    "Width": "174px",
+                    "Height": "80px"
+                  },
+                  {
+                    "ElementId": "ctrl_W7CBA3B4E4CA64C7D9D4B606697F1728B",
+                    "ElementType": "FILTER_CONTROL",
+                    "XAxisLocation": "183px",
+                    "YAxisLocation": "67px",
+                    "Width": "173px",
+                    "Height": "80px"
+                  },
+                  {
+                    "ElementId": "ctrl_WFDC376600A674156B5476F118A967427",
+                    "ElementType": "FILTER_CONTROL",
+                    "XAxisLocation": "0px",
+                    "YAxisLocation": "66px",
+                    "Width": "174px",
+                    "Height": "80px"
+                  },
+                  {
+                    "ElementId": "ctrl_W57E849B1EA5C4FEFB08FEFCBBEA11D70",
+                    "ElementType": "FILTER_CONTROL",
+                    "XAxisLocation": "365px",
+                    "YAxisLocation": "67px",
+                    "Width": "173px",
+                    "Height": "80px"
+                  },
+                  {
+                    "ElementId": "K55",
+                    "ElementType": "VISUAL",
+                    "XAxisLocation": "648px",
+                    "YAxisLocation": "65px",
+                    "Width": "157px",
+                    "Height": "80px"
+                  }
+                ]
+              }
+            }
+          }
+        ],
+        "ContentType": "INTERACTIVE"
+      },
+      {
+        "SheetId": "sheet-k36-grafica-historico",
+        "Name": "Errores Diarios - Grafica Historico",
+        "Visuals": [
+          {
+            "CustomContentVisual": {
+              "VisualId": "logo_bbva_026a75",
+              "DataSetIdentifier": "ds_be36fe8b6e45ff54c6907e8099e259ca",
+              "Title": {
+                "Visibility": "HIDDEN"
+              },
+              "ChartConfiguration": {
+                "ContentUrl": "https://cdn.worldvectorlogo.com/logos/bbva-2.svg",
+                "ContentType": "IMAGE"
+              }
+            }
+          },
+          {
+            "LineChartVisual": {
+              "VisualId": "KA2307A1D994A1032264903B21260E989",
+              "Title": {
+                "Visibility": "VISIBLE",
+                "FormatText": {
+                  "PlainText": "Total Errores por Canal"
+                }
+              },
+              "ChartConfiguration": {
+                "FieldWells": {
+                  "LineChartAggregatedFieldWells": {
+                    "Category": [
+                      {
+                        "DateDimensionField": {
+                          "FieldId": "dim_18a7da0d",
+                          "Column": {
+                            "DataSetIdentifier": "ds_be36fe8b6e45ff54c6907e8099e259ca",
+                            "ColumnName": "gf_cutoff_date"
+                          },
+                          "DateGranularity": "DAY"
+                        }
+                      }
+                    ],
+                    "Values": [
+                      {
+                        "NumericalMeasureField": {
+                          "FieldId": "meas_603c7db6",
+                          "Column": {
+                            "DataSetIdentifier": "ds_be36fe8b6e45ff54c6907e8099e259ca",
+                            "ColumnName": "count"
+                          },
+                          "AggregationFunction": {
+                            "SimpleNumericalAggregation": "SUM"
+                          }
+                        }
+                      }
+                    ],
+                    "Colors": [
+                      {
+                        "CategoricalDimensionField": {
+                          "FieldId": "dim_b60dde47",
+                          "Column": {
+                            "DataSetIdentifier": "ds_be36fe8b6e45ff54c6907e8099e259ca",
+                            "ColumnName": "user_local_id_format_type"
+                          }
+                        }
+                      }
+                    ]
+                  }
+                }
+              }
+            }
+          },
+          {
+            "LineChartVisual": {
+              "VisualId": "K894FDBDC4E4228A7BE8DB2873B6E1B3A",
+              "Title": {
+                "Visibility": "VISIBLE",
+                "FormatText": {
+                  "PlainText": "Total Errores por Tipo Modificación Registro y Canal"
+                }
+              },
+              "ChartConfiguration": {
+                "FieldWells": {
+                  "LineChartAggregatedFieldWells": {
+                    "Category": [
+                      {
+                        "DateDimensionField": {
+                          "FieldId": "dim_826d26c2",
+                          "Column": {
+                            "DataSetIdentifier": "ds_be36fe8b6e45ff54c6907e8099e259ca",
+                            "ColumnName": "gf_cutoff_date"
+                          },
+                          "DateGranularity": "DAY"
+                        }
+                      }
+                    ],
+                    "Values": [
+                      {
+                        "NumericalMeasureField": {
+                          "FieldId": "meas_74b00a71",
+                          "Column": {
+                            "DataSetIdentifier": "ds_be36fe8b6e45ff54c6907e8099e259ca",
+                            "ColumnName": "count"
+                          },
+                          "AggregationFunction": {
+                            "SimpleNumericalAggregation": "SUM"
+                          }
+                        }
+                      }
+                    ],
+                    "Colors": [
+                      {
+                        "CategoricalDimensionField": {
+                          "FieldId": "dim_27f8a584",
+                          "Column": {
+                            "DataSetIdentifier": "ds_be36fe8b6e45ff54c6907e8099e259ca",
+                            "ColumnName": "record_update_type"
+                          }
+                        }
+                      }
+                    ]
+                  }
+                }
+              }
+            }
+          },
+          {
+            "InsightVisual": {
+              "VisualId": "IGKCF0FCE014A4A6B32B664E0BC924EFA5F",
+              "DataSetIdentifier": "ds_be36fe8b6e45ff54c6907e8099e259ca",
+              "Title": {
+                "Visibility": "HIDDEN"
+              },
+              "Subtitle": {
+                "Visibility": "VISIBLE",
+                "FormatText": {
+                  "PlainText": "Errores"
+                }
+              }
+            }
+          },
+          {
+            "EmptyVisual": {
+              "VisualId": "K55_2fb2",
+              "DataSetIdentifier": "ds_be36fe8b6e45ff54c6907e8099e259ca"
+            }
+          }
+        ],
+        "FilterControls": [
+          {
+            "RelativeDateTime": {
+              "FilterControlId": "ctrl_W713D4DC846E346C2B91C2355CBB1EB40_bc1e",
+              "Title": "Gf Cutoff Date",
+              "SourceFilterId": "f_W713D4DC846E346C2B91C2355CBB1EB40_bc1e",
+              "DisplayOptions": {
+                "TitleOptions": {
+                  "Visibility": "VISIBLE"
+                }
+              }
+            }
+          },
+          {
+            "RelativeDateTime": {
+              "FilterControlId": "ctrl_IGK7B0E5360E9415F207FDDD0A71C59A95A",
+              "Title": "Fecha Conteo",
+              "SourceFilterId": "f_IGK7B0E5360E9415F207FDDD0A71C59A95A",
+              "DisplayOptions": {
+                "TitleOptions": {
+                  "Visibility": "VISIBLE"
+                }
+              }
+            }
+          },
+          {
+            "Dropdown": {
+              "FilterControlId": "ctrl_IGK0A498FE2204CA9279696B48FDE7A0835",
+              "Title": "Canal",
+              "SourceFilterId": "f_IGK0A498FE2204CA9279696B48FDE7A0835",
+              "DisplayOptions": {
+                "SelectAllOptions": {
+                  "Visibility": "VISIBLE"
+                },
+                "TitleOptions": {
+                  "Visibility": "VISIBLE"
+                }
+              }
+            }
+          },
+          {
+            "Dropdown": {
+              "FilterControlId": "ctrl_IGKE459832BCA4AFD7E3531B29598B1FF20",
+              "Title": "Estado Usuario",
+              "SourceFilterId": "f_IGKE459832BCA4AFD7E3531B29598B1FF20",
+              "DisplayOptions": {
+                "SelectAllOptions": {
+                  "Visibility": "VISIBLE"
+                },
+                "TitleOptions": {
+                  "Visibility": "VISIBLE"
+                }
+              }
+            }
+          },
+          {
+            "Dropdown": {
+              "FilterControlId": "ctrl_W09F875AD4C9D40FD94EB04F1D7B1C93E",
+              "Title": "Objeto",
+              "SourceFilterId": "f_W09F875AD4C9D40FD94EB04F1D7B1C93E",
+              "DisplayOptions": {
+                "SelectAllOptions": {
+                  "Visibility": "VISIBLE"
+                },
+                "TitleOptions": {
+                  "Visibility": "VISIBLE"
+                }
+              }
+            }
+          },
+          {
+            "Dropdown": {
+              "FilterControlId": "ctrl_W75FE8467584245119350A13403203AE9",
+              "Title": "Tipo Modificación Registro",
+              "SourceFilterId": "f_W75FE8467584245119350A13403203AE9",
+              "DisplayOptions": {
+                "SelectAllOptions": {
+                  "Visibility": "VISIBLE"
+                },
+                "TitleOptions": {
+                  "Visibility": "VISIBLE"
+                }
+              }
+            }
+          }
+        ],
+        "Layouts": [
+          {
+            "Configuration": {
+              "FreeFormLayout": {
+                "Elements": [
+                  {
+                    "ElementId": "logo_bbva_026a75",
+                    "ElementType": "VISUAL",
+                    "XAxisLocation": "0px",
+                    "YAxisLocation": "0px",
+                    "Width": "96px",
+                    "Height": "64px"
+                  },
+                  {
+                    "ElementId": "KA2307A1D994A1032264903B21260E989",
+                    "ElementType": "VISUAL",
+                    "XAxisLocation": "1px",
+                    "YAxisLocation": "189px",
+                    "Width": "702px",
+                    "Height": "593px"
+                  },
+                  {
+                    "ElementId": "K894FDBDC4E4228A7BE8DB2873B6E1B3A",
+                    "ElementType": "VISUAL",
+                    "XAxisLocation": "719px",
+                    "YAxisLocation": "189px",
+                    "Width": "689px",
+                    "Height": "593px"
+                  },
+                  {
+                    "ElementId": "ctrl_W713D4DC846E346C2B91C2355CBB1EB40_bc1e",
+                    "ElementType": "FILTER_CONTROL",
+                    "XAxisLocation": "110px",
+                    "YAxisLocation": "65px",
+                    "Width": "166px",
+                    "Height": "235px"
+                  },
+                  {
+                    "ElementId": "ctrl_IGK7B0E5360E9415F207FDDD0A71C59A95A",
+                    "ElementType": "FILTER_CONTROL",
+                    "XAxisLocation": "737px",
+                    "YAxisLocation": "90px",
+                    "Width": "174px",
+                    "Height": "80px"
+                  },
+                  {
+                    "ElementId": "IGKCF0FCE014A4A6B32B664E0BC924EFA5F",
+                    "ElementType": "VISUAL",
+                    "XAxisLocation": "131px",
+                    "YAxisLocation": "0px",
+                    "Width": "1252px",
+                    "Height": "80px"
+                  },
+                  {
+                    "ElementId": "ctrl_IGK0A498FE2204CA9279696B48FDE7A0835",
+                    "ElementType": "FILTER_CONTROL",
+                    "XAxisLocation": "553px",
+                    "YAxisLocation": "90px",
+                    "Width": "175px",
+                    "Height": "80px"
+                  },
+                  {
+                    "ElementId": "ctrl_IGKE459832BCA4AFD7E3531B29598B1FF20",
+                    "ElementType": "FILTER_CONTROL",
+                    "XAxisLocation": "369px",
+                    "YAxisLocation": "90px",
+                    "Width": "175px",
+                    "Height": "80px"
+                  },
+                  {
+                    "ElementId": "ctrl_W09F875AD4C9D40FD94EB04F1D7B1C93E",
+                    "ElementType": "FILTER_CONTROL",
+                    "XAxisLocation": "1px",
+                    "YAxisLocation": "90px",
+                    "Width": "175px",
+                    "Height": "80px"
+                  },
+                  {
+                    "ElementId": "ctrl_W75FE8467584245119350A13403203AE9",
+                    "ElementType": "FILTER_CONTROL",
+                    "XAxisLocation": "184px",
+                    "YAxisLocation": "90px",
+                    "Width": "175px",
+                    "Height": "80px"
+                  },
+                  {
+                    "ElementId": "K55_2fb2",
+                    "ElementType": "VISUAL",
+                    "XAxisLocation": "648px",
+                    "YAxisLocation": "65px",
+                    "Width": "157px",
+                    "Height": "80px"
+                  }
+                ]
+              }
+            }
+          }
+        ],
+        "ContentType": "INTERACTIVE"
+      },
+      {
+        "SheetId": "sheet-w04d22be5bf154f10925ea7351dc18302-detalle",
+        "Name": "Objetos Basicos - Detalle",
+        "Visuals": [
+          {
+            "CustomContentVisual": {
+              "VisualId": "logo_bbva_0ba0d6",
+              "DataSetIdentifier": "ds_be36fe8b6e45ff54c6907e8099e259ca",
+              "Title": {
+                "Visibility": "HIDDEN"
+              },
+              "ChartConfiguration": {
+                "ContentUrl": "https://cdn.worldvectorlogo.com/logos/bbva-2.svg",
+                "ContentType": "IMAGE"
+              }
+            }
+          },
+          {
+            "TableVisual": {
+              "VisualId": "KDA76241397466A79C0A12FAF40494DD7",
+              "Title": {
+                "Visibility": "VISIBLE",
+                "FormatText": {
+                  "PlainText": "Errores Canal Perfil Usuario Cliente"
+                }
+              },
+              "ChartConfiguration": {
+                "FieldWells": {
+                  "TableAggregatedFieldWells": {
+                    "GroupBy": [
+                      {
+                        "CategoricalDimensionField": {
+                          "FieldId": "dim_74904b87",
+                          "Column": {
+                            "DataSetIdentifier": "ds_be36fe8b6e45ff54c6907e8099e259ca",
+                            "ColumnName": "record_update_type"
+                          }
+                        }
+                      },
+                      {
+                        "CategoricalDimensionField": {
+                          "FieldId": "dim_f11fea76",
+                          "Column": {
+                            "DataSetIdentifier": "ds_be36fe8b6e45ff54c6907e8099e259ca",
+                            "ColumnName": "estado_usuario"
+                          }
+                        }
+                      },
+                      {
+                        "CategoricalDimensionField": {
+                          "FieldId": "dim_4a08b67d",
+                          "Column": {
+                            "DataSetIdentifier": "ds_be36fe8b6e45ff54c6907e8099e259ca",
+                            "ColumnName": "user_local_id_format_type"
+                          }
+                        }
+                      },
+                      {
+                        "DateDimensionField": {
+                          "FieldId": "dim_b231cbcc",
+                          "Column": {
+                            "DataSetIdentifier": "ds_be36fe8b6e45ff54c6907e8099e259ca",
+                            "ColumnName": "gf_cutoff_date"
+                          },
+                          "DateGranularity": "DAY"
+                        }
+                      }
+                    ],
+                    "Values": [
+                      {
+                        "NumericalMeasureField": {
+                          "FieldId": "meas_f40a2740",
+                          "Column": {
+                            "DataSetIdentifier": "ds_be36fe8b6e45ff54c6907e8099e259ca",
+                            "ColumnName": "count"
+                          },
+                          "AggregationFunction": {
+                            "SimpleNumericalAggregation": "SUM"
+                          }
+                        }
+                      }
+                    ]
+                  }
+                },
+                "TableOptions": {
+                  "RowAlternateColorOptions": {
+                    "Status": "DISABLED"
+                  }
+                }
+              }
+            }
+          },
+          {
+            "TableVisual": {
+              "VisualId": "K1EA4A51D1E4B67363D51EDAE3BC3ADFD",
+              "Title": {
+                "Visibility": "VISIBLE",
+                "FormatText": {
+                  "PlainText": "Errores de Usuario"
+                }
+              },
+              "ChartConfiguration": {
+                "FieldWells": {
+                  "TableAggregatedFieldWells": {
+                    "GroupBy": [
+                      {
+                        "CategoricalDimensionField": {
+                          "FieldId": "dim_b0bb8f41",
+                          "Column": {
+                            "DataSetIdentifier": "ds_be36fe8b6e45ff54c6907e8099e259ca",
+                            "ColumnName": "record_update_type"
+                          }
+                        }
+                      },
+                      {
+                        "CategoricalDimensionField": {
+                          "FieldId": "dim_a0d063b9",
+                          "Column": {
+                            "DataSetIdentifier": "ds_be36fe8b6e45ff54c6907e8099e259ca",
+                            "ColumnName": "estado_usuario"
+                          }
+                        }
+                      },
+                      {
+                        "CategoricalDimensionField": {
+                          "FieldId": "dim_5e4f4c41",
+                          "Column": {
+                            "DataSetIdentifier": "ds_be36fe8b6e45ff54c6907e8099e259ca",
+                            "ColumnName": "user_local_id_format_type"
+                          }
+                        }
+                      },
+                      {
+                        "DateDimensionField": {
+                          "FieldId": "dim_b7f70006",
+                          "Column": {
+                            "DataSetIdentifier": "ds_be36fe8b6e45ff54c6907e8099e259ca",
+                            "ColumnName": "gf_cutoff_date"
+                          },
+                          "DateGranularity": "DAY"
+                        }
+                      }
+                    ],
+                    "Values": [
+                      {
+                        "NumericalMeasureField": {
+                          "FieldId": "meas_db511b97",
+                          "Column": {
+                            "DataSetIdentifier": "ds_be36fe8b6e45ff54c6907e8099e259ca",
+                            "ColumnName": "count"
+                          },
+                          "AggregationFunction": {
+                            "SimpleNumericalAggregation": "SUM"
+                          }
+                        }
+                      }
+                    ]
+                  }
+                },
+                "TableOptions": {
+                  "RowAlternateColorOptions": {
+                    "Status": "DISABLED"
+                  }
+                }
+              }
+            }
+          },
+          {
+            "TableVisual": {
+              "VisualId": "K025332661743337D297E3A9CCB1DCB3A",
+              "Title": {
+                "Visibility": "VISIBLE",
+                "FormatText": {
+                  "PlainText": "Errores Coexistencia (Relación Usuario Host y Alpha)"
+                }
+              },
+              "ChartConfiguration": {
+                "FieldWells": {
+                  "TableAggregatedFieldWells": {
+                    "GroupBy": [
+                      {
+                        "CategoricalDimensionField": {
+                          "FieldId": "dim_c34459d4",
+                          "Column": {
+                            "DataSetIdentifier": "ds_be36fe8b6e45ff54c6907e8099e259ca",
+                            "ColumnName": "record_update_type"
+                          }
+                        }
+                      },
+                      {
+                        "CategoricalDimensionField": {
+                          "FieldId": "dim_96be55ca",
+                          "Column": {
+                            "DataSetIdentifier": "ds_be36fe8b6e45ff54c6907e8099e259ca",
+                            "ColumnName": "estado_usuario"
+                          }
+                        }
+                      },
+                      {
+                        "CategoricalDimensionField": {
+                          "FieldId": "dim_54b4e3fb",
+                          "Column": {
+                            "DataSetIdentifier": "ds_be36fe8b6e45ff54c6907e8099e259ca",
+                            "ColumnName": "user_local_id_format_type"
+                          }
+                        }
+                      },
+                      {
+                        "DateDimensionField": {
+                          "FieldId": "dim_9a9f2f13",
+                          "Column": {
+                            "DataSetIdentifier": "ds_be36fe8b6e45ff54c6907e8099e259ca",
+                            "ColumnName": "gf_cutoff_date"
+                          },
+                          "DateGranularity": "DAY"
+                        }
+                      }
+                    ],
+                    "Values": [
+                      {
+                        "NumericalMeasureField": {
+                          "FieldId": "meas_ab87df4f",
+                          "Column": {
+                            "DataSetIdentifier": "ds_be36fe8b6e45ff54c6907e8099e259ca",
+                            "ColumnName": "count"
+                          },
+                          "AggregationFunction": {
+                            "SimpleNumericalAggregation": "SUM"
+                          }
+                        }
+                      }
+                    ]
+                  }
+                },
+                "TableOptions": {
+                  "RowAlternateColorOptions": {
+                    "Status": "DISABLED"
+                  }
+                }
+              }
+            }
+          },
+          {
+            "TableVisual": {
+              "VisualId": "K5997055366427CE07AEE50A2E5729DE6",
+              "Title": {
+                "Visibility": "VISIBLE",
+                "FormatText": {
+                  "PlainText": "Errores Perfil Usuario Cliente"
+                }
+              },
+              "ChartConfiguration": {
+                "FieldWells": {
+                  "TableAggregatedFieldWells": {
+                    "GroupBy": [
+                      {
+                        "CategoricalDimensionField": {
+                          "FieldId": "dim_1ec67b1d",
+                          "Column": {
+                            "DataSetIdentifier": "ds_be36fe8b6e45ff54c6907e8099e259ca",
+                            "ColumnName": "record_update_type"
+                          }
+                        }
+                      },
+                      {
+                        "CategoricalDimensionField": {
+                          "FieldId": "dim_39b1ea3a",
+                          "Column": {
+                            "DataSetIdentifier": "ds_be36fe8b6e45ff54c6907e8099e259ca",
+                            "ColumnName": "estado_usuario"
+                          }
+                        }
+                      },
+                      {
+                        "CategoricalDimensionField": {
+                          "FieldId": "dim_c3f2d19b",
+                          "Column": {
+                            "DataSetIdentifier": "ds_be36fe8b6e45ff54c6907e8099e259ca",
+                            "ColumnName": "user_local_id_format_type"
+                          }
+                        }
+                      },
+                      {
+                        "DateDimensionField": {
+                          "FieldId": "dim_d091c630",
+                          "Column": {
+                            "DataSetIdentifier": "ds_be36fe8b6e45ff54c6907e8099e259ca",
+                            "ColumnName": "gf_cutoff_date"
+                          },
+                          "DateGranularity": "DAY"
+                        }
+                      }
+                    ],
+                    "Values": [
+                      {
+                        "NumericalMeasureField": {
+                          "FieldId": "meas_58b68fd4",
+                          "Column": {
+                            "DataSetIdentifier": "ds_be36fe8b6e45ff54c6907e8099e259ca",
+                            "ColumnName": "count"
+                          },
+                          "AggregationFunction": {
+                            "SimpleNumericalAggregation": "SUM"
+                          }
+                        }
+                      }
+                    ]
+                  }
+                },
+                "TableOptions": {
+                  "RowAlternateColorOptions": {
+                    "Status": "DISABLED"
+                  }
+                }
+              }
+            }
+          },
+          {
+            "TableVisual": {
+              "VisualId": "W231EF01045014AA0B282D2C3E38D4CE6",
+              "Title": {
+                "Visibility": "VISIBLE",
+                "FormatText": {
+                  "PlainText": "Errores Atributos de Autenticación del Perfil de Usuario"
+                }
+              },
+              "ChartConfiguration": {
+                "FieldWells": {
+                  "TableAggregatedFieldWells": {
+                    "GroupBy": [
+                      {
+                        "CategoricalDimensionField": {
+                          "FieldId": "dim_99198eab",
+                          "Column": {
+                            "DataSetIdentifier": "ds_be36fe8b6e45ff54c6907e8099e259ca",
+                            "ColumnName": "record_update_type"
+                          }
+                        }
+                      },
+                      {
+                        "CategoricalDimensionField": {
+                          "FieldId": "dim_7210cca1",
+                          "Column": {
+                            "DataSetIdentifier": "ds_be36fe8b6e45ff54c6907e8099e259ca",
+                            "ColumnName": "estado_usuario"
+                          }
+                        }
+                      },
+                      {
+                        "CategoricalDimensionField": {
+                          "FieldId": "dim_a500af52",
+                          "Column": {
+                            "DataSetIdentifier": "ds_be36fe8b6e45ff54c6907e8099e259ca",
+                            "ColumnName": "user_local_id_format_type"
+                          }
+                        }
+                      },
+                      {
+                        "DateDimensionField": {
+                          "FieldId": "dim_e5714742",
+                          "Column": {
+                            "DataSetIdentifier": "ds_be36fe8b6e45ff54c6907e8099e259ca",
+                            "ColumnName": "gf_cutoff_date"
+                          },
+                          "DateGranularity": "DAY"
+                        }
+                      }
+                    ],
+                    "Values": [
+                      {
+                        "NumericalMeasureField": {
+                          "FieldId": "meas_9b518119",
+                          "Column": {
+                            "DataSetIdentifier": "ds_be36fe8b6e45ff54c6907e8099e259ca",
+                            "ColumnName": "count"
+                          },
+                          "AggregationFunction": {
+                            "SimpleNumericalAggregation": "SUM"
+                          }
+                        }
+                      }
+                    ]
+                  }
+                },
+                "TableOptions": {
+                  "RowAlternateColorOptions": {
+                    "Status": "DISABLED"
+                  }
+                }
+              }
+            }
+          },
+          {
+            "InsightVisual": {
+              "VisualId": "IGK96B1403442454FD03EC936AB0EACFCA7",
+              "DataSetIdentifier": "ds_be36fe8b6e45ff54c6907e8099e259ca",
+              "Title": {
+                "Visibility": "HIDDEN"
+              },
+              "Subtitle": {
+                "Visibility": "VISIBLE",
+                "FormatText": {
+                  "PlainText": "Errores Alpha Objetos Basicos"
+                }
+              }
+            }
+          },
+          {
+            "EmptyVisual": {
+              "VisualId": "IGK7CC363EE5D4A9EF4ED5110B42895DC3B",
+              "DataSetIdentifier": "ds_be36fe8b6e45ff54c6907e8099e259ca"
+            }
+          }
+        ],
+        "FilterControls": [
+          {
+            "Dropdown": {
+              "FilterControlId": "ctrl_W01F4AD577BAC42B1A3433EF258539EEC",
+              "Title": "Gf Cutoff Date (Día de la semana)",
+              "SourceFilterId": "f_W01F4AD577BAC42B1A3433EF258539EEC",
+              "DisplayOptions": {
+                "SelectAllOptions": {
+                  "Visibility": "VISIBLE"
+                },
+                "TitleOptions": {
+                  "Visibility": "VISIBLE"
+                }
+              }
+            }
+          },
+          {
+            "Dropdown": {
+              "FilterControlId": "ctrl_IGKEB7E002B474D0C2C536E56B3B7310D19",
+              "Title": "Tipo Modificación Registro",
+              "SourceFilterId": "f_IGKEB7E002B474D0C2C536E56B3B7310D19",
+              "DisplayOptions": {
+                "SelectAllOptions": {
+                  "Visibility": "VISIBLE"
+                },
+                "TitleOptions": {
+                  "Visibility": "VISIBLE"
+                }
+              }
+            }
+          },
+          {
+            "Dropdown": {
+              "FilterControlId": "ctrl_IGK40E831321B4CA00E3CABD29AD93C346A",
+              "Title": "Canal",
+              "SourceFilterId": "f_IGK40E831321B4CA00E3CABD29AD93C346A",
+              "DisplayOptions": {
+                "SelectAllOptions": {
+                  "Visibility": "VISIBLE"
+                },
+                "TitleOptions": {
+                  "Visibility": "VISIBLE"
+                }
+              }
+            }
+          },
+          {
+            "RelativeDateTime": {
+              "FilterControlId": "ctrl_W2DF78EF9F4D7417397AEA6144EA72B69",
+              "Title": "Fecha Conteo",
+              "SourceFilterId": "f_W2DF78EF9F4D7417397AEA6144EA72B69",
+              "DisplayOptions": {
+                "TitleOptions": {
+                  "Visibility": "VISIBLE"
+                }
+              }
+            }
+          },
+          {
+            "Dropdown": {
+              "FilterControlId": "ctrl_WBAAAF8C1D3514ECD8EB38DC95665AEF6",
+              "Title": "Estado Usuario",
+              "SourceFilterId": "f_WBAAAF8C1D3514ECD8EB38DC95665AEF6",
+              "DisplayOptions": {
+                "SelectAllOptions": {
+                  "Visibility": "VISIBLE"
+                },
+                "TitleOptions": {
+                  "Visibility": "VISIBLE"
+                }
+              }
+            }
+          }
+        ],
+        "Layouts": [
+          {
+            "Configuration": {
+              "FreeFormLayout": {
+                "Elements": [
+                  {
+                    "ElementId": "logo_bbva_0ba0d6",
+                    "ElementType": "VISUAL",
+                    "XAxisLocation": "0px",
+                    "YAxisLocation": "0px",
+                    "Width": "96px",
+                    "Height": "64px"
+                  },
+                  {
+                    "ElementId": "KDA76241397466A79C0A12FAF40494DD7",
+                    "ElementType": "VISUAL",
+                    "XAxisLocation": "1px",
+                    "YAxisLocation": "643px",
+                    "Width": "1410px",
+                    "Height": "120px"
+                  },
+                  {
+                    "ElementId": "K1EA4A51D1E4B67363D51EDAE3BC3ADFD",
+                    "ElementType": "VISUAL",
+                    "XAxisLocation": "0px",
+                    "YAxisLocation": "150px",
+                    "Width": "1410px",
+                    "Height": "205px"
+                  },
+                  {
+                    "ElementId": "K025332661743337D297E3A9CCB1DCB3A",
+                    "ElementType": "VISUAL",
+                    "XAxisLocation": "0px",
+                    "YAxisLocation": "271px",
+                    "Width": "1411px",
+                    "Height": "161px"
+                  },
+                  {
+                    "ElementId": "K5997055366427CE07AEE50A2E5729DE6",
+                    "ElementType": "VISUAL",
+                    "XAxisLocation": "1px",
+                    "YAxisLocation": "442px",
+                    "Width": "1410px",
+                    "Height": "188px"
+                  },
+                  {
+                    "ElementId": "W231EF01045014AA0B282D2C3E38D4CE6",
+                    "ElementType": "VISUAL",
+                    "XAxisLocation": "0px",
+                    "YAxisLocation": "777px",
+                    "Width": "1411px",
+                    "Height": "114px"
+                  },
+                  {
+                    "ElementId": "ctrl_W01F4AD577BAC42B1A3433EF258539EEC",
+                    "ElementType": "FILTER_CONTROL",
+                    "XAxisLocation": "110px",
+                    "YAxisLocation": "65px",
+                    "Width": "166px",
+                    "Height": "235px"
+                  },
+                  {
+                    "ElementId": "IGK96B1403442454FD03EC936AB0EACFCA7",
+                    "ElementType": "VISUAL",
+                    "XAxisLocation": "135px",
+                    "YAxisLocation": "0px",
+                    "Width": "1235px",
+                    "Height": "300px"
+                  },
+                  {
+                    "ElementId": "ctrl_IGKEB7E002B474D0C2C536E56B3B7310D19",
+                    "ElementType": "FILTER_CONTROL",
+                    "XAxisLocation": "1px",
+                    "YAxisLocation": "65px",
+                    "Width": "173px",
+                    "Height": "80px"
+                  },
+                  {
+                    "ElementId": "ctrl_IGK40E831321B4CA00E3CABD29AD93C346A",
+                    "ElementType": "FILTER_CONTROL",
+                    "XAxisLocation": "369px",
+                    "YAxisLocation": "65px",
+                    "Width": "173px",
+                    "Height": "80px"
+                  },
+                  {
+                    "ElementId": "ctrl_W2DF78EF9F4D7417397AEA6144EA72B69",
+                    "ElementType": "FILTER_CONTROL",
+                    "XAxisLocation": "551px",
+                    "YAxisLocation": "65px",
+                    "Width": "174px",
+                    "Height": "80px"
+                  },
+                  {
+                    "ElementId": "ctrl_WBAAAF8C1D3514ECD8EB38DC95665AEF6",
+                    "ElementType": "FILTER_CONTROL",
+                    "XAxisLocation": "185px",
+                    "YAxisLocation": "65px",
+                    "Width": "174px",
+                    "Height": "80px"
+                  },
+                  {
+                    "ElementId": "IGK7CC363EE5D4A9EF4ED5110B42895DC3B",
+                    "ElementType": "VISUAL",
+                    "XAxisLocation": "648px",
+                    "YAxisLocation": "65px",
+                    "Width": "157px",
+                    "Height": "80px"
+                  }
+                ]
+              }
+            }
+          }
+        ],
+        "ContentType": "INTERACTIVE"
+      },
+      {
+        "SheetId": "sheet-w04d22be5bf154f10925ea7351dc18302-estado-usuario",
+        "Name": "Objetos Basicos - Estado Usuario",
+        "Visuals": [
+          {
+            "CustomContentVisual": {
+              "VisualId": "logo_bbva_23793a",
+              "DataSetIdentifier": "ds_be36fe8b6e45ff54c6907e8099e259ca",
+              "Title": {
+                "Visibility": "HIDDEN"
+              },
+              "ChartConfiguration": {
+                "ContentUrl": "https://cdn.worldvectorlogo.com/logos/bbva-2.svg",
+                "ContentType": "IMAGE"
+              }
+            }
+          },
+          {
+            "TableVisual": {
+              "VisualId": "WB5795225D0164F3EB075F212DD9D6246",
+              "Title": {
+                "Visibility": "VISIBLE",
+                "FormatText": {
+                  "PlainText": "Estado Usuario"
+                }
+              },
+              "ChartConfiguration": {
+                "FieldWells": {
+                  "TableAggregatedFieldWells": {
+                    "GroupBy": [
+                      {
+                        "CategoricalDimensionField": {
+                          "FieldId": "dim_8f11597b",
+                          "Column": {
+                            "DataSetIdentifier": "ds_9e0117ac45492c1196f5ebbf4dd45364",
+                            "ColumnName": "user_local_id_format_type"
+                          }
+                        }
+                      },
+                      {
+                        "CategoricalDimensionField": {
+                          "FieldId": "dim_1e9a3220",
+                          "Column": {
+                            "DataSetIdentifier": "ds_9e0117ac45492c1196f5ebbf4dd45364",
+                            "ColumnName": "user_status_type"
+                          }
+                        }
+                      },
+                      {
+                        "DateDimensionField": {
+                          "FieldId": "dim_ae2c9d25",
+                          "Column": {
+                            "DataSetIdentifier": "ds_9e0117ac45492c1196f5ebbf4dd45364",
+                            "ColumnName": "gf_cutoff_date"
+                          },
+                          "DateGranularity": "DAY"
+                        }
+                      }
+                    ],
+                    "Values": [
+                      {
+                        "NumericalMeasureField": {
+                          "FieldId": "meas_fa35ff70",
+                          "Column": {
+                            "DataSetIdentifier": "ds_9e0117ac45492c1196f5ebbf4dd45364",
+                            "ColumnName": "count"
+                          },
+                          "AggregationFunction": {
+                            "SimpleNumericalAggregation": "SUM"
+                          }
+                        }
+                      }
+                    ]
+                  }
+                },
+                "TableOptions": {
+                  "RowAlternateColorOptions": {
+                    "Status": "DISABLED"
+                  }
+                }
+              }
+            }
+          },
+          {
+            "InsightVisual": {
+              "VisualId": "IGK3C033B823348989A242F2B8590CD224A",
+              "DataSetIdentifier": "ds_be36fe8b6e45ff54c6907e8099e259ca",
+              "Title": {
+                "Visibility": "HIDDEN"
+              },
+              "Subtitle": {
+                "Visibility": "VISIBLE",
+                "FormatText": {
+                  "PlainText": "Estado Usuario"
+                }
+              }
+            }
+          },
+          {
+            "EmptyVisual": {
+              "VisualId": "IGK7CC363EE5D4A9EF4ED5110B42895DC3B_bc52",
+              "DataSetIdentifier": "ds_be36fe8b6e45ff54c6907e8099e259ca"
+            }
+          }
+        ],
+        "FilterControls": [
+          {
+            "Dropdown": {
+              "FilterControlId": "ctrl_W01F4AD577BAC42B1A3433EF258539EEC_9857",
+              "Title": "Gf Cutoff Date (Día de la semana)",
+              "SourceFilterId": "f_W01F4AD577BAC42B1A3433EF258539EEC_9857",
+              "DisplayOptions": {
+                "SelectAllOptions": {
+                  "Visibility": "VISIBLE"
+                },
+                "TitleOptions": {
+                  "Visibility": "VISIBLE"
+                }
+              }
+            }
+          },
+          {
+            "Dropdown": {
+              "FilterControlId": "ctrl_W41D2192CD15E4B03960C8E9120DF2703",
+              "Title": "Canal",
+              "SourceFilterId": "f_W41D2192CD15E4B03960C8E9120DF2703",
+              "DisplayOptions": {
+                "SelectAllOptions": {
+                  "Visibility": "VISIBLE"
+                },
+                "TitleOptions": {
+                  "Visibility": "VISIBLE"
+                }
+              }
+            }
+          },
+          {
+            "Dropdown": {
+              "FilterControlId": "ctrl_WDC23BA15A09443508D4361262190C7D0",
+              "Title": "Estado Usuario",
+              "SourceFilterId": "f_WDC23BA15A09443508D4361262190C7D0",
+              "DisplayOptions": {
+                "SelectAllOptions": {
+                  "Visibility": "VISIBLE"
+                },
+                "TitleOptions": {
+                  "Visibility": "VISIBLE"
+                }
+              }
+            }
+          },
+          {
+            "RelativeDateTime": {
+              "FilterControlId": "ctrl_WD3DAD5A2EE1F44FBAC170BC550841D0D",
+              "Title": "Fecha",
+              "SourceFilterId": "f_WD3DAD5A2EE1F44FBAC170BC550841D0D",
+              "DisplayOptions": {
+                "TitleOptions": {
+                  "Visibility": "VISIBLE"
+                }
+              }
+            }
+          }
+        ],
+        "Layouts": [
+          {
+            "Configuration": {
+              "FreeFormLayout": {
+                "Elements": [
+                  {
+                    "ElementId": "logo_bbva_23793a",
+                    "ElementType": "VISUAL",
+                    "XAxisLocation": "0px",
+                    "YAxisLocation": "0px",
+                    "Width": "96px",
+                    "Height": "64px"
+                  },
+                  {
+                    "ElementId": "WB5795225D0164F3EB075F212DD9D6246",
+                    "ElementType": "VISUAL",
+                    "XAxisLocation": "0px",
+                    "YAxisLocation": "165px",
+                    "Width": "1412px",
+                    "Height": "646px"
+                  },
+                  {
+                    "ElementId": "ctrl_W01F4AD577BAC42B1A3433EF258539EEC_9857",
+                    "ElementType": "FILTER_CONTROL",
+                    "XAxisLocation": "110px",
+                    "YAxisLocation": "65px",
+                    "Width": "166px",
+                    "Height": "235px"
+                  },
+                  {
+                    "ElementId": "IGK3C033B823348989A242F2B8590CD224A",
+                    "ElementType": "VISUAL",
+                    "XAxisLocation": "134px",
+                    "YAxisLocation": "0px",
+                    "Width": "1241px",
+                    "Height": "80px"
+                  },
+                  {
+                    "ElementId": "ctrl_W41D2192CD15E4B03960C8E9120DF2703",
+                    "ElementType": "FILTER_CONTROL",
+                    "XAxisLocation": "0px",
+                    "YAxisLocation": "73px",
+                    "Width": "280px",
+                    "Height": "80px"
+                  },
+                  {
+                    "ElementId": "ctrl_WDC23BA15A09443508D4361262190C7D0",
+                    "ElementType": "FILTER_CONTROL",
+                    "XAxisLocation": "292px",
+                    "YAxisLocation": "73px",
+                    "Width": "280px",
+                    "Height": "80px"
+                  },
+                  {
+                    "ElementId": "ctrl_WD3DAD5A2EE1F44FBAC170BC550841D0D",
+                    "ElementType": "FILTER_CONTROL",
+                    "XAxisLocation": "587px",
+                    "YAxisLocation": "73px",
+                    "Width": "280px",
+                    "Height": "80px"
+                  },
+                  {
+                    "ElementId": "IGK7CC363EE5D4A9EF4ED5110B42895DC3B_bc52",
+                    "ElementType": "VISUAL",
+                    "XAxisLocation": "648px",
+                    "YAxisLocation": "65px",
+                    "Width": "157px",
+                    "Height": "80px"
+                  }
+                ]
+              }
+            }
+          }
+        ],
+        "ContentType": "INTERACTIVE"
+      },
+      {
+        "SheetId": "sheet-w04d22be5bf154f10925ea7351dc18302-resumen",
+        "Name": "Objetos Basicos - Resumen",
+        "Visuals": [
+          {
+            "CustomContentVisual": {
+              "VisualId": "logo_bbva_308a23",
+              "DataSetIdentifier": "ds_be36fe8b6e45ff54c6907e8099e259ca",
+              "Title": {
+                "Visibility": "HIDDEN"
+              },
+              "ChartConfiguration": {
+                "ContentUrl": "https://cdn.worldvectorlogo.com/logos/bbva-2.svg",
+                "ContentType": "IMAGE"
+              }
+            }
+          },
+          {
+            "LineChartVisual": {
+              "VisualId": "W41B22FA9802B4FB896A4BC3CF334CE22",
+              "Title": {
+                "Visibility": "VISIBLE",
+                "FormatText": {
+                  "PlainText": "Total Errores por Canal"
+                }
+              },
+              "ChartConfiguration": {
+                "FieldWells": {
+                  "LineChartAggregatedFieldWells": {
+                    "Category": [
+                      {
+                        "DateDimensionField": {
+                          "FieldId": "dim_9adbc904",
+                          "Column": {
+                            "DataSetIdentifier": "ds_be36fe8b6e45ff54c6907e8099e259ca",
+                            "ColumnName": "gf_cutoff_date"
+                          },
+                          "DateGranularity": "DAY"
+                        }
+                      }
+                    ],
+                    "Values": [
+                      {
+                        "NumericalMeasureField": {
+                          "FieldId": "meas_7c200aab",
+                          "Column": {
+                            "DataSetIdentifier": "ds_be36fe8b6e45ff54c6907e8099e259ca",
+                            "ColumnName": "count"
+                          },
+                          "AggregationFunction": {
+                            "SimpleNumericalAggregation": "SUM"
+                          }
+                        }
+                      }
+                    ],
+                    "Colors": [
+                      {
+                        "CategoricalDimensionField": {
+                          "FieldId": "dim_cd351ca8",
+                          "Column": {
+                            "DataSetIdentifier": "ds_be36fe8b6e45ff54c6907e8099e259ca",
+                            "ColumnName": "user_local_id_format_type"
+                          }
+                        }
+                      }
+                    ]
+                  }
+                }
+              }
+            }
+          },
+          {
+            "LineChartVisual": {
+              "VisualId": "W73003654F9034789BEDECEC9B17B48CE",
+              "Title": {
+                "Visibility": "VISIBLE",
+                "FormatText": {
+                  "PlainText": "Total Errores por Tipo Modificación Registro y Canal"
+                }
+              },
+              "ChartConfiguration": {
+                "FieldWells": {
+                  "LineChartAggregatedFieldWells": {
+                    "Category": [
+                      {
+                        "DateDimensionField": {
+                          "FieldId": "dim_1359c67e",
+                          "Column": {
+                            "DataSetIdentifier": "ds_be36fe8b6e45ff54c6907e8099e259ca",
+                            "ColumnName": "gf_cutoff_date"
+                          },
+                          "DateGranularity": "DAY"
+                        }
+                      }
+                    ],
+                    "Values": [
+                      {
+                        "NumericalMeasureField": {
+                          "FieldId": "meas_92abf5f9",
+                          "Column": {
+                            "DataSetIdentifier": "ds_be36fe8b6e45ff54c6907e8099e259ca",
+                            "ColumnName": "count"
+                          },
+                          "AggregationFunction": {
+                            "SimpleNumericalAggregation": "SUM"
+                          }
+                        }
+                      }
+                    ],
+                    "Colors": [
+                      {
+                        "CategoricalDimensionField": {
+                          "FieldId": "dim_d92717eb",
+                          "Column": {
+                            "DataSetIdentifier": "ds_be36fe8b6e45ff54c6907e8099e259ca",
+                            "ColumnName": "record_update_type"
+                          }
+                        }
+                      }
+                    ]
+                  }
+                }
+              }
+            }
+          },
+          {
+            "TableVisual": {
+              "VisualId": "WEABF9E046B9048079D1601716E162FF1",
+              "Title": {
+                "Visibility": "VISIBLE",
+                "FormatText": {
+                  "PlainText": "Canal por Objeto"
+                }
+              },
+              "ChartConfiguration": {
+                "FieldWells": {
+                  "TableAggregatedFieldWells": {
+                    "GroupBy": [
+                      {
+                        "CategoricalDimensionField": {
+                          "FieldId": "dim_4a826845",
+                          "Column": {
+                            "DataSetIdentifier": "ds_be36fe8b6e45ff54c6907e8099e259ca",
+                            "ColumnName": "object_name"
+                          }
+                        }
+                      },
+                      {
+                        "CategoricalDimensionField": {
+                          "FieldId": "dim_52382197",
+                          "Column": {
+                            "DataSetIdentifier": "ds_be36fe8b6e45ff54c6907e8099e259ca",
+                            "ColumnName": "user_local_id_format_type"
+                          }
+                        }
+                      }
+                    ],
+                    "Values": [
+                      {
+                        "NumericalMeasureField": {
+                          "FieldId": "meas_b4fc3f60",
+                          "Column": {
+                            "DataSetIdentifier": "ds_be36fe8b6e45ff54c6907e8099e259ca",
+                            "ColumnName": "count"
+                          },
+                          "AggregationFunction": {
+                            "SimpleNumericalAggregation": "SUM"
+                          }
+                        }
+                      }
+                    ]
+                  }
+                },
+                "TableOptions": {
+                  "RowAlternateColorOptions": {
+                    "Status": "DISABLED"
+                  }
+                }
+              }
+            }
+          },
+          {
+            "PieChartVisual": {
+              "VisualId": "W7AEBA092B9F3463BBF8B38546A51BF6B",
+              "Title": {
+                "Visibility": "VISIBLE",
+                "FormatText": {
+                  "PlainText": "Tipo Modificación Registro por Canal"
+                }
+              },
+              "ChartConfiguration": {
+                "FieldWells": {
+                  "PieChartAggregatedFieldWells": {
+                    "Category": [
+                      {
+                        "CategoricalDimensionField": {
+                          "FieldId": "dim_5c7ceef5",
+                          "Column": {
+                            "DataSetIdentifier": "ds_be36fe8b6e45ff54c6907e8099e259ca",
+                            "ColumnName": "record_update_type"
+                          }
+                        }
+                      }
+                    ],
+                    "Values": [
+                      {
+                        "NumericalMeasureField": {
+                          "FieldId": "meas_9e12c757",
+                          "Column": {
+                            "DataSetIdentifier": "ds_be36fe8b6e45ff54c6907e8099e259ca",
+                            "ColumnName": "count"
+                          },
+                          "AggregationFunction": {
+                            "SimpleNumericalAggregation": "SUM"
+                          }
+                        }
+                      }
+                    ]
+                  }
+                }
+              }
+            }
+          },
+          {
+            "TableVisual": {
+              "VisualId": "WB396B85D9C1E4C43A412CD06B857D5AB",
+              "Title": {
+                "Visibility": "VISIBLE",
+                "FormatText": {
+                  "PlainText": "Tipo Modificación Registro por Canal"
+                }
+              },
+              "ChartConfiguration": {
+                "FieldWells": {
+                  "TableAggregatedFieldWells": {
+                    "GroupBy": [
+                      {
+                        "CategoricalDimensionField": {
+                          "FieldId": "dim_fcb53249",
+                          "Column": {
+                            "DataSetIdentifier": "ds_be36fe8b6e45ff54c6907e8099e259ca",
+                            "ColumnName": "record_update_type"
+                          }
+                        }
+                      },
+                      {
+                        "CategoricalDimensionField": {
+                          "FieldId": "dim_f7ffcb61",
+                          "Column": {
+                            "DataSetIdentifier": "ds_be36fe8b6e45ff54c6907e8099e259ca",
+                            "ColumnName": "user_local_id_format_type"
+                          }
+                        }
+                      }
+                    ],
+                    "Values": [
+                      {
+                        "NumericalMeasureField": {
+                          "FieldId": "meas_5c5c1b7c",
+                          "Column": {
+                            "DataSetIdentifier": "ds_be36fe8b6e45ff54c6907e8099e259ca",
+                            "ColumnName": "count"
+                          },
+                          "AggregationFunction": {
+                            "SimpleNumericalAggregation": "SUM"
+                          }
+                        }
+                      }
+                    ]
+                  }
+                },
+                "TableOptions": {
+                  "RowAlternateColorOptions": {
+                    "Status": "DISABLED"
+                  }
+                }
+              }
+            }
+          },
+          {
+            "InsightVisual": {
+              "VisualId": "IGK794119BA954D2347DD235CB3F1EDFC02",
+              "DataSetIdentifier": "ds_be36fe8b6e45ff54c6907e8099e259ca",
+              "Title": {
+                "Visibility": "HIDDEN"
+              },
+              "Subtitle": {
+                "Visibility": "VISIBLE",
+                "FormatText": {
+                  "PlainText": "Resumen Errores Objetos Basicos"
+                }
+              }
+            }
+          },
+          {
+            "EmptyVisual": {
+              "VisualId": "IGK7CC363EE5D4A9EF4ED5110B42895DC3B_2062",
+              "DataSetIdentifier": "ds_be36fe8b6e45ff54c6907e8099e259ca"
+            }
+          }
+        ],
+        "FilterControls": [
+          {
+            "Dropdown": {
+              "FilterControlId": "ctrl_W01F4AD577BAC42B1A3433EF258539EEC_1240",
+              "Title": "Gf Cutoff Date (Día de la semana)",
+              "SourceFilterId": "f_W01F4AD577BAC42B1A3433EF258539EEC_1240",
+              "DisplayOptions": {
+                "SelectAllOptions": {
+                  "Visibility": "VISIBLE"
+                },
+                "TitleOptions": {
+                  "Visibility": "VISIBLE"
+                }
+              }
+            }
+          },
+          {
+            "RelativeDateTime": {
+              "FilterControlId": "ctrl_IGK071CABBD8C4F7966B5AA89937FE7AC9C",
+              "Title": "Fecha Conteo",
+              "SourceFilterId": "f_IGK071CABBD8C4F7966B5AA89937FE7AC9C",
+              "DisplayOptions": {
+                "TitleOptions": {
+                  "Visibility": "VISIBLE"
+                }
+              }
+            }
+          },
+          {
+            "Dropdown": {
+              "FilterControlId": "ctrl_W76043EF89906477896F12952678B6D72",
+              "Title": "Canal",
+              "SourceFilterId": "f_W76043EF89906477896F12952678B6D72",
+              "DisplayOptions": {
+                "SelectAllOptions": {
+                  "Visibility": "VISIBLE"
+                },
+                "TitleOptions": {
+                  "Visibility": "VISIBLE"
+                }
+              }
+            }
+          },
+          {
+            "Dropdown": {
+              "FilterControlId": "ctrl_W6735D2B30091401A9904576844509662",
+              "Title": "Estado Usuario",
+              "SourceFilterId": "f_W6735D2B30091401A9904576844509662",
+              "DisplayOptions": {
+                "SelectAllOptions": {
+                  "Visibility": "VISIBLE"
+                },
+                "TitleOptions": {
+                  "Visibility": "VISIBLE"
+                }
+              }
+            }
+          }
+        ],
+        "Layouts": [
+          {
+            "Configuration": {
+              "FreeFormLayout": {
+                "Elements": [
+                  {
+                    "ElementId": "logo_bbva_308a23",
+                    "ElementType": "VISUAL",
+                    "XAxisLocation": "0px",
+                    "YAxisLocation": "0px",
+                    "Width": "96px",
+                    "Height": "64px"
+                  },
+                  {
+                    "ElementId": "W41B22FA9802B4FB896A4BC3CF334CE22",
+                    "ElementType": "VISUAL",
+                    "XAxisLocation": "1px",
+                    "YAxisLocation": "401px",
+                    "Width": "702px",
+                    "Height": "493px"
+                  },
+                  {
+                    "ElementId": "W73003654F9034789BEDECEC9B17B48CE",
+                    "ElementType": "VISUAL",
+                    "XAxisLocation": "719px",
+                    "YAxisLocation": "403px",
+                    "Width": "689px",
+                    "Height": "481px"
+                  },
+                  {
+                    "ElementId": "WEABF9E046B9048079D1601716E162FF1",
+                    "ElementType": "VISUAL",
+                    "XAxisLocation": "875px",
+                    "YAxisLocation": "150px",
+                    "Width": "533px",
+                    "Height": "234px"
+                  },
+                  {
+                    "ElementId": "W7AEBA092B9F3463BBF8B38546A51BF6B",
+                    "ElementType": "VISUAL",
+                    "XAxisLocation": "1px",
+                    "YAxisLocation": "150px",
+                    "Width": "423px",
+                    "Height": "234px"
+                  },
+                  {
+                    "ElementId": "WB396B85D9C1E4C43A412CD06B857D5AB",
+                    "ElementType": "VISUAL",
+                    "XAxisLocation": "437px",
+                    "YAxisLocation": "150px",
+                    "Width": "427px",
+                    "Height": "234px"
+                  },
+                  {
+                    "ElementId": "ctrl_W01F4AD577BAC42B1A3433EF258539EEC_1240",
+                    "ElementType": "FILTER_CONTROL",
+                    "XAxisLocation": "110px",
+                    "YAxisLocation": "65px",
+                    "Width": "166px",
+                    "Height": "235px"
+                  },
+                  {
+                    "ElementId": "ctrl_IGK071CABBD8C4F7966B5AA89937FE7AC9C",
+                    "ElementType": "FILTER_CONTROL",
+                    "XAxisLocation": "383px",
+                    "YAxisLocation": "67px",
+                    "Width": "175px",
+                    "Height": "80px"
+                  },
+                  {
+                    "ElementId": "IGK794119BA954D2347DD235CB3F1EDFC02",
+                    "ElementType": "VISUAL",
+                    "XAxisLocation": "131px",
+                    "YAxisLocation": "0px",
+                    "Width": "1252px",
+                    "Height": "80px"
+                  },
+                  {
+                    "ElementId": "ctrl_W76043EF89906477896F12952678B6D72",
+                    "ElementType": "FILTER_CONTROL",
+                    "XAxisLocation": "0px",
+                    "YAxisLocation": "68px",
+                    "Width": "175px",
+                    "Height": "80px"
+                  },
+                  {
+                    "ElementId": "ctrl_W6735D2B30091401A9904576844509662",
+                    "ElementType": "FILTER_CONTROL",
+                    "XAxisLocation": "190px",
+                    "YAxisLocation": "68px",
+                    "Width": "175px",
+                    "Height": "80px"
+                  },
+                  {
+                    "ElementId": "IGK7CC363EE5D4A9EF4ED5110B42895DC3B_2062",
+                    "ElementType": "VISUAL",
+                    "XAxisLocation": "648px",
+                    "YAxisLocation": "65px",
+                    "Width": "157px",
+                    "Height": "80px"
+                  }
+                ]
+              }
+            }
+          }
+        ],
+        "ContentType": "INTERACTIVE"
+      }
+    ],
+    "FilterGroups": [
+      {
+        "FilterGroupId": "fg_W713D4DC846E346C2B91C2355CBB1EB40",
+        "Filters": [
+          {
+            "RelativeDatesFilter": {
+              "FilterId": "f_W713D4DC846E346C2B91C2355CBB1EB40",
+              "Column": {
+                "DataSetIdentifier": "ds_be36fe8b6e45ff54c6907e8099e259ca",
+                "ColumnName": "gf_cutoff_date"
+              },
+              "AnchorDateConfiguration": {
+                "AnchorOption": "NOW"
+              },
+              "RelativeDateType": "LAST",
+              "RelativeDateValue": 3,
+              "TimeGranularity": "YEAR",
+              "NullOption": "NON_NULLS_ONLY"
+            }
+          }
+        ],
+        "ScopeConfiguration": {
+          "SelectedSheets": {
+            "SheetVisualScopingConfigurations": [
+              {
+                "SheetId": "sheet-k36-detalle",
+                "Scope": "ALL_VISUALS"
+              }
+            ]
+          }
+        },
+        "Status": "ENABLED",
+        "CrossDataset": "SINGLE_DATASET"
+      },
+      {
+        "FilterGroupId": "fg_IGK196066904A4514EA034DAF9BFB15E1D9",
+        "Filters": [
+          {
+            "RelativeDatesFilter": {
+              "FilterId": "f_IGK196066904A4514EA034DAF9BFB15E1D9",
+              "Column": {
+                "DataSetIdentifier": "ds_be36fe8b6e45ff54c6907e8099e259ca",
+                "ColumnName": "gf_cutoff_date"
+              },
+              "AnchorDateConfiguration": {
+                "AnchorOption": "NOW"
+              },
+              "RelativeDateType": "LAST",
+              "RelativeDateValue": 3,
+              "TimeGranularity": "YEAR",
+              "NullOption": "NON_NULLS_ONLY"
+            }
+          }
+        ],
+        "ScopeConfiguration": {
+          "SelectedSheets": {
+            "SheetVisualScopingConfigurations": [
+              {
+                "SheetId": "sheet-k36-detalle",
+                "Scope": "ALL_VISUALS"
+              }
+            ]
+          }
+        },
+        "Status": "ENABLED",
+        "CrossDataset": "SINGLE_DATASET"
+      },
+      {
+        "FilterGroupId": "fg_IGKAEA80610CB448E8EF3E20EB1F5C78C9F",
+        "Filters": [
+          {
+            "CategoryFilter": {
+              "FilterId": "f_IGKAEA80610CB448E8EF3E20EB1F5C78C9F",
+              "Column": {
+                "DataSetIdentifier": "ds_be36fe8b6e45ff54c6907e8099e259ca",
+                "ColumnName": "user_local_id_format_type"
+              },
+              "Configuration": {
+                "FilterListConfiguration": {
+                  "MatchOperator": "CONTAINS",
+                  "SelectAllOptions": "FILTER_ALL_VALUES"
+                }
+              }
+            }
+          }
+        ],
+        "ScopeConfiguration": {
+          "SelectedSheets": {
+            "SheetVisualScopingConfigurations": [
+              {
+                "SheetId": "sheet-k36-detalle",
+                "Scope": "ALL_VISUALS"
+              }
+            ]
+          }
+        },
+        "Status": "ENABLED",
+        "CrossDataset": "SINGLE_DATASET"
+      },
+      {
+        "FilterGroupId": "fg_W7CBA3B4E4CA64C7D9D4B606697F1728B",
+        "Filters": [
+          {
+            "CategoryFilter": {
+              "FilterId": "f_W7CBA3B4E4CA64C7D9D4B606697F1728B",
+              "Column": {
+                "DataSetIdentifier": "ds_be36fe8b6e45ff54c6907e8099e259ca",
+                "ColumnName": "record_update_type"
+              },
+              "Configuration": {
+                "FilterListConfiguration": {
+                  "MatchOperator": "CONTAINS",
+                  "SelectAllOptions": "FILTER_ALL_VALUES"
+                }
+              }
+            }
+          }
+        ],
+        "ScopeConfiguration": {
+          "SelectedSheets": {
+            "SheetVisualScopingConfigurations": [
+              {
+                "SheetId": "sheet-k36-detalle",
+                "Scope": "ALL_VISUALS"
+              }
+            ]
+          }
+        },
+        "Status": "ENABLED",
+        "CrossDataset": "SINGLE_DATASET"
+      },
+      {
+        "FilterGroupId": "fg_WFDC376600A674156B5476F118A967427",
+        "Filters": [
+          {
+            "CategoryFilter": {
+              "FilterId": "f_WFDC376600A674156B5476F118A967427",
+              "Column": {
+                "DataSetIdentifier": "ds_be36fe8b6e45ff54c6907e8099e259ca",
+                "ColumnName": "object_name"
+              },
+              "Configuration": {
+                "FilterListConfiguration": {
+                  "MatchOperator": "CONTAINS",
+                  "SelectAllOptions": "FILTER_ALL_VALUES"
+                }
+              }
+            }
+          }
+        ],
+        "ScopeConfiguration": {
+          "SelectedSheets": {
+            "SheetVisualScopingConfigurations": [
+              {
+                "SheetId": "sheet-k36-detalle",
+                "Scope": "ALL_VISUALS"
+              }
+            ]
+          }
+        },
+        "Status": "ENABLED",
+        "CrossDataset": "SINGLE_DATASET"
+      },
+      {
+        "FilterGroupId": "fg_W57E849B1EA5C4FEFB08FEFCBBEA11D70",
+        "Filters": [
+          {
+            "CategoryFilter": {
+              "FilterId": "f_W57E849B1EA5C4FEFB08FEFCBBEA11D70",
+              "Column": {
+                "DataSetIdentifier": "ds_be36fe8b6e45ff54c6907e8099e259ca",
+                "ColumnName": "estado_usuario"
+              },
+              "Configuration": {
+                "FilterListConfiguration": {
+                  "MatchOperator": "CONTAINS",
+                  "SelectAllOptions": "FILTER_ALL_VALUES"
+                }
+              }
+            }
+          }
+        ],
+        "ScopeConfiguration": {
+          "SelectedSheets": {
+            "SheetVisualScopingConfigurations": [
+              {
+                "SheetId": "sheet-k36-detalle",
+                "Scope": "ALL_VISUALS"
+              }
+            ]
+          }
+        },
+        "Status": "ENABLED",
+        "CrossDataset": "SINGLE_DATASET"
+      },
+      {
+        "FilterGroupId": "fg_v_KA2307A1D994A1032264903B21260E989_dcb1",
+        "Filters": [
+          {
+            "CategoryFilter": {
+              "FilterId": "f_v_KA2307A1D994A1032264903B21260E989_6ffa",
+              "Column": {
+                "DataSetIdentifier": "ds_be36fe8b6e45ff54c6907e8099e259ca",
+                "ColumnName": "object_name"
+              },
+              "Configuration": {
+                "CustomFilterListConfiguration": {
+                  "MatchOperator": "CONTAINS",
+                  "CategoryValues": [
+                    "t_cbtq_coexistence_user_err",
+                    "t_cbtq_cust_user_prof_device_err",
+                    "t_cbtq_cust_user_profile_err",
+                    "t_cbtq_cust_usr_prof_channel_err",
+                    "t_cbtq_prof_auth_attributes_err",
+                    "t_cbtq_user_err"
+                  ],
+                  "NullOption": "NON_NULLS_ONLY"
+                }
+              }
+            }
+          }
+        ],
+        "ScopeConfiguration": {
+          "SelectedSheets": {
+            "SheetVisualScopingConfigurations": [
+              {
+                "SheetId": "sheet-k36-grafica-historico",
+                "Scope": "SELECTED_VISUALS",
+                "VisualIds": [
+                  "KA2307A1D994A1032264903B21260E989"
+                ]
+              }
+            ]
+          }
+        },
+        "Status": "ENABLED",
+        "CrossDataset": "SINGLE_DATASET"
+      },
+      {
+        "FilterGroupId": "fg_W713D4DC846E346C2B91C2355CBB1EB40_bc1e",
+        "Filters": [
+          {
+            "RelativeDatesFilter": {
+              "FilterId": "f_W713D4DC846E346C2B91C2355CBB1EB40_bc1e",
+              "Column": {
+                "DataSetIdentifier": "ds_be36fe8b6e45ff54c6907e8099e259ca",
+                "ColumnName": "gf_cutoff_date"
+              },
+              "AnchorDateConfiguration": {
+                "AnchorOption": "NOW"
+              },
+              "RelativeDateType": "LAST",
+              "RelativeDateValue": 3,
+              "TimeGranularity": "YEAR",
+              "NullOption": "NON_NULLS_ONLY"
+            }
+          }
+        ],
+        "ScopeConfiguration": {
+          "SelectedSheets": {
+            "SheetVisualScopingConfigurations": [
+              {
+                "SheetId": "sheet-k36-grafica-historico",
+                "Scope": "ALL_VISUALS"
+              }
+            ]
+          }
+        },
+        "Status": "ENABLED",
+        "CrossDataset": "SINGLE_DATASET"
+      },
+      {
+        "FilterGroupId": "fg_IGK7B0E5360E9415F207FDDD0A71C59A95A",
+        "Filters": [
+          {
+            "RelativeDatesFilter": {
+              "FilterId": "f_IGK7B0E5360E9415F207FDDD0A71C59A95A",
+              "Column": {
+                "DataSetIdentifier": "ds_be36fe8b6e45ff54c6907e8099e259ca",
+                "ColumnName": "gf_cutoff_date"
+              },
+              "AnchorDateConfiguration": {
+                "AnchorOption": "NOW"
+              },
+              "RelativeDateType": "LAST",
+              "RelativeDateValue": 3,
+              "TimeGranularity": "YEAR",
+              "NullOption": "NON_NULLS_ONLY"
+            }
+          }
+        ],
+        "ScopeConfiguration": {
+          "SelectedSheets": {
+            "SheetVisualScopingConfigurations": [
+              {
+                "SheetId": "sheet-k36-grafica-historico",
+                "Scope": "ALL_VISUALS"
+              }
+            ]
+          }
+        },
+        "Status": "ENABLED",
+        "CrossDataset": "SINGLE_DATASET"
+      },
+      {
+        "FilterGroupId": "fg_IGK0A498FE2204CA9279696B48FDE7A0835",
+        "Filters": [
+          {
+            "CategoryFilter": {
+              "FilterId": "f_IGK0A498FE2204CA9279696B48FDE7A0835",
+              "Column": {
+                "DataSetIdentifier": "ds_be36fe8b6e45ff54c6907e8099e259ca",
+                "ColumnName": "user_local_id_format_type"
+              },
+              "Configuration": {
+                "FilterListConfiguration": {
+                  "MatchOperator": "CONTAINS",
+                  "SelectAllOptions": "FILTER_ALL_VALUES"
+                }
+              }
+            }
+          }
+        ],
+        "ScopeConfiguration": {
+          "SelectedSheets": {
+            "SheetVisualScopingConfigurations": [
+              {
+                "SheetId": "sheet-k36-grafica-historico",
+                "Scope": "ALL_VISUALS"
+              }
+            ]
+          }
+        },
+        "Status": "ENABLED",
+        "CrossDataset": "SINGLE_DATASET"
+      },
+      {
+        "FilterGroupId": "fg_IGKE459832BCA4AFD7E3531B29598B1FF20",
+        "Filters": [
+          {
+            "CategoryFilter": {
+              "FilterId": "f_IGKE459832BCA4AFD7E3531B29598B1FF20",
+              "Column": {
+                "DataSetIdentifier": "ds_be36fe8b6e45ff54c6907e8099e259ca",
+                "ColumnName": "estado_usuario"
+              },
+              "Configuration": {
+                "FilterListConfiguration": {
+                  "MatchOperator": "CONTAINS",
+                  "SelectAllOptions": "FILTER_ALL_VALUES"
+                }
+              }
+            }
+          }
+        ],
+        "ScopeConfiguration": {
+          "SelectedSheets": {
+            "SheetVisualScopingConfigurations": [
+              {
+                "SheetId": "sheet-k36-grafica-historico",
+                "Scope": "ALL_VISUALS"
+              }
+            ]
+          }
+        },
+        "Status": "ENABLED",
+        "CrossDataset": "SINGLE_DATASET"
+      },
+      {
+        "FilterGroupId": "fg_W09F875AD4C9D40FD94EB04F1D7B1C93E",
+        "Filters": [
+          {
+            "CategoryFilter": {
+              "FilterId": "f_W09F875AD4C9D40FD94EB04F1D7B1C93E",
+              "Column": {
+                "DataSetIdentifier": "ds_be36fe8b6e45ff54c6907e8099e259ca",
+                "ColumnName": "object_name"
+              },
+              "Configuration": {
+                "FilterListConfiguration": {
+                  "MatchOperator": "CONTAINS",
+                  "SelectAllOptions": "FILTER_ALL_VALUES"
+                }
+              }
+            }
+          }
+        ],
+        "ScopeConfiguration": {
+          "SelectedSheets": {
+            "SheetVisualScopingConfigurations": [
+              {
+                "SheetId": "sheet-k36-grafica-historico",
+                "Scope": "ALL_VISUALS"
+              }
+            ]
+          }
+        },
+        "Status": "ENABLED",
+        "CrossDataset": "SINGLE_DATASET"
+      },
+      {
+        "FilterGroupId": "fg_W75FE8467584245119350A13403203AE9",
+        "Filters": [
+          {
+            "CategoryFilter": {
+              "FilterId": "f_W75FE8467584245119350A13403203AE9",
+              "Column": {
+                "DataSetIdentifier": "ds_be36fe8b6e45ff54c6907e8099e259ca",
+                "ColumnName": "record_update_type"
+              },
+              "Configuration": {
+                "FilterListConfiguration": {
+                  "MatchOperator": "CONTAINS",
+                  "SelectAllOptions": "FILTER_ALL_VALUES"
+                }
+              }
+            }
+          }
+        ],
+        "ScopeConfiguration": {
+          "SelectedSheets": {
+            "SheetVisualScopingConfigurations": [
+              {
+                "SheetId": "sheet-k36-grafica-historico",
+                "Scope": "ALL_VISUALS"
+              }
+            ]
+          }
+        },
+        "Status": "ENABLED",
+        "CrossDataset": "SINGLE_DATASET"
+      },
+      {
+        "FilterGroupId": "fg_v_KDA76241397466A79C0A12FAF40494DD7_f368",
+        "Filters": [
+          {
+            "CategoryFilter": {
+              "FilterId": "f_v_KDA76241397466A79C0A12FAF40494DD7_0f26",
+              "Column": {
+                "DataSetIdentifier": "ds_be36fe8b6e45ff54c6907e8099e259ca",
+                "ColumnName": "object_name"
+              },
+              "Configuration": {
+                "CustomFilterListConfiguration": {
+                  "MatchOperator": "CONTAINS",
+                  "CategoryValues": [
+                    "t_cbtq_cust_usr_prof_channel_err"
+                  ],
+                  "NullOption": "NON_NULLS_ONLY"
+                }
+              }
+            }
+          }
+        ],
+        "ScopeConfiguration": {
+          "SelectedSheets": {
+            "SheetVisualScopingConfigurations": [
+              {
+                "SheetId": "sheet-w04d22be5bf154f10925ea7351dc18302-detalle",
+                "Scope": "SELECTED_VISUALS",
+                "VisualIds": [
+                  "KDA76241397466A79C0A12FAF40494DD7"
+                ]
+              }
+            ]
+          }
+        },
+        "Status": "ENABLED",
+        "CrossDataset": "SINGLE_DATASET"
+      },
+      {
+        "FilterGroupId": "fg_v_K1EA4A51D1E4B67363D51EDAE3BC3ADFD_c2e7",
+        "Filters": [
+          {
+            "CategoryFilter": {
+              "FilterId": "f_v_K1EA4A51D1E4B67363D51EDAE3BC3ADFD_9b49",
+              "Column": {
+                "DataSetIdentifier": "ds_be36fe8b6e45ff54c6907e8099e259ca",
+                "ColumnName": "object_name"
+              },
+              "Configuration": {
+                "CustomFilterListConfiguration": {
+                  "MatchOperator": "CONTAINS",
+                  "CategoryValues": [
+                    "t_cbtq_user_err"
+                  ],
+                  "NullOption": "NON_NULLS_ONLY"
+                }
+              }
+            }
+          }
+        ],
+        "ScopeConfiguration": {
+          "SelectedSheets": {
+            "SheetVisualScopingConfigurations": [
+              {
+                "SheetId": "sheet-w04d22be5bf154f10925ea7351dc18302-detalle",
+                "Scope": "SELECTED_VISUALS",
+                "VisualIds": [
+                  "K1EA4A51D1E4B67363D51EDAE3BC3ADFD"
+                ]
+              }
+            ]
+          }
+        },
+        "Status": "ENABLED",
+        "CrossDataset": "SINGLE_DATASET"
+      },
+      {
+        "FilterGroupId": "fg_v_K025332661743337D297E3A9CCB1DCB3A_7da5",
+        "Filters": [
+          {
+            "CategoryFilter": {
+              "FilterId": "f_v_K025332661743337D297E3A9CCB1DCB3A_a77e",
+              "Column": {
+                "DataSetIdentifier": "ds_be36fe8b6e45ff54c6907e8099e259ca",
+                "ColumnName": "object_name"
+              },
+              "Configuration": {
+                "CustomFilterListConfiguration": {
+                  "MatchOperator": "CONTAINS",
+                  "CategoryValues": [
+                    "t_cbtq_coexistence_user_err"
+                  ],
+                  "NullOption": "NON_NULLS_ONLY"
+                }
+              }
+            }
+          }
+        ],
+        "ScopeConfiguration": {
+          "SelectedSheets": {
+            "SheetVisualScopingConfigurations": [
+              {
+                "SheetId": "sheet-w04d22be5bf154f10925ea7351dc18302-detalle",
+                "Scope": "SELECTED_VISUALS",
+                "VisualIds": [
+                  "K025332661743337D297E3A9CCB1DCB3A"
+                ]
+              }
+            ]
+          }
+        },
+        "Status": "ENABLED",
+        "CrossDataset": "SINGLE_DATASET"
+      },
+      {
+        "FilterGroupId": "fg_v_K5997055366427CE07AEE50A2E5729DE6_f1a5",
+        "Filters": [
+          {
+            "CategoryFilter": {
+              "FilterId": "f_v_K5997055366427CE07AEE50A2E5729DE6_c05b",
+              "Column": {
+                "DataSetIdentifier": "ds_be36fe8b6e45ff54c6907e8099e259ca",
+                "ColumnName": "object_name"
+              },
+              "Configuration": {
+                "CustomFilterListConfiguration": {
+                  "MatchOperator": "CONTAINS",
+                  "CategoryValues": [
+                    "t_cbtq_cust_user_profile_err"
+                  ],
+                  "NullOption": "NON_NULLS_ONLY"
+                }
+              }
+            }
+          }
+        ],
+        "ScopeConfiguration": {
+          "SelectedSheets": {
+            "SheetVisualScopingConfigurations": [
+              {
+                "SheetId": "sheet-w04d22be5bf154f10925ea7351dc18302-detalle",
+                "Scope": "SELECTED_VISUALS",
+                "VisualIds": [
+                  "K5997055366427CE07AEE50A2E5729DE6"
+                ]
+              }
+            ]
+          }
+        },
+        "Status": "ENABLED",
+        "CrossDataset": "SINGLE_DATASET"
+      },
+      {
+        "FilterGroupId": "fg_v_W231EF01045014AA0B282D2C3E38D4CE6_1e35",
+        "Filters": [
+          {
+            "CategoryFilter": {
+              "FilterId": "f_v_W231EF01045014AA0B282D2C3E38D4CE6_aac3",
+              "Column": {
+                "DataSetIdentifier": "ds_be36fe8b6e45ff54c6907e8099e259ca",
+                "ColumnName": "object_name"
+              },
+              "Configuration": {
+                "CustomFilterListConfiguration": {
+                  "MatchOperator": "CONTAINS",
+                  "CategoryValues": [
+                    "t_cbtq_prof_auth_attributes_err"
+                  ],
+                  "NullOption": "NON_NULLS_ONLY"
+                }
+              }
+            }
+          }
+        ],
+        "ScopeConfiguration": {
+          "SelectedSheets": {
+            "SheetVisualScopingConfigurations": [
+              {
+                "SheetId": "sheet-w04d22be5bf154f10925ea7351dc18302-detalle",
+                "Scope": "SELECTED_VISUALS",
+                "VisualIds": [
+                  "W231EF01045014AA0B282D2C3E38D4CE6"
+                ]
+              }
+            ]
+          }
+        },
+        "Status": "ENABLED",
+        "CrossDataset": "SINGLE_DATASET"
+      },
+      {
+        "FilterGroupId": "fg_W01F4AD577BAC42B1A3433EF258539EEC",
+        "Filters": [
+          {
+            "CategoryFilter": {
+              "FilterId": "f_W01F4AD577BAC42B1A3433EF258539EEC",
+              "Column": {
+                "DataSetIdentifier": "ds_be36fe8b6e45ff54c6907e8099e259ca",
+                "ColumnName": "Gf Cutoff Date (Día de la semana)"
+              },
+              "Configuration": {
+                "FilterListConfiguration": {
+                  "MatchOperator": "CONTAINS",
+                  "SelectAllOptions": "FILTER_ALL_VALUES"
+                }
+              }
+            }
+          }
+        ],
+        "ScopeConfiguration": {
+          "SelectedSheets": {
+            "SheetVisualScopingConfigurations": [
+              {
+                "SheetId": "sheet-w04d22be5bf154f10925ea7351dc18302-detalle",
+                "Scope": "ALL_VISUALS"
+              }
+            ]
+          }
+        },
+        "Status": "ENABLED",
+        "CrossDataset": "SINGLE_DATASET"
+      },
+      {
+        "FilterGroupId": "fg_IGKEB7E002B474D0C2C536E56B3B7310D19",
+        "Filters": [
+          {
+            "CategoryFilter": {
+              "FilterId": "f_IGKEB7E002B474D0C2C536E56B3B7310D19",
+              "Column": {
+                "DataSetIdentifier": "ds_be36fe8b6e45ff54c6907e8099e259ca",
+                "ColumnName": "record_update_type"
+              },
+              "Configuration": {
+                "FilterListConfiguration": {
+                  "MatchOperator": "CONTAINS",
+                  "SelectAllOptions": "FILTER_ALL_VALUES"
+                }
+              }
+            }
+          }
+        ],
+        "ScopeConfiguration": {
+          "SelectedSheets": {
+            "SheetVisualScopingConfigurations": [
+              {
+                "SheetId": "sheet-w04d22be5bf154f10925ea7351dc18302-detalle",
+                "Scope": "ALL_VISUALS"
+              }
+            ]
+          }
+        },
+        "Status": "ENABLED",
+        "CrossDataset": "SINGLE_DATASET"
+      },
+      {
+        "FilterGroupId": "fg_IGK40E831321B4CA00E3CABD29AD93C346A",
+        "Filters": [
+          {
+            "CategoryFilter": {
+              "FilterId": "f_IGK40E831321B4CA00E3CABD29AD93C346A",
+              "Column": {
+                "DataSetIdentifier": "ds_be36fe8b6e45ff54c6907e8099e259ca",
+                "ColumnName": "user_local_id_format_type"
+              },
+              "Configuration": {
+                "FilterListConfiguration": {
+                  "MatchOperator": "CONTAINS",
+                  "SelectAllOptions": "FILTER_ALL_VALUES"
+                }
+              }
+            }
+          }
+        ],
+        "ScopeConfiguration": {
+          "SelectedSheets": {
+            "SheetVisualScopingConfigurations": [
+              {
+                "SheetId": "sheet-w04d22be5bf154f10925ea7351dc18302-detalle",
+                "Scope": "ALL_VISUALS"
+              }
+            ]
+          }
+        },
+        "Status": "ENABLED",
+        "CrossDataset": "SINGLE_DATASET"
+      },
+      {
+        "FilterGroupId": "fg_W2DF78EF9F4D7417397AEA6144EA72B69",
+        "Filters": [
+          {
+            "RelativeDatesFilter": {
+              "FilterId": "f_W2DF78EF9F4D7417397AEA6144EA72B69",
+              "Column": {
+                "DataSetIdentifier": "ds_be36fe8b6e45ff54c6907e8099e259ca",
+                "ColumnName": "gf_cutoff_date"
+              },
+              "AnchorDateConfiguration": {
+                "AnchorOption": "NOW"
+              },
+              "RelativeDateType": "LAST",
+              "RelativeDateValue": 3,
+              "TimeGranularity": "YEAR",
+              "NullOption": "NON_NULLS_ONLY"
+            }
+          }
+        ],
+        "ScopeConfiguration": {
+          "SelectedSheets": {
+            "SheetVisualScopingConfigurations": [
+              {
+                "SheetId": "sheet-w04d22be5bf154f10925ea7351dc18302-detalle",
+                "Scope": "ALL_VISUALS"
+              }
+            ]
+          }
+        },
+        "Status": "ENABLED",
+        "CrossDataset": "SINGLE_DATASET"
+      },
+      {
+        "FilterGroupId": "fg_WBAAAF8C1D3514ECD8EB38DC95665AEF6",
+        "Filters": [
+          {
+            "CategoryFilter": {
+              "FilterId": "f_WBAAAF8C1D3514ECD8EB38DC95665AEF6",
+              "Column": {
+                "DataSetIdentifier": "ds_be36fe8b6e45ff54c6907e8099e259ca",
+                "ColumnName": "estado_usuario"
+              },
+              "Configuration": {
+                "FilterListConfiguration": {
+                  "MatchOperator": "CONTAINS",
+                  "SelectAllOptions": "FILTER_ALL_VALUES"
+                }
+              }
+            }
+          }
+        ],
+        "ScopeConfiguration": {
+          "SelectedSheets": {
+            "SheetVisualScopingConfigurations": [
+              {
+                "SheetId": "sheet-w04d22be5bf154f10925ea7351dc18302-detalle",
+                "Scope": "ALL_VISUALS"
+              }
+            ]
+          }
+        },
+        "Status": "ENABLED",
+        "CrossDataset": "SINGLE_DATASET"
+      },
+      {
+        "FilterGroupId": "fg_W01F4AD577BAC42B1A3433EF258539EEC_9857",
+        "Filters": [
+          {
+            "CategoryFilter": {
+              "FilterId": "f_W01F4AD577BAC42B1A3433EF258539EEC_9857",
+              "Column": {
+                "DataSetIdentifier": "ds_be36fe8b6e45ff54c6907e8099e259ca",
+                "ColumnName": "Gf Cutoff Date (Día de la semana)"
+              },
+              "Configuration": {
+                "FilterListConfiguration": {
+                  "MatchOperator": "CONTAINS",
+                  "SelectAllOptions": "FILTER_ALL_VALUES"
+                }
+              }
+            }
+          }
+        ],
+        "ScopeConfiguration": {
+          "SelectedSheets": {
+            "SheetVisualScopingConfigurations": [
+              {
+                "SheetId": "sheet-w04d22be5bf154f10925ea7351dc18302-estado-usuario",
+                "Scope": "ALL_VISUALS"
+              }
+            ]
+          }
+        },
+        "Status": "ENABLED",
+        "CrossDataset": "SINGLE_DATASET"
+      },
+      {
+        "FilterGroupId": "fg_W41D2192CD15E4B03960C8E9120DF2703",
+        "Filters": [
+          {
+            "CategoryFilter": {
+              "FilterId": "f_W41D2192CD15E4B03960C8E9120DF2703",
+              "Column": {
+                "DataSetIdentifier": "ds_9e0117ac45492c1196f5ebbf4dd45364",
+                "ColumnName": "user_local_id_format_type"
+              },
+              "Configuration": {
+                "FilterListConfiguration": {
+                  "MatchOperator": "CONTAINS",
+                  "SelectAllOptions": "FILTER_ALL_VALUES"
+                }
+              }
+            }
+          }
+        ],
+        "ScopeConfiguration": {
+          "SelectedSheets": {
+            "SheetVisualScopingConfigurations": [
+              {
+                "SheetId": "sheet-w04d22be5bf154f10925ea7351dc18302-estado-usuario",
+                "Scope": "ALL_VISUALS"
+              }
+            ]
+          }
+        },
+        "Status": "ENABLED",
+        "CrossDataset": "SINGLE_DATASET"
+      },
+      {
+        "FilterGroupId": "fg_WDC23BA15A09443508D4361262190C7D0",
+        "Filters": [
+          {
+            "CategoryFilter": {
+              "FilterId": "f_WDC23BA15A09443508D4361262190C7D0",
+              "Column": {
+                "DataSetIdentifier": "ds_9e0117ac45492c1196f5ebbf4dd45364",
+                "ColumnName": "user_status_type"
+              },
+              "Configuration": {
+                "FilterListConfiguration": {
+                  "MatchOperator": "CONTAINS",
+                  "SelectAllOptions": "FILTER_ALL_VALUES"
+                }
+              }
+            }
+          }
+        ],
+        "ScopeConfiguration": {
+          "SelectedSheets": {
+            "SheetVisualScopingConfigurations": [
+              {
+                "SheetId": "sheet-w04d22be5bf154f10925ea7351dc18302-estado-usuario",
+                "Scope": "ALL_VISUALS"
+              }
+            ]
+          }
+        },
+        "Status": "ENABLED",
+        "CrossDataset": "SINGLE_DATASET"
+      },
+      {
+        "FilterGroupId": "fg_WD3DAD5A2EE1F44FBAC170BC550841D0D",
+        "Filters": [
+          {
+            "RelativeDatesFilter": {
+              "FilterId": "f_WD3DAD5A2EE1F44FBAC170BC550841D0D",
+              "Column": {
+                "DataSetIdentifier": "ds_9e0117ac45492c1196f5ebbf4dd45364",
+                "ColumnName": "gf_cutoff_date"
+              },
+              "AnchorDateConfiguration": {
+                "AnchorOption": "NOW"
+              },
+              "RelativeDateType": "LAST",
+              "RelativeDateValue": 3,
+              "TimeGranularity": "YEAR",
+              "NullOption": "NON_NULLS_ONLY"
+            }
+          }
+        ],
+        "ScopeConfiguration": {
+          "SelectedSheets": {
+            "SheetVisualScopingConfigurations": [
+              {
+                "SheetId": "sheet-w04d22be5bf154f10925ea7351dc18302-estado-usuario",
+                "Scope": "ALL_VISUALS"
+              }
+            ]
+          }
+        },
+        "Status": "ENABLED",
+        "CrossDataset": "SINGLE_DATASET"
+      },
+      {
+        "FilterGroupId": "fg_v_W41B22FA9802B4FB896A4BC3CF334CE22_3b79",
+        "Filters": [
+          {
+            "CategoryFilter": {
+              "FilterId": "f_v_W41B22FA9802B4FB896A4BC3CF334CE22_422b",
+              "Column": {
+                "DataSetIdentifier": "ds_be36fe8b6e45ff54c6907e8099e259ca",
+                "ColumnName": "user_local_id_format_type"
+              },
+              "Configuration": {
+                "CustomFilterListConfiguration": {
+                  "MatchOperator": "CONTAINS",
+                  "CategoryValues": [
+                    "USER1",
+                    "USER2"
+                  ],
+                  "NullOption": "NON_NULLS_ONLY"
+                }
+              }
+            }
+          }
+        ],
+        "ScopeConfiguration": {
+          "SelectedSheets": {
+            "SheetVisualScopingConfigurations": [
+              {
+                "SheetId": "sheet-w04d22be5bf154f10925ea7351dc18302-resumen",
+                "Scope": "SELECTED_VISUALS",
+                "VisualIds": [
+                  "W41B22FA9802B4FB896A4BC3CF334CE22"
+                ]
+              }
+            ]
+          }
+        },
+        "Status": "ENABLED",
+        "CrossDataset": "SINGLE_DATASET"
+      },
+      {
+        "FilterGroupId": "fg_v_W41B22FA9802B4FB896A4BC3CF334CE22_70ba",
+        "Filters": [
+          {
+            "CategoryFilter": {
+              "FilterId": "f_v_W41B22FA9802B4FB896A4BC3CF334CE22_da88",
+              "Column": {
+                "DataSetIdentifier": "ds_be36fe8b6e45ff54c6907e8099e259ca",
+                "ColumnName": "object_name"
+              },
+              "Configuration": {
+                "CustomFilterListConfiguration": {
+                  "MatchOperator": "CONTAINS",
+                  "CategoryValues": [
+                    "t_kusu_coexistence_user_err",
+                    "t_kusu_cust_user_prof_chan_err",
+                    "t_kusu_cust_user_profile_err",
+                    "t_kusu_user_err",
+                    "t_kusu_prof_auth_attributes_err",
+                    "t_cbtq_coexistence_user_err",
+                    "t_cbtq_cust_user_profile_err",
+                    "t_cbtq_cust_usr_prof_channel_err",
+                    "t_cbtq_prof_auth_attributes_err",
+                    "t_cbtq_user_err",
+                    "t_cbtq_cust_user_prof_device_err"
+                  ],
+                  "NullOption": "NON_NULLS_ONLY"
+                }
+              }
+            }
+          }
+        ],
+        "ScopeConfiguration": {
+          "SelectedSheets": {
+            "SheetVisualScopingConfigurations": [
+              {
+                "SheetId": "sheet-w04d22be5bf154f10925ea7351dc18302-resumen",
+                "Scope": "SELECTED_VISUALS",
+                "VisualIds": [
+                  "W41B22FA9802B4FB896A4BC3CF334CE22"
+                ]
+              }
+            ]
+          }
+        },
+        "Status": "ENABLED",
+        "CrossDataset": "SINGLE_DATASET"
+      },
+      {
+        "FilterGroupId": "fg_v_W73003654F9034789BEDECEC9B17B48CE_6a83",
+        "Filters": [
+          {
+            "CategoryFilter": {
+              "FilterId": "f_v_W73003654F9034789BEDECEC9B17B48CE_4738",
+              "Column": {
+                "DataSetIdentifier": "ds_be36fe8b6e45ff54c6907e8099e259ca",
+                "ColumnName": "user_local_id_format_type"
+              },
+              "Configuration": {
+                "CustomFilterListConfiguration": {
+                  "MatchOperator": "CONTAINS",
+                  "CategoryValues": [
+                    "USER1",
+                    "USER2"
+                  ],
+                  "NullOption": "NON_NULLS_ONLY"
+                }
+              }
+            }
+          }
+        ],
+        "ScopeConfiguration": {
+          "SelectedSheets": {
+            "SheetVisualScopingConfigurations": [
+              {
+                "SheetId": "sheet-w04d22be5bf154f10925ea7351dc18302-resumen",
+                "Scope": "SELECTED_VISUALS",
+                "VisualIds": [
+                  "W73003654F9034789BEDECEC9B17B48CE"
+                ]
+              }
+            ]
+          }
+        },
+        "Status": "ENABLED",
+        "CrossDataset": "SINGLE_DATASET"
+      },
+      {
+        "FilterGroupId": "fg_v_W73003654F9034789BEDECEC9B17B48CE_e498",
+        "Filters": [
+          {
+            "CategoryFilter": {
+              "FilterId": "f_v_W73003654F9034789BEDECEC9B17B48CE_fe7b",
+              "Column": {
+                "DataSetIdentifier": "ds_be36fe8b6e45ff54c6907e8099e259ca",
+                "ColumnName": "object_name"
+              },
+              "Configuration": {
+                "CustomFilterListConfiguration": {
+                  "MatchOperator": "CONTAINS",
+                  "CategoryValues": [
+                    "t_kusu_coexistence_user_err",
+                    "t_kusu_cust_user_prof_chan_err",
+                    "t_kusu_cust_user_profile_err",
+                    "t_kusu_user_err",
+                    "t_kusu_prof_auth_attributes_err",
+                    "t_cbtq_coexistence_user_err",
+                    "t_cbtq_cust_user_profile_err",
+                    "t_cbtq_cust_usr_prof_channel_err",
+                    "t_cbtq_prof_auth_attributes_err",
+                    "t_cbtq_user_err",
+                    "t_cbtq_cust_user_prof_device_err"
+                  ],
+                  "NullOption": "NON_NULLS_ONLY"
+                }
+              }
+            }
+          }
+        ],
+        "ScopeConfiguration": {
+          "SelectedSheets": {
+            "SheetVisualScopingConfigurations": [
+              {
+                "SheetId": "sheet-w04d22be5bf154f10925ea7351dc18302-resumen",
+                "Scope": "SELECTED_VISUALS",
+                "VisualIds": [
+                  "W73003654F9034789BEDECEC9B17B48CE"
+                ]
+              }
+            ]
+          }
+        },
+        "Status": "ENABLED",
+        "CrossDataset": "SINGLE_DATASET"
+      },
+      {
+        "FilterGroupId": "fg_v_WEABF9E046B9048079D1601716E162FF1_7bac",
+        "Filters": [
+          {
+            "CategoryFilter": {
+              "FilterId": "f_v_WEABF9E046B9048079D1601716E162FF1_05a6",
+              "Column": {
+                "DataSetIdentifier": "ds_be36fe8b6e45ff54c6907e8099e259ca",
+                "ColumnName": "object_name"
+              },
+              "Configuration": {
+                "CustomFilterListConfiguration": {
+                  "MatchOperator": "CONTAINS",
+                  "CategoryValues": [
+                    "t_kusu_coexistence_user_err",
+                    "t_kusu_user_err",
+                    "t_kusu_cust_user_profile_err",
+                    "t_kusu_cust_user_prof_chan_err",
+                    "t_kusu_prof_auth_attributes_err",
+                    "t_cbtq_coexistence_user_err",
+                    "t_cbtq_cust_usr_prof_channel_err",
+                    "t_cbtq_cust_user_profile_err",
+                    "t_cbtq_prof_auth_attributes_err",
+                    "t_cbtq_user_err",
+                    "t_cbtq_cust_user_prof_device_err"
+                  ],
+                  "NullOption": "NON_NULLS_ONLY"
+                }
+              }
+            }
+          }
+        ],
+        "ScopeConfiguration": {
+          "SelectedSheets": {
+            "SheetVisualScopingConfigurations": [
+              {
+                "SheetId": "sheet-w04d22be5bf154f10925ea7351dc18302-resumen",
+                "Scope": "SELECTED_VISUALS",
+                "VisualIds": [
+                  "WEABF9E046B9048079D1601716E162FF1"
+                ]
+              }
+            ]
+          }
+        },
+        "Status": "ENABLED",
+        "CrossDataset": "SINGLE_DATASET"
+      },
+      {
+        "FilterGroupId": "fg_v_W7AEBA092B9F3463BBF8B38546A51BF6B_e2a6",
+        "Filters": [
+          {
+            "CategoryFilter": {
+              "FilterId": "f_v_W7AEBA092B9F3463BBF8B38546A51BF6B_dd89",
+              "Column": {
+                "DataSetIdentifier": "ds_be36fe8b6e45ff54c6907e8099e259ca",
+                "ColumnName": "object_name"
+              },
+              "Configuration": {
+                "CustomFilterListConfiguration": {
+                  "MatchOperator": "CONTAINS",
+                  "CategoryValues": [
+                    "t_kusu_coexistence_user_err",
+                    "t_kusu_cust_user_prof_chan_err",
+                    "t_kusu_cust_user_profile_err",
+                    "t_kusu_user_err",
+                    "t_kusu_prof_auth_attributes_err",
+                    "t_cbtq_coexistence_user_err",
+                    "t_cbtq_cust_usr_prof_channel_err",
+                    "t_cbtq_cust_user_profile_err",
+                    "t_cbtq_prof_auth_attributes_err",
+                    "t_cbtq_user_err",
+                    "t_cbtq_cust_user_prof_device_err"
+                  ],
+                  "NullOption": "NON_NULLS_ONLY"
+                }
+              }
+            }
+          }
+        ],
+        "ScopeConfiguration": {
+          "SelectedSheets": {
+            "SheetVisualScopingConfigurations": [
+              {
+                "SheetId": "sheet-w04d22be5bf154f10925ea7351dc18302-resumen",
+                "Scope": "SELECTED_VISUALS",
+                "VisualIds": [
+                  "W7AEBA092B9F3463BBF8B38546A51BF6B"
+                ]
+              }
+            ]
+          }
+        },
+        "Status": "ENABLED",
+        "CrossDataset": "SINGLE_DATASET"
+      },
+      {
+        "FilterGroupId": "fg_v_WB396B85D9C1E4C43A412CD06B857D5AB_5826",
+        "Filters": [
+          {
+            "CategoryFilter": {
+              "FilterId": "f_v_WB396B85D9C1E4C43A412CD06B857D5AB_c256",
+              "Column": {
+                "DataSetIdentifier": "ds_be36fe8b6e45ff54c6907e8099e259ca",
+                "ColumnName": "object_name"
+              },
+              "Configuration": {
+                "CustomFilterListConfiguration": {
+                  "MatchOperator": "CONTAINS",
+                  "CategoryValues": [
+                    "t_kusu_coexistence_user_err",
+                    "t_kusu_user_err",
+                    "t_kusu_cust_user_profile_err",
+                    "t_kusu_cust_user_prof_chan_err",
+                    "t_kusu_prof_auth_attributes_err",
+                    "t_cbtq_coexistence_user_err",
+                    "t_cbtq_cust_usr_prof_channel_err",
+                    "t_cbtq_cust_user_profile_err",
+                    "t_cbtq_prof_auth_attributes_err",
+                    "t_cbtq_user_err",
+                    "t_cbtq_cust_user_prof_device_err"
+                  ],
+                  "NullOption": "NON_NULLS_ONLY"
+                }
+              }
+            }
+          }
+        ],
+        "ScopeConfiguration": {
+          "SelectedSheets": {
+            "SheetVisualScopingConfigurations": [
+              {
+                "SheetId": "sheet-w04d22be5bf154f10925ea7351dc18302-resumen",
+                "Scope": "SELECTED_VISUALS",
+                "VisualIds": [
+                  "WB396B85D9C1E4C43A412CD06B857D5AB"
+                ]
+              }
+            ]
+          }
+        },
+        "Status": "ENABLED",
+        "CrossDataset": "SINGLE_DATASET"
+      },
+      {
+        "FilterGroupId": "fg_W01F4AD577BAC42B1A3433EF258539EEC_1240",
+        "Filters": [
+          {
+            "CategoryFilter": {
+              "FilterId": "f_W01F4AD577BAC42B1A3433EF258539EEC_1240",
+              "Column": {
+                "DataSetIdentifier": "ds_be36fe8b6e45ff54c6907e8099e259ca",
+                "ColumnName": "Gf Cutoff Date (Día de la semana)"
+              },
+              "Configuration": {
+                "FilterListConfiguration": {
+                  "MatchOperator": "CONTAINS",
+                  "SelectAllOptions": "FILTER_ALL_VALUES"
+                }
+              }
+            }
+          }
+        ],
+        "ScopeConfiguration": {
+          "SelectedSheets": {
+            "SheetVisualScopingConfigurations": [
+              {
+                "SheetId": "sheet-w04d22be5bf154f10925ea7351dc18302-resumen",
+                "Scope": "ALL_VISUALS"
+              }
+            ]
+          }
+        },
+        "Status": "ENABLED",
+        "CrossDataset": "SINGLE_DATASET"
+      },
+      {
+        "FilterGroupId": "fg_IGK071CABBD8C4F7966B5AA89937FE7AC9C",
+        "Filters": [
+          {
+            "RelativeDatesFilter": {
+              "FilterId": "f_IGK071CABBD8C4F7966B5AA89937FE7AC9C",
+              "Column": {
+                "DataSetIdentifier": "ds_be36fe8b6e45ff54c6907e8099e259ca",
+                "ColumnName": "gf_cutoff_date"
+              },
+              "AnchorDateConfiguration": {
+                "AnchorOption": "NOW"
+              },
+              "RelativeDateType": "LAST",
+              "RelativeDateValue": 3,
+              "TimeGranularity": "YEAR",
+              "NullOption": "NON_NULLS_ONLY"
+            }
+          }
+        ],
+        "ScopeConfiguration": {
+          "SelectedSheets": {
+            "SheetVisualScopingConfigurations": [
+              {
+                "SheetId": "sheet-w04d22be5bf154f10925ea7351dc18302-resumen",
+                "Scope": "ALL_VISUALS"
+              }
+            ]
+          }
+        },
+        "Status": "ENABLED",
+        "CrossDataset": "SINGLE_DATASET"
+      },
+      {
+        "FilterGroupId": "fg_W76043EF89906477896F12952678B6D72",
+        "Filters": [
+          {
+            "CategoryFilter": {
+              "FilterId": "f_W76043EF89906477896F12952678B6D72",
+              "Column": {
+                "DataSetIdentifier": "ds_be36fe8b6e45ff54c6907e8099e259ca",
+                "ColumnName": "user_local_id_format_type"
+              },
+              "Configuration": {
+                "FilterListConfiguration": {
+                  "MatchOperator": "CONTAINS",
+                  "SelectAllOptions": "FILTER_ALL_VALUES"
+                }
+              }
+            }
+          }
+        ],
+        "ScopeConfiguration": {
+          "SelectedSheets": {
+            "SheetVisualScopingConfigurations": [
+              {
+                "SheetId": "sheet-w04d22be5bf154f10925ea7351dc18302-resumen",
+                "Scope": "ALL_VISUALS"
+              }
+            ]
+          }
+        },
+        "Status": "ENABLED",
+        "CrossDataset": "SINGLE_DATASET"
+      },
+      {
+        "FilterGroupId": "fg_W6735D2B30091401A9904576844509662",
+        "Filters": [
+          {
+            "CategoryFilter": {
+              "FilterId": "f_W6735D2B30091401A9904576844509662",
+              "Column": {
+                "DataSetIdentifier": "ds_be36fe8b6e45ff54c6907e8099e259ca",
+                "ColumnName": "estado_usuario"
+              },
+              "Configuration": {
+                "FilterListConfiguration": {
+                  "MatchOperator": "CONTAINS",
+                  "SelectAllOptions": "FILTER_ALL_VALUES"
+                }
+              }
+            }
+          }
+        ],
+        "ScopeConfiguration": {
+          "SelectedSheets": {
+            "SheetVisualScopingConfigurations": [
+              {
+                "SheetId": "sheet-w04d22be5bf154f10925ea7351dc18302-resumen",
+                "Scope": "ALL_VISUALS"
+              }
+            ]
+          }
+        },
+        "Status": "ENABLED",
+        "CrossDataset": "SINGLE_DATASET"
+      }
+    ],
+    "AnalysisDefaults": {
+      "DefaultNewSheetConfiguration": {
+        "InteractiveLayoutConfiguration": {
+          "FreeForm": {
+            "CanvasSizeOptions": {
+              "ScreenCanvasSizeOptions": {
+                "OptimizedViewPortWidth": "1600px"
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "ThemeArn": "arn:aws:quicksight:us-east-1:258827140833:theme/theme-bbva-corporate",
+  "Permissions": [
+    {
+      "Principal": "arn:aws:quicksight:us-east-1:258827140833:user/default/AWSReservedSSO_PowerUserAccess_8d5513c8215c6d44/emiliano.rodriguez@bluetab.net",
+      "Actions": [
+        "quicksight:RestoreAnalysis",
+        "quicksight:UpdateAnalysisPermissions",
+        "quicksight:DeleteAnalysis",
+        "quicksight:DescribeAnalysisPermissions",
+        "quicksight:QueryAnalysis",
+        "quicksight:UpdateAnalysis",
+        "quicksight:DescribeAnalysis"
+      ]
+    },
+    {
+      "Principal": "arn:aws:quicksight:us-east-1:258827140833:user/default/AWSReservedSSO_PowerUserAccess_8d5513c8215c6d44/luis.sanchez@bluetab.net",
+      "Actions": [
+        "quicksight:RestoreAnalysis",
+        "quicksight:UpdateAnalysisPermissions",
+        "quicksight:DeleteAnalysis",
+        "quicksight:DescribeAnalysisPermissions",
+        "quicksight:QueryAnalysis",
+        "quicksight:UpdateAnalysis",
+        "quicksight:DescribeAnalysis"
+      ]
+    },
+    {
+      "Principal": "arn:aws:quicksight:us-east-1:258827140833:user/default/AWSReservedSSO_PowerUserAccess_8d5513c8215c6d44/cesar.apaico@bluetab.net",
+      "Actions": [
+        "quicksight:RestoreAnalysis",
+        "quicksight:UpdateAnalysisPermissions",
+        "quicksight:DeleteAnalysis",
+        "quicksight:DescribeAnalysisPermissions",
+        "quicksight:QueryAnalysis",
+        "quicksight:UpdateAnalysis",
+        "quicksight:DescribeAnalysis"
+      ]
+    }
+  ]
+}

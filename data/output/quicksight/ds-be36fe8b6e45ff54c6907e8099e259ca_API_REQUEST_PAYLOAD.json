@@ -1,0 +1,132 @@
+{
+  "AwsAccountId": "258827140833",
+  "DataSetId": "ds-be36fe8b6e45ff54c6907e8099e259ca",
+  "Name": "cb_pg_engi_alpha_errors_canales_v3",
+  "PhysicalTableMap": {
+    "TablaFisicaMSTR": {
+      "CustomSql": {
+        "DataSourceArn": "arn:aws:quicksight:us-east-1:258827140833:datasource/dbe1e65e-ec67-4b6b-a1a7-702efa423934",
+        "Name": "CustomSQL_MSTR",
+        "SqlQuery": "select \"application_unit_id\",\n          \"count\",\n          \"estado_usuario\",\n          \"gf_cutoff_date\",\n          \"object_name\",\n          \"record_update_type\",\n          \"user_local_id_format_type\",\n          \"user_status_type\"\nfrom   \"public\".\"t_engi_alpha_errors_canales_v2\"",
+        "Columns": [
+          {
+            "Name": "application_unit_id",
+            "Type": "STRING"
+          },
+          {
+            "Name": "estado_usuario",
+            "Type": "STRING"
+          },
+          {
+            "Name": "gf_cutoff_date",
+            "Type": "DATETIME"
+          },
+          {
+            "Name": "object_name",
+            "Type": "STRING"
+          },
+          {
+            "Name": "record_update_type",
+            "Type": "STRING"
+          },
+          {
+            "Name": "user_local_id_format_type",
+            "Type": "STRING"
+          },
+          {
+            "Name": "user_status_type",
+            "Type": "STRING"
+          },
+          {
+            "Name": "count",
+            "Type": "INTEGER"
+          }
+        ]
+      }
+    }
+  },
+  "LogicalTableMap": {
+    "TablaLogicaMSTR": {
+      "Alias": "Datos_Reporte",
+      "Source": {
+        "PhysicalTableId": "TablaFisicaMSTR"
+      },
+      "DataTransforms": [
+        {
+          "CreateColumnsOperation": {
+            "Columns": [
+              {
+                "ColumnName": "Gf Cutoff Date (Día de la semana)",
+                "ColumnId": "calc_83745e3d7e4c",
+                "Expression": "extract('WD', {gf_cutoff_date})"
+              }
+            ]
+          }
+        },
+        {
+          "ProjectOperation": {
+            "ProjectedColumns": [
+              "application_unit_id",
+              "estado_usuario",
+              "gf_cutoff_date",
+              "object_name",
+              "record_update_type",
+              "user_local_id_format_type",
+              "user_status_type",
+              "count",
+              "Gf Cutoff Date (Día de la semana)"
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "ImportMode": "DIRECT_QUERY",
+  "Permissions": [
+    {
+      "Principal": "arn:aws:quicksight:us-east-1:258827140833:user/default/AWSReservedSSO_PowerUserAccess_8d5513c8215c6d44/emiliano.rodriguez@bluetab.net",
+      "Actions": [
+        "quicksight:DescribeDataSet",
+        "quicksight:DescribeDataSetPermissions",
+        "quicksight:PassDataSet",
+        "quicksight:DescribeIngestion",
+        "quicksight:ListIngestions",
+        "quicksight:UpdateDataSet",
+        "quicksight:DeleteDataSet",
+        "quicksight:CreateIngestion",
+        "quicksight:CancelIngestion",
+        "quicksight:UpdateDataSetPermissions"
+      ]
+    },
+    {
+      "Principal": "arn:aws:quicksight:us-east-1:258827140833:user/default/AWSReservedSSO_PowerUserAccess_8d5513c8215c6d44/luis.sanchez@bluetab.net",
+      "Actions": [
+        "quicksight:DescribeDataSet",
+        "quicksight:DescribeDataSetPermissions",
+        "quicksight:PassDataSet",
+        "quicksight:DescribeIngestion",
+        "quicksight:ListIngestions",
+        "quicksight:UpdateDataSet",
+        "quicksight:DeleteDataSet",
+        "quicksight:CreateIngestion",
+        "quicksight:CancelIngestion",
+        "quicksight:UpdateDataSetPermissions"
+      ]
+    },
+    {
+      "Principal": "arn:aws:quicksight:us-east-1:258827140833:user/default/AWSReservedSSO_PowerUserAccess_8d5513c8215c6d44/cesar.apaico@bluetab.net",
+      "Actions": [
+        "quicksight:DescribeDataSet",
+        "quicksight:DescribeDataSetPermissions",
+        "quicksight:PassDataSet",
+        "quicksight:DescribeIngestion",
+        "quicksight:ListIngestions",
+        "quicksight:UpdateDataSet",
+        "quicksight:DeleteDataSet",
+        "quicksight:CreateIngestion",
+        "quicksight:CancelIngestion",
+        "quicksight:UpdateDataSetPermissions"
+      ]
+    }
+  ]
+}

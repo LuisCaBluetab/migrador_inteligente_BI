@@ -1,0 +1,1612 @@
+{
+  "AwsAccountId": "258827140833",
+  "AnalysisId": "an-ficha-cliente-360---liabilities---cm--adq--",
+  "Name": "Análisis Migrado - Ficha_Cliente_360_-_Liabilities_&_CM_(Adq.)",
+  "Definition": {
+    "DataSetIdentifierDeclarations": [
+      {
+        "Identifier": "ds_d0e66686f449e7fdddef53945a185dd0",
+        "DataSetArn": "arn:aws:quicksight:us-east-1:258827140833:dataset/ds-d0e66686f449e7fdddef53945a185dd0"
+      }
+    ],
+    "Sheets": [
+      {
+        "SheetId": "sheet-k36-prueba",
+        "Name": "Capítulo_K36 - Prueba",
+        "Visuals": [
+          {
+            "CustomContentVisual": {
+              "VisualId": "logo_bbva_947bcd",
+              "DataSetIdentifier": "ds_d0e66686f449e7fdddef53945a185dd0",
+              "Title": {
+                "Visibility": "HIDDEN"
+              },
+              "ChartConfiguration": {
+                "ContentUrl": "https://cdn.worldvectorlogo.com/logos/bbva-2.svg",
+                "ContentType": "IMAGE"
+              }
+            }
+          },
+          {
+            "TableVisual": {
+              "VisualId": "K3169AA5DAB45ADBBCD7ABDAEC79C4243",
+              "Title": {
+                "Visibility": "VISIBLE",
+                "FormatText": {
+                  "PlainText": "Gráfico de cuadrícula106"
+                }
+              },
+              "ChartConfiguration": {
+                "FieldWells": {
+                  "TableAggregatedFieldWells": {
+                    "GroupBy": [
+                      {
+                        "DateDimensionField": {
+                          "FieldId": "dim_4968eb4a",
+                          "Column": {
+                            "DataSetIdentifier": "ds_d0e66686f449e7fdddef53945a185dd0",
+                            "ColumnName": "months"
+                          },
+                          "DateGranularity": "DAY"
+                        }
+                      }
+                    ],
+                    "Values": [
+                      {
+                        "NumericalMeasureField": {
+                          "FieldId": "meas_494d224e",
+                          "Column": {
+                            "DataSetIdentifier": "ds_d0e66686f449e7fdddef53945a185dd0",
+                            "ColumnName": "count(commerce_id)"
+                          },
+                          "AggregationFunction": {
+                            "SimpleNumericalAggregation": "SUM"
+                          }
+                        }
+                      }
+                    ]
+                  }
+                },
+                "TableOptions": {
+                  "RowAlternateColorOptions": {
+                    "Status": "DISABLED"
+                  }
+                }
+              }
+            }
+          },
+          {
+            "TableVisual": {
+              "VisualId": "W6466084B4B324F02A425CB24C0B9EBCA",
+              "Title": {
+                "Visibility": "VISIBLE",
+                "FormatText": {
+                  "PlainText": "GridGraph646"
+                }
+              },
+              "ChartConfiguration": {
+                "FieldWells": {
+                  "TableAggregatedFieldWells": {
+                    "GroupBy": [
+                      {
+                        "DateDimensionField": {
+                          "FieldId": "dim_7c0ab89b",
+                          "Column": {
+                            "DataSetIdentifier": "ds_d0e66686f449e7fdddef53945a185dd0",
+                            "ColumnName": "months"
+                          },
+                          "DateGranularity": "DAY"
+                        }
+                      },
+                      {
+                        "CategoricalDimensionField": {
+                          "FieldId": "dim_d88d6c79",
+                          "Column": {
+                            "DataSetIdentifier": "ds_d0e66686f449e7fdddef53945a185dd0",
+                            "ColumnName": "Brand"
+                          }
+                        }
+                      },
+                      {
+                        "CategoricalDimensionField": {
+                          "FieldId": "dim_59c7e455",
+                          "Column": {
+                            "DataSetIdentifier": "ds_d0e66686f449e7fdddef53945a185dd0",
+                            "ColumnName": "final_type"
+                          }
+                        }
+                      },
+                      {
+                        "CategoricalDimensionField": {
+                          "FieldId": "dim_254a6167",
+                          "Column": {
+                            "DataSetIdentifier": "ds_d0e66686f449e7fdddef53945a185dd0",
+                            "ColumnName": "MEDIO DE VENTA"
+                          }
+                        }
+                      },
+                      {
+                        "CategoricalDimensionField": {
+                          "FieldId": "dim_e676a5cd",
+                          "Column": {
+                            "DataSetIdentifier": "ds_d0e66686f449e7fdddef53945a185dd0",
+                            "ColumnName": "tipo_nacion"
+                          }
+                        }
+                      }
+                    ],
+                    "Values": [
+                      {
+                        "NumericalMeasureField": {
+                          "FieldId": "meas_f0b2da8c",
+                          "Column": {
+                            "DataSetIdentifier": "ds_d0e66686f449e7fdddef53945a185dd0",
+                            "ColumnName": "Avg (Avg(fee Per))"
+                          }
+                        }
+                      },
+                      {
+                        "NumericalMeasureField": {
+                          "FieldId": "meas_3dc7064e",
+                          "Column": {
+                            "DataSetIdentifier": "ds_d0e66686f449e7fdddef53945a185dd0",
+                            "ColumnName": "count(commerce_id)"
+                          },
+                          "AggregationFunction": {
+                            "SimpleNumericalAggregation": "SUM"
+                          }
+                        }
+                      },
+                      {
+                        "CategoricalMeasureField": {
+                          "FieldId": "meas_b20a20d5",
+                          "Column": {
+                            "DataSetIdentifier": "ds_d0e66686f449e7fdddef53945a185dd0",
+                            "ColumnName": "ticket_medio"
+                          },
+                          "AggregationFunction": "COUNT"
+                        }
+                      }
+                    ]
+                  }
+                },
+                "TableOptions": {
+                  "RowAlternateColorOptions": {
+                    "Status": "DISABLED"
+                  }
+                }
+              }
+            }
+          },
+          {
+            "TableVisual": {
+              "VisualId": "WDDB586FD5A4B49399482E18A7ABBA8ED",
+              "Title": {
+                "Visibility": "VISIBLE",
+                "FormatText": {
+                  "PlainText": "GridGraphddb"
+                }
+              },
+              "ChartConfiguration": {
+                "FieldWells": {
+                  "TableAggregatedFieldWells": {
+                    "GroupBy": [
+                      {
+                        "DateDimensionField": {
+                          "FieldId": "dim_00713802",
+                          "Column": {
+                            "DataSetIdentifier": "ds_d0e66686f449e7fdddef53945a185dd0",
+                            "ColumnName": "months"
+                          },
+                          "DateGranularity": "DAY"
+                        }
+                      },
+                      {
+                        "CategoricalDimensionField": {
+                          "FieldId": "dim_376e7c3e",
+                          "Column": {
+                            "DataSetIdentifier": "ds_d0e66686f449e7fdddef53945a185dd0",
+                            "ColumnName": "Brand"
+                          }
+                        }
+                      },
+                      {
+                        "CategoricalDimensionField": {
+                          "FieldId": "dim_afa6227c",
+                          "Column": {
+                            "DataSetIdentifier": "ds_d0e66686f449e7fdddef53945a185dd0",
+                            "ColumnName": "MEDIO DE VENTA"
+                          }
+                        }
+                      },
+                      {
+                        "CategoricalDimensionField": {
+                          "FieldId": "dim_2cd27f80",
+                          "Column": {
+                            "DataSetIdentifier": "ds_d0e66686f449e7fdddef53945a185dd0",
+                            "ColumnName": "tipo_nacion"
+                          }
+                        }
+                      }
+                    ],
+                    "Values": [
+                      {
+                        "NumericalMeasureField": {
+                          "FieldId": "meas_43139725",
+                          "Column": {
+                            "DataSetIdentifier": "ds_d0e66686f449e7fdddef53945a185dd0",
+                            "ColumnName": "avg(fee_per)"
+                          },
+                          "AggregationFunction": {
+                            "SimpleNumericalAggregation": "SUM"
+                          }
+                        }
+                      },
+                      {
+                        "CategoricalMeasureField": {
+                          "FieldId": "meas_837d3f8d",
+                          "Column": {
+                            "DataSetIdentifier": "ds_d0e66686f449e7fdddef53945a185dd0",
+                            "ColumnName": "ticket_medio"
+                          },
+                          "AggregationFunction": "COUNT"
+                        }
+                      }
+                    ]
+                  }
+                },
+                "TableOptions": {
+                  "RowAlternateColorOptions": {
+                    "Status": "DISABLED"
+                  }
+                }
+              }
+            }
+          },
+          {
+            "TableVisual": {
+              "VisualId": "WFF459698BF5B471C9972278F00B7827F",
+              "Title": {
+                "Visibility": "VISIBLE",
+                "FormatText": {
+                  "PlainText": "GridGraphff4"
+                }
+              },
+              "ChartConfiguration": {
+                "FieldWells": {
+                  "TableAggregatedFieldWells": {
+                    "GroupBy": [
+                      {
+                        "DateDimensionField": {
+                          "FieldId": "dim_10978c1e",
+                          "Column": {
+                            "DataSetIdentifier": "ds_d0e66686f449e7fdddef53945a185dd0",
+                            "ColumnName": "months"
+                          },
+                          "DateGranularity": "DAY"
+                        }
+                      },
+                      {
+                        "CategoricalDimensionField": {
+                          "FieldId": "dim_25ffab9f",
+                          "Column": {
+                            "DataSetIdentifier": "ds_d0e66686f449e7fdddef53945a185dd0",
+                            "ColumnName": "Brand"
+                          }
+                        }
+                      },
+                      {
+                        "CategoricalDimensionField": {
+                          "FieldId": "dim_57c63df1",
+                          "Column": {
+                            "DataSetIdentifier": "ds_d0e66686f449e7fdddef53945a185dd0",
+                            "ColumnName": "MEDIO DE VENTA"
+                          }
+                        }
+                      },
+                      {
+                        "CategoricalDimensionField": {
+                          "FieldId": "dim_5859c1f6",
+                          "Column": {
+                            "DataSetIdentifier": "ds_d0e66686f449e7fdddef53945a185dd0",
+                            "ColumnName": "tipo_nacion"
+                          }
+                        }
+                      }
+                    ],
+                    "Values": [
+                      {
+                        "NumericalMeasureField": {
+                          "FieldId": "meas_4aa62e14",
+                          "Column": {
+                            "DataSetIdentifier": "ds_d0e66686f449e7fdddef53945a185dd0",
+                            "ColumnName": "avg(fee_per)"
+                          },
+                          "AggregationFunction": {
+                            "SimpleNumericalAggregation": "SUM"
+                          }
+                        }
+                      },
+                      {
+                        "CategoricalMeasureField": {
+                          "FieldId": "meas_b9adf80c",
+                          "Column": {
+                            "DataSetIdentifier": "ds_d0e66686f449e7fdddef53945a185dd0",
+                            "ColumnName": "ticket_medio"
+                          },
+                          "AggregationFunction": "COUNT"
+                        }
+                      }
+                    ]
+                  }
+                },
+                "TableOptions": {
+                  "RowAlternateColorOptions": {
+                    "Status": "DISABLED"
+                  }
+                }
+              }
+            }
+          },
+          {
+            "InsightVisual": {
+              "VisualId": "WA3D9C04E28F947D485AD834B84DE8E6D",
+              "DataSetIdentifier": "ds_d0e66686f449e7fdddef53945a185dd0",
+              "Title": {
+                "Visibility": "HIDDEN"
+              },
+              "Subtitle": {
+                "Visibility": "VISIBLE",
+                "FormatText": {
+                  "PlainText": "GTB Client 360"
+                }
+              }
+            }
+          },
+          {
+            "InsightVisual": {
+              "VisualId": "W7CE2D153B620444A953CCAC608EED998",
+              "DataSetIdentifier": "ds_d0e66686f449e7fdddef53945a185dd0",
+              "Title": {
+                "Visibility": "HIDDEN"
+              },
+              "Subtitle": {
+                "Visibility": "VISIBLE",
+                "FormatText": {
+                  "PlainText": "Office:"
+                }
+              }
+            }
+          },
+          {
+            "InsightVisual": {
+              "VisualId": "W3D3E980418524720BF4397BA4BEBFA4B",
+              "DataSetIdentifier": "ds_d0e66686f449e7fdddef53945a185dd0",
+              "Title": {
+                "Visibility": "HIDDEN"
+              },
+              "Subtitle": {
+                "Visibility": "VISIBLE",
+                "FormatText": {
+                  "PlainText": "Transactional Banker:"
+                }
+              }
+            }
+          },
+          {
+            "InsightVisual": {
+              "VisualId": "WB0745A886C9D44768CEBFE6A23E3BBC3",
+              "DataSetIdentifier": "ds_d0e66686f449e7fdddef53945a185dd0",
+              "Title": {
+                "Visibility": "HIDDEN"
+              },
+              "Subtitle": {
+                "Visibility": "VISIBLE",
+                "FormatText": {
+                  "PlainText": "Sector:"
+                }
+              }
+            }
+          },
+          {
+            "InsightVisual": {
+              "VisualId": "W612FDAAB62714C429B6125AE32A1D982",
+              "DataSetIdentifier": "ds_d0e66686f449e7fdddef53945a185dd0",
+              "Title": {
+                "Visibility": "HIDDEN"
+              },
+              "Subtitle": {
+                "Visibility": "VISIBLE",
+                "FormatText": {
+                  "PlainText": "Group:"
+                }
+              }
+            }
+          },
+          {
+            "InsightVisual": {
+              "VisualId": "WC246F301E5F94B868A180A3FB9EEC1B8",
+              "DataSetIdentifier": "ds_d0e66686f449e7fdddef53945a185dd0",
+              "Title": {
+                "Visibility": "HIDDEN"
+              },
+              "Subtitle": {
+                "Visibility": "VISIBLE",
+                "FormatText": {
+                  "PlainText": "Client:"
+                }
+              }
+            }
+          },
+          {
+            "InsightVisual": {
+              "VisualId": "W7FEE7E5FAAC845CBAF6A67E72F994BCF",
+              "DataSetIdentifier": "ds_d0e66686f449e7fdddef53945a185dd0",
+              "Title": {
+                "Visibility": "HIDDEN"
+              },
+              "Subtitle": {
+                "Visibility": "VISIBLE",
+                "FormatText": {
+                  "PlainText": "Cash Banker:"
+                }
+              }
+            }
+          },
+          {
+            "InsightVisual": {
+              "VisualId": "W0F8A3285EB4D44A3B8AFFBACB160F8EB",
+              "DataSetIdentifier": "ds_d0e66686f449e7fdddef53945a185dd0",
+              "Title": {
+                "Visibility": "HIDDEN"
+              },
+              "Subtitle": {
+                "Visibility": "VISIBLE",
+                "FormatText": {
+                  "PlainText": "Click on links to navigate"
+                }
+              }
+            }
+          },
+          {
+            "InsightVisual": {
+              "VisualId": "W738ADFF145564FE397784D5F767E8B47",
+              "DataSetIdentifier": "ds_d0e66686f449e7fdddef53945a185dd0",
+              "Title": {
+                "Visibility": "HIDDEN"
+              },
+              "Subtitle": {
+                "Visibility": "VISIBLE",
+                "FormatText": {
+                  "PlainText": "Liabilities &amp; CM"
+                }
+              }
+            }
+          },
+          {
+            "InsightVisual": {
+              "VisualId": "WFB2DB072EBFA4473AA9DBD3A988974A7",
+              "DataSetIdentifier": "ds_d0e66686f449e7fdddef53945a185dd0",
+              "Title": {
+                "Visibility": "HIDDEN"
+              },
+              "Subtitle": {
+                "Visibility": "VISIBLE",
+                "FormatText": {
+                  "PlainText": "Assets<br />(WC + GTF)"
+                }
+              }
+            }
+          },
+          {
+            "InsightVisual": {
+              "VisualId": "WEB3ED00E98B3418B9D44EB703CFEF1CD",
+              "DataSetIdentifier": "ds_d0e66686f449e7fdddef53945a185dd0",
+              "Title": {
+                "Visibility": "HIDDEN"
+              },
+              "Subtitle": {
+                "Visibility": "VISIBLE",
+                "FormatText": {
+                  "PlainText": "Finance"
+                }
+              }
+            }
+          },
+          {
+            "InsightVisual": {
+              "VisualId": "WC032AB31A1734E1AAB9EA45F04D16215",
+              "DataSetIdentifier": "ds_d0e66686f449e7fdddef53945a185dd0",
+              "Title": {
+                "Visibility": "HIDDEN"
+              },
+              "Subtitle": {
+                "Visibility": "VISIBLE",
+                "FormatText": {
+                  "PlainText": "Recommendations"
+                }
+              }
+            }
+          },
+          {
+            "InsightVisual": {
+              "VisualId": "WC89829261C8A4A37BA3A2D1125768049",
+              "DataSetIdentifier": "ds_d0e66686f449e7fdddef53945a185dd0",
+              "Title": {
+                "Visibility": "HIDDEN"
+              },
+              "Subtitle": {
+                "Visibility": "VISIBLE",
+                "FormatText": {
+                  "PlainText": "Alerts"
+                }
+              }
+            }
+          },
+          {
+            "InsightVisual": {
+              "VisualId": "WD4B32BC91DB9499C8DD46A0150480BC9",
+              "DataSetIdentifier": "ds_d0e66686f449e7fdddef53945a185dd0",
+              "Title": {
+                "Visibility": "HIDDEN"
+              },
+              "Subtitle": {
+                "Visibility": "VISIBLE",
+                "FormatText": {
+                  "PlainText": "Commercial Intelligence"
+                }
+              }
+            }
+          },
+          {
+            "InsightVisual": {
+              "VisualId": "W4C6B0963D60D4938826A231F3C723469",
+              "DataSetIdentifier": "ds_d0e66686f449e7fdddef53945a185dd0",
+              "Title": {
+                "Visibility": "HIDDEN"
+              },
+              "Subtitle": {
+                "Visibility": "VISIBLE",
+                "FormatText": {
+                  "PlainText": "Text4c6"
+                }
+              }
+            }
+          },
+          {
+            "InsightVisual": {
+              "VisualId": "WE9F8B532085545E4B0FCCAB6E139C68F",
+              "DataSetIdentifier": "ds_d0e66686f449e7fdddef53945a185dd0",
+              "Title": {
+                "Visibility": "HIDDEN"
+              },
+              "Subtitle": {
+                "Visibility": "VISIBLE",
+                "FormatText": {
+                  "PlainText": "Overview"
+                }
+              }
+            }
+          },
+          {
+            "InsightVisual": {
+              "VisualId": "WE74ABDFC690544D89D59E45457CA882E",
+              "DataSetIdentifier": "ds_d0e66686f449e7fdddef53945a185dd0",
+              "Title": {
+                "Visibility": "HIDDEN"
+              },
+              "Subtitle": {
+                "Visibility": "VISIBLE",
+                "FormatText": {
+                  "PlainText": "Product"
+                }
+              }
+            }
+          },
+          {
+            "InsightVisual": {
+              "VisualId": "IGKA8530AD5DF47DE6990E753A96D6FBBF7",
+              "DataSetIdentifier": "ds_d0e66686f449e7fdddef53945a185dd0",
+              "Title": {
+                "Visibility": "HIDDEN"
+              },
+              "Subtitle": {
+                "Visibility": "VISIBLE",
+                "FormatText": {
+                  "PlainText": "Transactions"
+                }
+              }
+            }
+          },
+          {
+            "InsightVisual": {
+              "VisualId": "IGK00067B418E42AC2732BB90BF2E091C4C",
+              "DataSetIdentifier": "ds_d0e66686f449e7fdddef53945a185dd0",
+              "Title": {
+                "Visibility": "HIDDEN"
+              },
+              "Subtitle": {
+                "Visibility": "VISIBLE",
+                "FormatText": {
+                  "PlainText": "Avg Ticket"
+                }
+              }
+            }
+          },
+          {
+            "InsightVisual": {
+              "VisualId": "W78EF6D92EA1243FC90BF3F1F20B11548",
+              "DataSetIdentifier": "ds_d0e66686f449e7fdddef53945a185dd0",
+              "Title": {
+                "Visibility": "HIDDEN"
+              },
+              "Subtitle": {
+                "Visibility": "VISIBLE",
+                "FormatText": {
+                  "PlainText": "Channel"
+                }
+              }
+            }
+          },
+          {
+            "InsightVisual": {
+              "VisualId": "W0D2A5F0CD26E472E903A1CAC7EB2ED61",
+              "DataSetIdentifier": "ds_d0e66686f449e7fdddef53945a185dd0",
+              "Title": {
+                "Visibility": "HIDDEN"
+              },
+              "Subtitle": {
+                "Visibility": "VISIBLE",
+                "FormatText": {
+                  "PlainText": "Red Type"
+                }
+              }
+            }
+          },
+          {
+            "EmptyVisual": {
+              "VisualId": "W1ADE0D32408F4B59BF92D467A8A8EFE2",
+              "DataSetIdentifier": "ds_d0e66686f449e7fdddef53945a185dd0"
+            }
+          },
+          {
+            "EmptyVisual": {
+              "VisualId": "W08A6687A6ACF4C58B421C1ECB0F9D364",
+              "DataSetIdentifier": "ds_d0e66686f449e7fdddef53945a185dd0"
+            }
+          },
+          {
+            "InsightVisual": {
+              "VisualId": "IGKBBB37B776641668782AB3099DD08902D",
+              "DataSetIdentifier": "ds_d0e66686f449e7fdddef53945a185dd0",
+              "Title": {
+                "Visibility": "HIDDEN"
+              },
+              "Subtitle": {
+                "Visibility": "VISIBLE",
+                "FormatText": {
+                  "PlainText": "Transactions"
+                }
+              }
+            }
+          },
+          {
+            "InsightVisual": {
+              "VisualId": "WB5238CE4CBCE480C868284A70FDBCEFC",
+              "DataSetIdentifier": "ds_d0e66686f449e7fdddef53945a185dd0",
+              "Title": {
+                "Visibility": "HIDDEN"
+              },
+              "Subtitle": {
+                "Visibility": "VISIBLE",
+                "FormatText": {
+                  "PlainText": "Revenues"
+                }
+              }
+            }
+          },
+          {
+            "InsightVisual": {
+              "VisualId": "W61CDCD452C87445A95B04E714FD57E2D",
+              "DataSetIdentifier": "ds_d0e66686f449e7fdddef53945a185dd0",
+              "Title": {
+                "Visibility": "HIDDEN"
+              },
+              "Subtitle": {
+                "Visibility": "VISIBLE",
+                "FormatText": {
+                  "PlainText": "Expenses"
+                }
+              }
+            }
+          },
+          {
+            "InsightVisual": {
+              "VisualId": "WC0A7A906F2784784B5AC82ECEC703766",
+              "DataSetIdentifier": "ds_d0e66686f449e7fdddef53945a185dd0",
+              "Title": {
+                "Visibility": "HIDDEN"
+              },
+              "Subtitle": {
+                "Visibility": "VISIBLE",
+                "FormatText": {
+                  "PlainText": "Volume"
+                }
+              }
+            }
+          },
+          {
+            "InsightVisual": {
+              "VisualId": "W2943B646E24F45FDBAA8E8437D308631",
+              "DataSetIdentifier": "ds_d0e66686f449e7fdddef53945a185dd0",
+              "Title": {
+                "Visibility": "HIDDEN"
+              },
+              "Subtitle": {
+                "Visibility": "VISIBLE",
+                "FormatText": {
+                  "PlainText": "Acquiring Services"
+                }
+              }
+            }
+          },
+          {
+            "InsightVisual": {
+              "VisualId": "WF7AA6C0325004D67BAF0C66E59B51E47",
+              "DataSetIdentifier": "ds_d0e66686f449e7fdddef53945a185dd0",
+              "Title": {
+                "Visibility": "HIDDEN"
+              },
+              "Subtitle": {
+                "Visibility": "VISIBLE",
+                "FormatText": {
+                  "PlainText": "Source Data"
+                }
+              }
+            }
+          },
+          {
+            "InsightVisual": {
+              "VisualId": "W333508F9A90C4D71861A81978CF33F33",
+              "DataSetIdentifier": "ds_d0e66686f449e7fdddef53945a185dd0",
+              "Title": {
+                "Visibility": "HIDDEN"
+              },
+              "Subtitle": {
+                "Visibility": "VISIBLE",
+                "FormatText": {
+                  "PlainText": "Data as of&nbsp; 2026-03"
+                }
+              }
+            }
+          },
+          {
+            "EmptyVisual": {
+              "VisualId": "WD5C79B44D6AE41E9B44BD7B222A57EBF",
+              "DataSetIdentifier": "ds_d0e66686f449e7fdddef53945a185dd0"
+            }
+          },
+          {
+            "InsightVisual": {
+              "VisualId": "IGK622EBBC6FD4A24C1858E3993B0AC8C1C",
+              "DataSetIdentifier": "ds_d0e66686f449e7fdddef53945a185dd0",
+              "Title": {
+                "Visibility": "HIDDEN"
+              },
+              "Subtitle": {
+                "Visibility": "VISIBLE",
+                "FormatText": {
+                  "PlainText": "IVAN YAÑEZ PADILLA"
+                }
+              }
+            }
+          },
+          {
+            "InsightVisual": {
+              "VisualId": "IGK7495FE0D394ACFF4A2FD0791D6268B02",
+              "DataSetIdentifier": "ds_d0e66686f449e7fdddef53945a185dd0",
+              "Title": {
+                "Visibility": "HIDDEN"
+              },
+              "Subtitle": {
+                "Visibility": "VISIBLE",
+                "FormatText": {
+                  "PlainText": "Global Transaction Banking"
+                }
+              }
+            }
+          },
+          {
+            "InsightVisual": {
+              "VisualId": "IGK1B04C60ADD46D011FED47EA279B483D4",
+              "DataSetIdentifier": "ds_d0e66686f449e7fdddef53945a185dd0",
+              "Title": {
+                "Visibility": "HIDDEN"
+              },
+              "Subtitle": {
+                "Visibility": "VISIBLE",
+                "FormatText": {
+                  "PlainText": "Advanced Analytics Global Tools"
+                }
+              }
+            }
+          },
+          {
+            "InsightVisual": {
+              "VisualId": "IGKC78971DCAC43E769173A4C96DEAE647E",
+              "DataSetIdentifier": "ds_d0e66686f449e7fdddef53945a185dd0",
+              "Title": {
+                "Visibility": "HIDDEN"
+              },
+              "Subtitle": {
+                "Visibility": "VISIBLE",
+                "FormatText": {
+                  "PlainText": "Cash<br />Management"
+                }
+              }
+            }
+          },
+          {
+            "InsightVisual": {
+              "VisualId": "IGKD4063062D440EBFBB1D6C18F3DB96A39",
+              "DataSetIdentifier": "ds_d0e66686f449e7fdddef53945a185dd0",
+              "Title": {
+                "Visibility": "HIDDEN"
+              },
+              "Subtitle": {
+                "Visibility": "VISIBLE",
+                "FormatText": {
+                  "PlainText": "Working Capital<br />&amp;<br />Trade Finance"
+                }
+              }
+            }
+          },
+          {
+            "InsightVisual": {
+              "VisualId": "IGKC919490BF44B0A60C0C313A9AB02B514",
+              "DataSetIdentifier": "ds_d0e66686f449e7fdddef53945a185dd0",
+              "Title": {
+                "Visibility": "HIDDEN"
+              },
+              "Subtitle": {
+                "Visibility": "VISIBLE",
+                "FormatText": {
+                  "PlainText": "Commercial<br />Plans"
+                }
+              }
+            }
+          },
+          {
+            "InsightVisual": {
+              "VisualId": "IGK2025BC3B894A929BFCFEDEAF471F63B4",
+              "DataSetIdentifier": "ds_d0e66686f449e7fdddef53945a185dd0",
+              "Title": {
+                "Visibility": "HIDDEN"
+              },
+              "Subtitle": {
+                "Visibility": "VISIBLE",
+                "FormatText": {
+                  "PlainText": "Indicator<br />Dashboards"
+                }
+              }
+            }
+          },
+          {
+            "InsightVisual": {
+              "VisualId": "IGK78DAE1C94747336F8F076AA70640025E",
+              "DataSetIdentifier": "ds_d0e66686f449e7fdddef53945a185dd0",
+              "Title": {
+                "Visibility": "HIDDEN"
+              },
+              "Subtitle": {
+                "Visibility": "VISIBLE",
+                "FormatText": {
+                  "PlainText": "Texto6b8"
+                }
+              }
+            }
+          },
+          {
+            "InsightVisual": {
+              "VisualId": "IGK9CD9B08DBD49563A40250A85C3D7A5F1",
+              "DataSetIdentifier": "ds_d0e66686f449e7fdddef53945a185dd0",
+              "Title": {
+                "Visibility": "HIDDEN"
+              },
+              "Subtitle": {
+                "Visibility": "VISIBLE",
+                "FormatText": {
+                  "PlainText": "Texto6a6"
+                }
+              }
+            }
+          },
+          {
+            "InsightVisual": {
+              "VisualId": "IGK872625DE354110A17736FE957054F5F4",
+              "DataSetIdentifier": "ds_d0e66686f449e7fdddef53945a185dd0",
+              "Title": {
+                "Visibility": "HIDDEN"
+              },
+              "Subtitle": {
+                "Visibility": "VISIBLE",
+                "FormatText": {
+                  "PlainText": "Textof0f"
+                }
+              }
+            }
+          },
+          {
+            "InsightVisual": {
+              "VisualId": "IGKF42AF7C0B14E218CC4A2939D5A5C6599",
+              "DataSetIdentifier": "ds_d0e66686f449e7fdddef53945a185dd0",
+              "Title": {
+                "Visibility": "HIDDEN"
+              },
+              "Subtitle": {
+                "Visibility": "VISIBLE",
+                "FormatText": {
+                  "PlainText": "BACKMAN"
+                }
+              }
+            }
+          },
+          {
+            "InsightVisual": {
+              "VisualId": "IGKF47B68699A41F8ED0C25049002C92F70",
+              "DataSetIdentifier": "ds_d0e66686f449e7fdddef53945a185dd0",
+              "Title": {
+                "Visibility": "HIDDEN"
+              },
+              "Subtitle": {
+                "Visibility": "VISIBLE",
+                "FormatText": {
+                  "PlainText": "ALVIN"
+                }
+              }
+            }
+          },
+          {
+            "InsightVisual": {
+              "VisualId": "WCA5B1BF4DEFB4A14A8C52EC1F0E2355A",
+              "DataSetIdentifier": "ds_d0e66686f449e7fdddef53945a185dd0",
+              "Title": {
+                "Visibility": "HIDDEN"
+              },
+              "Subtitle": {
+                "Visibility": "VISIBLE",
+                "FormatText": {
+                  "PlainText": "Payment Type"
+                }
+              }
+            }
+          },
+          {
+            "EmptyVisual": {
+              "VisualId": "W70574821F3154FE0A3DAB19453D53D04",
+              "DataSetIdentifier": "ds_d0e66686f449e7fdddef53945a185dd0"
+            }
+          },
+          {
+            "EmptyVisual": {
+              "VisualId": "WBC70DF9234FF4E1DA12A37AEB047FCF7",
+              "DataSetIdentifier": "ds_d0e66686f449e7fdddef53945a185dd0"
+            }
+          },
+          {
+            "EmptyVisual": {
+              "VisualId": "W1F1082FB487B478089CEE0E5FCFD090C",
+              "DataSetIdentifier": "ds_d0e66686f449e7fdddef53945a185dd0"
+            }
+          },
+          {
+            "EmptyVisual": {
+              "VisualId": "WD58C1E9F78C6476CB3A2D2915AD0F9C1",
+              "DataSetIdentifier": "ds_d0e66686f449e7fdddef53945a185dd0"
+            }
+          },
+          {
+            "EmptyVisual": {
+              "VisualId": "W4087BB232C5E4C97BBDB7A593D43FA2F",
+              "DataSetIdentifier": "ds_d0e66686f449e7fdddef53945a185dd0"
+            }
+          },
+          {
+            "EmptyVisual": {
+              "VisualId": "WC05B41A4B96845408F044027DB5C05E0",
+              "DataSetIdentifier": "ds_d0e66686f449e7fdddef53945a185dd0"
+            }
+          },
+          {
+            "InsightVisual": {
+              "VisualId": "IGK3CDC9F6E954306A62F9D70B8F691FDFC",
+              "DataSetIdentifier": "ds_d0e66686f449e7fdddef53945a185dd0",
+              "Title": {
+                "Visibility": "HIDDEN"
+              },
+              "Subtitle": {
+                "Visibility": "VISIBLE",
+                "FormatText": {
+                  "PlainText": "Groups selected:"
+                }
+              }
+            }
+          },
+          {
+            "InsightVisual": {
+              "VisualId": "IGK6B7B0BCCA54E8EBDAF4E49AB5E1F487A",
+              "DataSetIdentifier": "ds_d0e66686f449e7fdddef53945a185dd0",
+              "Title": {
+                "Visibility": "HIDDEN"
+              },
+              "Subtitle": {
+                "Visibility": "VISIBLE",
+                "FormatText": {
+                  "PlainText": "Clients selected:"
+                }
+              }
+            }
+          },
+          {
+            "EmptyVisual": {
+              "VisualId": "W7848E703423D4A59B0B2FDDBEC9FDF77",
+              "DataSetIdentifier": "ds_d0e66686f449e7fdddef53945a185dd0"
+            }
+          },
+          {
+            "InsightVisual": {
+              "VisualId": "W0D7FBBF5614E4480BA4C1CC849E29301",
+              "DataSetIdentifier": "ds_d0e66686f449e7fdddef53945a185dd0",
+              "Title": {
+                "Visibility": "HIDDEN"
+              },
+              "Subtitle": {
+                "Visibility": "VISIBLE",
+                "FormatText": {
+                  "PlainText": "by Advanced Analytics CIB Banking"
+                }
+              }
+            }
+          }
+        ],
+        "FilterControls": [],
+        "Layouts": [
+          {
+            "Configuration": {
+              "FreeFormLayout": {
+                "Elements": [
+                  {
+                    "ElementId": "logo_bbva_947bcd",
+                    "ElementType": "VISUAL",
+                    "XAxisLocation": "0px",
+                    "YAxisLocation": "0px",
+                    "Width": "96px",
+                    "Height": "64px"
+                  },
+                  {
+                    "ElementId": "K3169AA5DAB45ADBBCD7ABDAEC79C4243",
+                    "ElementType": "VISUAL",
+                    "XAxisLocation": "31px",
+                    "YAxisLocation": "312px",
+                    "Width": "877px",
+                    "Height": "80px"
+                  },
+                  {
+                    "ElementId": "W6466084B4B324F02A425CB24C0B9EBCA",
+                    "ElementType": "VISUAL",
+                    "XAxisLocation": "32px",
+                    "YAxisLocation": "372px",
+                    "Width": "873px",
+                    "Height": "216px"
+                  },
+                  {
+                    "ElementId": "WDDB586FD5A4B49399482E18A7ABBA8ED",
+                    "ElementType": "VISUAL",
+                    "XAxisLocation": "24px",
+                    "YAxisLocation": "456px",
+                    "Width": "591px",
+                    "Height": "225px"
+                  },
+                  {
+                    "ElementId": "WFF459698BF5B471C9972278F00B7827F",
+                    "ElementType": "VISUAL",
+                    "XAxisLocation": "36px",
+                    "YAxisLocation": "468px",
+                    "Width": "591px",
+                    "Height": "225px"
+                  },
+                  {
+                    "ElementId": "WA3D9C04E28F947D485AD834B84DE8E6D",
+                    "ElementType": "VISUAL",
+                    "XAxisLocation": "133px",
+                    "YAxisLocation": "6px",
+                    "Width": "196px",
+                    "Height": "80px"
+                  },
+                  {
+                    "ElementId": "W7CE2D153B620444A953CCAC608EED998",
+                    "ElementType": "VISUAL",
+                    "XAxisLocation": "9px",
+                    "YAxisLocation": "45px",
+                    "Width": "80px",
+                    "Height": "80px"
+                  },
+                  {
+                    "ElementId": "W3D3E980418524720BF4397BA4BEBFA4B",
+                    "ElementType": "VISUAL",
+                    "XAxisLocation": "2px",
+                    "YAxisLocation": "69px",
+                    "Width": "80px",
+                    "Height": "80px"
+                  },
+                  {
+                    "ElementId": "WB0745A886C9D44768CEBFE6A23E3BBC3",
+                    "ElementType": "VISUAL",
+                    "XAxisLocation": "235px",
+                    "YAxisLocation": "45px",
+                    "Width": "80px",
+                    "Height": "80px"
+                  },
+                  {
+                    "ElementId": "W612FDAAB62714C429B6125AE32A1D982",
+                    "ElementType": "VISUAL",
+                    "XAxisLocation": "459px",
+                    "YAxisLocation": "45px",
+                    "Width": "80px",
+                    "Height": "80px"
+                  },
+                  {
+                    "ElementId": "WC246F301E5F94B868A180A3FB9EEC1B8",
+                    "ElementType": "VISUAL",
+                    "XAxisLocation": "711px",
+                    "YAxisLocation": "45px",
+                    "Width": "80px",
+                    "Height": "80px"
+                  },
+                  {
+                    "ElementId": "W7FEE7E5FAAC845CBAF6A67E72F994BCF",
+                    "ElementType": "VISUAL",
+                    "XAxisLocation": "216px",
+                    "YAxisLocation": "72px",
+                    "Width": "80px",
+                    "Height": "80px"
+                  },
+                  {
+                    "ElementId": "W0F8A3285EB4D44A3B8AFFBACB160F8EB",
+                    "ElementType": "VISUAL",
+                    "XAxisLocation": "778px",
+                    "YAxisLocation": "115px",
+                    "Width": "160px",
+                    "Height": "80px"
+                  },
+                  {
+                    "ElementId": "W738ADFF145564FE397784D5F767E8B47",
+                    "ElementType": "VISUAL",
+                    "XAxisLocation": "559px",
+                    "YAxisLocation": "0px",
+                    "Width": "80px",
+                    "Height": "80px"
+                  },
+                  {
+                    "ElementId": "WFB2DB072EBFA4473AA9DBD3A988974A7",
+                    "ElementType": "VISUAL",
+                    "XAxisLocation": "460px",
+                    "YAxisLocation": "0px",
+                    "Width": "80px",
+                    "Height": "80px"
+                  },
+                  {
+                    "ElementId": "WEB3ED00E98B3418B9D44EB703CFEF1CD",
+                    "ElementType": "VISUAL",
+                    "XAxisLocation": "380px",
+                    "YAxisLocation": "17px",
+                    "Width": "80px",
+                    "Height": "80px"
+                  },
+                  {
+                    "ElementId": "WC032AB31A1734E1AAB9EA45F04D16215",
+                    "ElementType": "VISUAL",
+                    "XAxisLocation": "659px",
+                    "YAxisLocation": "19px",
+                    "Width": "114px",
+                    "Height": "80px"
+                  },
+                  {
+                    "ElementId": "WC89829261C8A4A37BA3A2D1125768049",
+                    "ElementType": "VISUAL",
+                    "XAxisLocation": "779px",
+                    "YAxisLocation": "19px",
+                    "Width": "80px",
+                    "Height": "80px"
+                  },
+                  {
+                    "ElementId": "WD4B32BC91DB9499C8DD46A0150480BC9",
+                    "ElementType": "VISUAL",
+                    "XAxisLocation": "678px",
+                    "YAxisLocation": "4px",
+                    "Width": "125px",
+                    "Height": "80px"
+                  },
+                  {
+                    "ElementId": "W4C6B0963D60D4938826A231F3C723469",
+                    "ElementType": "VISUAL",
+                    "XAxisLocation": "656px",
+                    "YAxisLocation": "13px",
+                    "Width": "165px",
+                    "Height": "80px"
+                  },
+                  {
+                    "ElementId": "WE9F8B532085545E4B0FCCAB6E139C68F",
+                    "ElementType": "VISUAL",
+                    "XAxisLocation": "836px",
+                    "YAxisLocation": "18px",
+                    "Width": "107px",
+                    "Height": "80px"
+                  },
+                  {
+                    "ElementId": "WE74ABDFC690544D89D59E45457CA882E",
+                    "ElementType": "VISUAL",
+                    "XAxisLocation": "42px",
+                    "YAxisLocation": "116px",
+                    "Width": "80px",
+                    "Height": "80px"
+                  },
+                  {
+                    "ElementId": "IGKA8530AD5DF47DE6990E753A96D6FBBF7",
+                    "ElementType": "VISUAL",
+                    "XAxisLocation": "412px",
+                    "YAxisLocation": "300px",
+                    "Width": "80px",
+                    "Height": "80px"
+                  },
+                  {
+                    "ElementId": "IGK00067B418E42AC2732BB90BF2E091C4C",
+                    "ElementType": "VISUAL",
+                    "XAxisLocation": "316px",
+                    "YAxisLocation": "35px",
+                    "Width": "80px",
+                    "Height": "80px"
+                  },
+                  {
+                    "ElementId": "W78EF6D92EA1243FC90BF3F1F20B11548",
+                    "ElementType": "VISUAL",
+                    "XAxisLocation": "445px",
+                    "YAxisLocation": "20px",
+                    "Width": "80px",
+                    "Height": "80px"
+                  },
+                  {
+                    "ElementId": "W0D2A5F0CD26E472E903A1CAC7EB2ED61",
+                    "ElementType": "VISUAL",
+                    "XAxisLocation": "558px",
+                    "YAxisLocation": "20px",
+                    "Width": "80px",
+                    "Height": "80px"
+                  },
+                  {
+                    "ElementId": "W1ADE0D32408F4B59BF92D467A8A8EFE2",
+                    "ElementType": "VISUAL",
+                    "XAxisLocation": "436px",
+                    "YAxisLocation": "65px",
+                    "Width": "81px",
+                    "Height": "80px"
+                  },
+                  {
+                    "ElementId": "W08A6687A6ACF4C58B421C1ECB0F9D364",
+                    "ElementType": "VISUAL",
+                    "XAxisLocation": "552px",
+                    "YAxisLocation": "65px",
+                    "Width": "80px",
+                    "Height": "80px"
+                  },
+                  {
+                    "ElementId": "IGKBBB37B776641668782AB3099DD08902D",
+                    "ElementType": "VISUAL",
+                    "XAxisLocation": "413px",
+                    "YAxisLocation": "291px",
+                    "Width": "80px",
+                    "Height": "80px"
+                  },
+                  {
+                    "ElementId": "WB5238CE4CBCE480C868284A70FDBCEFC",
+                    "ElementType": "VISUAL",
+                    "XAxisLocation": "403px",
+                    "YAxisLocation": "35px",
+                    "Width": "80px",
+                    "Height": "80px"
+                  },
+                  {
+                    "ElementId": "W61CDCD452C87445A95B04E714FD57E2D",
+                    "ElementType": "VISUAL",
+                    "XAxisLocation": "477px",
+                    "YAxisLocation": "35px",
+                    "Width": "80px",
+                    "Height": "80px"
+                  },
+                  {
+                    "ElementId": "WC0A7A906F2784784B5AC82ECEC703766",
+                    "ElementType": "VISUAL",
+                    "XAxisLocation": "549px",
+                    "YAxisLocation": "35px",
+                    "Width": "80px",
+                    "Height": "80px"
+                  },
+                  {
+                    "ElementId": "W2943B646E24F45FDBAA8E8437D308631",
+                    "ElementType": "VISUAL",
+                    "XAxisLocation": "28px",
+                    "YAxisLocation": "5px",
+                    "Width": "848px",
+                    "Height": "80px"
+                  },
+                  {
+                    "ElementId": "WF7AA6C0325004D67BAF0C66E59B51E47",
+                    "ElementType": "VISUAL",
+                    "XAxisLocation": "27px",
+                    "YAxisLocation": "348px",
+                    "Width": "111px",
+                    "Height": "80px"
+                  },
+                  {
+                    "ElementId": "W333508F9A90C4D71861A81978CF33F33",
+                    "ElementType": "VISUAL",
+                    "XAxisLocation": "3px",
+                    "YAxisLocation": "239px",
+                    "Width": "112px",
+                    "Height": "80px"
+                  },
+                  {
+                    "ElementId": "WD5C79B44D6AE41E9B44BD7B222A57EBF",
+                    "ElementType": "VISUAL",
+                    "XAxisLocation": "28px",
+                    "YAxisLocation": "65px",
+                    "Width": "227px",
+                    "Height": "80px"
+                  },
+                  {
+                    "ElementId": "IGK622EBBC6FD4A24C1858E3993B0AC8C1C",
+                    "ElementType": "VISUAL",
+                    "XAxisLocation": "79px",
+                    "YAxisLocation": "153px",
+                    "Width": "111px",
+                    "Height": "80px"
+                  },
+                  {
+                    "ElementId": "IGK7495FE0D394ACFF4A2FD0791D6268B02",
+                    "ElementType": "VISUAL",
+                    "XAxisLocation": "18px",
+                    "YAxisLocation": "269px",
+                    "Width": "232px",
+                    "Height": "80px"
+                  },
+                  {
+                    "ElementId": "IGK1B04C60ADD46D011FED47EA279B483D4",
+                    "ElementType": "VISUAL",
+                    "XAxisLocation": "27px",
+                    "YAxisLocation": "296px",
+                    "Width": "223px",
+                    "Height": "80px"
+                  },
+                  {
+                    "ElementId": "IGKC78971DCAC43E769173A4C96DEAE647E",
+                    "ElementType": "VISUAL",
+                    "XAxisLocation": "50px",
+                    "YAxisLocation": "329px",
+                    "Width": "80px",
+                    "Height": "80px"
+                  },
+                  {
+                    "ElementId": "IGKD4063062D440EBFBB1D6C18F3DB96A39",
+                    "ElementType": "VISUAL",
+                    "XAxisLocation": "174px",
+                    "YAxisLocation": "324px",
+                    "Width": "80px",
+                    "Height": "80px"
+                  },
+                  {
+                    "ElementId": "IGKC919490BF44B0A60C0C313A9AB02B514",
+                    "ElementType": "VISUAL",
+                    "XAxisLocation": "50px",
+                    "YAxisLocation": "371px",
+                    "Width": "80px",
+                    "Height": "80px"
+                  },
+                  {
+                    "ElementId": "IGK2025BC3B894A929BFCFEDEAF471F63B4",
+                    "ElementType": "VISUAL",
+                    "XAxisLocation": "174px",
+                    "YAxisLocation": "371px",
+                    "Width": "80px",
+                    "Height": "80px"
+                  },
+                  {
+                    "ElementId": "IGK78DAE1C94747336F8F076AA70640025E",
+                    "ElementType": "VISUAL",
+                    "XAxisLocation": "27px",
+                    "YAxisLocation": "429px",
+                    "Width": "223px",
+                    "Height": "80px"
+                  },
+                  {
+                    "ElementId": "IGK9CD9B08DBD49563A40250A85C3D7A5F1",
+                    "ElementType": "VISUAL",
+                    "XAxisLocation": "50px",
+                    "YAxisLocation": "452px",
+                    "Width": "98px",
+                    "Height": "80px"
+                  },
+                  {
+                    "ElementId": "IGK872625DE354110A17736FE957054F5F4",
+                    "ElementType": "VISUAL",
+                    "XAxisLocation": "50px",
+                    "YAxisLocation": "471px",
+                    "Width": "98px",
+                    "Height": "80px"
+                  },
+                  {
+                    "ElementId": "IGKF42AF7C0B14E218CC4A2939D5A5C6599",
+                    "ElementType": "VISUAL",
+                    "XAxisLocation": "59px",
+                    "YAxisLocation": "410px",
+                    "Width": "80px",
+                    "Height": "80px"
+                  },
+                  {
+                    "ElementId": "IGKF47B68699A41F8ED0C25049002C92F70",
+                    "ElementType": "VISUAL",
+                    "XAxisLocation": "163px",
+                    "YAxisLocation": "410px",
+                    "Width": "80px",
+                    "Height": "80px"
+                  },
+                  {
+                    "ElementId": "WCA5B1BF4DEFB4A14A8C52EC1F0E2355A",
+                    "ElementType": "VISUAL",
+                    "XAxisLocation": "171px",
+                    "YAxisLocation": "437px",
+                    "Width": "80px",
+                    "Height": "80px"
+                  },
+                  {
+                    "ElementId": "W70574821F3154FE0A3DAB19453D53D04",
+                    "ElementType": "VISUAL",
+                    "XAxisLocation": "72px",
+                    "YAxisLocation": "65px",
+                    "Width": "135px",
+                    "Height": "80px"
+                  },
+                  {
+                    "ElementId": "WBC70DF9234FF4E1DA12A37AEB047FCF7",
+                    "ElementType": "VISUAL",
+                    "XAxisLocation": "72px",
+                    "YAxisLocation": "72px",
+                    "Width": "135px",
+                    "Height": "80px"
+                  },
+                  {
+                    "ElementId": "W1F1082FB487B478089CEE0E5FCFD090C",
+                    "ElementType": "VISUAL",
+                    "XAxisLocation": "298px",
+                    "YAxisLocation": "65px",
+                    "Width": "135px",
+                    "Height": "80px"
+                  },
+                  {
+                    "ElementId": "WD58C1E9F78C6476CB3A2D2915AD0F9C1",
+                    "ElementType": "VISUAL",
+                    "XAxisLocation": "522px",
+                    "YAxisLocation": "65px",
+                    "Width": "160px",
+                    "Height": "80px"
+                  },
+                  {
+                    "ElementId": "W4087BB232C5E4C97BBDB7A593D43FA2F",
+                    "ElementType": "VISUAL",
+                    "XAxisLocation": "765px",
+                    "YAxisLocation": "65px",
+                    "Width": "162px",
+                    "Height": "80px"
+                  },
+                  {
+                    "ElementId": "WC05B41A4B96845408F044027DB5C05E0",
+                    "ElementType": "VISUAL",
+                    "XAxisLocation": "298px",
+                    "YAxisLocation": "72px",
+                    "Width": "135px",
+                    "Height": "80px"
+                  },
+                  {
+                    "ElementId": "IGK3CDC9F6E954306A62F9D70B8F691FDFC",
+                    "ElementType": "VISUAL",
+                    "XAxisLocation": "10px",
+                    "YAxisLocation": "7px",
+                    "Width": "312px",
+                    "Height": "80px"
+                  },
+                  {
+                    "ElementId": "IGK6B7B0BCCA54E8EBDAF4E49AB5E1F487A",
+                    "ElementType": "VISUAL",
+                    "XAxisLocation": "10px",
+                    "YAxisLocation": "7px",
+                    "Width": "312px",
+                    "Height": "80px"
+                  },
+                  {
+                    "ElementId": "W7848E703423D4A59B0B2FDDBEC9FDF77",
+                    "ElementType": "VISUAL",
+                    "XAxisLocation": "33px",
+                    "YAxisLocation": "125px",
+                    "Width": "692px",
+                    "Height": "80px"
+                  },
+                  {
+                    "ElementId": "W0D7FBBF5614E4480BA4C1CC849E29301",
+                    "ElementType": "VISUAL",
+                    "XAxisLocation": "756px",
+                    "YAxisLocation": "0px",
+                    "Width": "191px",
+                    "Height": "80px"
+                  }
+                ]
+              }
+            }
+          }
+        ],
+        "ContentType": "INTERACTIVE"
+      }
+    ],
+    "FilterGroups": [],
+    "AnalysisDefaults": {
+      "DefaultNewSheetConfiguration": {
+        "InteractiveLayoutConfiguration": {
+          "FreeForm": {
+            "CanvasSizeOptions": {
+              "ScreenCanvasSizeOptions": {
+                "OptimizedViewPortWidth": "1600px"
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "ThemeArn": "arn:aws:quicksight:us-east-1:258827140833:theme/theme-bbva-corporate",
+  "Permissions": [
+    {
+      "Principal": "arn:aws:quicksight:us-east-1:258827140833:user/default/AWSReservedSSO_PowerUserAccess_8d5513c8215c6d44/emiliano.rodriguez@bluetab.net",
+      "Actions": [
+        "quicksight:RestoreAnalysis",
+        "quicksight:UpdateAnalysisPermissions",
+        "quicksight:DeleteAnalysis",
+        "quicksight:DescribeAnalysisPermissions",
+        "quicksight:QueryAnalysis",
+        "quicksight:UpdateAnalysis",
+        "quicksight:DescribeAnalysis"
+      ]
+    },
+    {
+      "Principal": "arn:aws:quicksight:us-east-1:258827140833:user/default/AWSReservedSSO_PowerUserAccess_8d5513c8215c6d44/luis.sanchez@bluetab.net",
+      "Actions": [
+        "quicksight:RestoreAnalysis",
+        "quicksight:UpdateAnalysisPermissions",
+        "quicksight:DeleteAnalysis",
+        "quicksight:DescribeAnalysisPermissions",
+        "quicksight:QueryAnalysis",
+        "quicksight:UpdateAnalysis",
+        "quicksight:DescribeAnalysis"
+      ]
+    },
+    {
+      "Principal": "arn:aws:quicksight:us-east-1:258827140833:user/default/AWSReservedSSO_PowerUserAccess_8d5513c8215c6d44/cesar.apaico@bluetab.net",
+      "Actions": [
+        "quicksight:RestoreAnalysis",
+        "quicksight:UpdateAnalysisPermissions",
+        "quicksight:DeleteAnalysis",
+        "quicksight:DescribeAnalysisPermissions",
+        "quicksight:QueryAnalysis",
+        "quicksight:UpdateAnalysis",
+        "quicksight:DescribeAnalysis"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "aws_profile": "NOMBRE_DEL_PERFIL_AWS_CLI_DEL_CLIENTE",
+  "aws_region": "us-east-1",
+  "athena": {
+    "athena_target_databases": [
+      "bbva_poc_migration"
+    ]
+  },
+  "rds": {
+    "rds_engine_type": "POSTGRESQL",
+    "rds_endpoint": "cluster-aurora-rds-endpoint.xxxx.us-east-1.rds.amazonaws.com",
+    "rds_port": 5432,
+    "rds_target_databases": [
+      "postgres",
+      "public"
+    ],
+    "rds_use_secrets_manager": true,
+    "rds_secret_arn": "arn:aws:secretsmanager:us-east-1:CUENTA_ID:secret:id_secreto_rds",
+    "rds_direct_credentials_fallback": {
+      "user": "usuario_db_solo_si_no_se_usa_secrets_manager",
+      "password": "password_db_solo_si_no_se_usa_secrets_manager"
+    }
+  }
+}

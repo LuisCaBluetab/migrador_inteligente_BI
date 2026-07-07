@@ -1,0 +1,243 @@
+{
+  "AwsAccountId": "258827140833",
+  "DataSetId": "ds-f2b91f53de497a81deaf4f993901525b",
+  "Name": "cb_pg_engi_kpis_ivr_call",
+  "PhysicalTableMap": {
+    "TablaFisicaMSTR": {
+      "CustomSql": {
+        "DataSourceArn": "arn:aws:quicksight:us-east-1:258827140833:datasource/dbe1e65e-ec67-4b6b-a1a7-702efa423934",
+        "Name": "CustomSQL_MSTR",
+        "SqlQuery": "select \"attention_gr_cc\",\n          \"attention_model\",\n          \"attention_model_met\",\n          \"banking_type\",\n          \"cutoff_date\", \n          (select MAX(cutoff_date) from public.t_engi_kpis_ivr_call) as max_cutoff_date,\n          \"call_count_number\",\n          \"call_line_id\",\n          \"call_to_cc\",\n          \"call_to_gr\",\n          \"cc_redirected_call\",\n          \"continue_flow\",\n          \"deep_link\",\n          \"digital_customer_id\",\n          \"duration_call\",\n          \"duration_dem_metric\",\n          \"duration_filter\",\n          \"format_month\",\n          \"hangup_flow\",\n          \"hangup_intent\",\n          \"identified_call\",\n          \"identified_call_id\",\n          \"intent_id\",\n          \"not_identified_call\",\n          \"redirected_call\",\n          \"segment_customer_type\",\n          \"selfservice\",\n          \"unlock_acc\", \n          \"lock_acc\", \n          \"self_service_def\", \n          \"hangup_total\", \n          \"attention_type\" \nfrom   \"public\".\"t_engi_kpis_ivr_call\"",
+        "Columns": [
+          {
+            "Name": "attention_model",
+            "Type": "STRING"
+          },
+          {
+            "Name": "banking_type",
+            "Type": "STRING"
+          },
+          {
+            "Name": "cutoff_date",
+            "Type": "DATETIME"
+          },
+          {
+            "Name": "call_line_id",
+            "Type": "STRING"
+          },
+          {
+            "Name": "cc_redirected_call",
+            "Type": "STRING"
+          },
+          {
+            "Name": "digital_customer_id",
+            "Type": "STRING"
+          },
+          {
+            "Name": "duration_filter",
+            "Type": "STRING"
+          },
+          {
+            "Name": "format_month",
+            "Type": "STRING"
+          },
+          {
+            "Name": "identified_call_id",
+            "Type": "STRING"
+          },
+          {
+            "Name": "intent_id",
+            "Type": "STRING"
+          },
+          {
+            "Name": "redirected_call",
+            "Type": "STRING"
+          },
+          {
+            "Name": "segment_customer_type",
+            "Type": "STRING"
+          },
+          {
+            "Name": "self_service_def",
+            "Type": "STRING"
+          },
+          {
+            "Name": "attention_type",
+            "Type": "STRING"
+          },
+          {
+            "Name": "duration_call",
+            "Type": "DECIMAL"
+          },
+          {
+            "Name": "call_count_number",
+            "Type": "INTEGER"
+          },
+          {
+            "Name": "selfservice",
+            "Type": "INTEGER"
+          },
+          {
+            "Name": "identified_call",
+            "Type": "INTEGER"
+          },
+          {
+            "Name": "attention_model_met",
+            "Type": "INTEGER"
+          },
+          {
+            "Name": "attention_gr_cc",
+            "Type": "INTEGER"
+          },
+          {
+            "Name": "call_to_cc",
+            "Type": "INTEGER"
+          },
+          {
+            "Name": "call_to_gr",
+            "Type": "INTEGER"
+          },
+          {
+            "Name": "continue_flow",
+            "Type": "INTEGER"
+          },
+          {
+            "Name": "hangup_intent",
+            "Type": "INTEGER"
+          },
+          {
+            "Name": "hangup_flow",
+            "Type": "INTEGER"
+          },
+          {
+            "Name": "duration_dem_metric",
+            "Type": "INTEGER"
+          },
+          {
+            "Name": "deep_link",
+            "Type": "INTEGER"
+          },
+          {
+            "Name": "lock_acc",
+            "Type": "INTEGER"
+          },
+          {
+            "Name": "hangup_total",
+            "Type": "INTEGER"
+          }
+        ]
+      }
+    }
+  },
+  "LogicalTableMap": {
+    "TablaLogicaMSTR": {
+      "Alias": "Datos_Reporte",
+      "Source": {
+        "PhysicalTableId": "TablaFisicaMSTR"
+      },
+      "DataTransforms": [
+        {
+          "CreateColumnsOperation": {
+            "Columns": [
+              {
+                "ColumnName": "Duración Llamada",
+                "ColumnId": "calc_3f8cc214b548",
+                "Expression": "({duration_call} / {duration_dem_metric})"
+              },
+              {
+                "ColumnName": "%Participación",
+                "ColumnId": "calc_58830c34d24f",
+                "Expression": "percentOfTotal(sum({call_count_number}))"
+              }
+            ]
+          }
+        },
+        {
+          "ProjectOperation": {
+            "ProjectedColumns": [
+              "attention_model",
+              "banking_type",
+              "cutoff_date",
+              "call_line_id",
+              "cc_redirected_call",
+              "digital_customer_id",
+              "duration_filter",
+              "format_month",
+              "identified_call_id",
+              "intent_id",
+              "redirected_call",
+              "segment_customer_type",
+              "self_service_def",
+              "attention_type",
+              "duration_call",
+              "call_count_number",
+              "selfservice",
+              "identified_call",
+              "attention_model_met",
+              "attention_gr_cc",
+              "call_to_cc",
+              "call_to_gr",
+              "continue_flow",
+              "hangup_intent",
+              "hangup_flow",
+              "duration_dem_metric",
+              "deep_link",
+              "lock_acc",
+              "hangup_total",
+              "Duración Llamada",
+              "%Participación"
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "ImportMode": "DIRECT_QUERY",
+  "Permissions": [
+    {
+      "Principal": "arn:aws:quicksight:us-east-1:258827140833:user/default/AWSReservedSSO_PowerUserAccess_8d5513c8215c6d44/emiliano.rodriguez@bluetab.net",
+      "Actions": [
+        "quicksight:DescribeDataSet",
+        "quicksight:DescribeDataSetPermissions",
+        "quicksight:PassDataSet",
+        "quicksight:DescribeIngestion",
+        "quicksight:ListIngestions",
+        "quicksight:UpdateDataSet",
+        "quicksight:DeleteDataSet",
+        "quicksight:CreateIngestion",
+        "quicksight:CancelIngestion",
+        "quicksight:UpdateDataSetPermissions"
+      ]
+    },
+    {
+      "Principal": "arn:aws:quicksight:us-east-1:258827140833:user/default/AWSReservedSSO_PowerUserAccess_8d5513c8215c6d44/luis.sanchez@bluetab.net",
+      "Actions": [
+        "quicksight:DescribeDataSet",
+        "quicksight:DescribeDataSetPermissions",
+        "quicksight:PassDataSet",
+        "quicksight:DescribeIngestion",
+        "quicksight:ListIngestions",
+        "quicksight:UpdateDataSet",
+        "quicksight:DeleteDataSet",
+        "quicksight:CreateIngestion",
+        "quicksight:CancelIngestion",
+        "quicksight:UpdateDataSetPermissions"
+      ]
+    },
+    {
+      "Principal": "arn:aws:quicksight:us-east-1:258827140833:user/default/AWSReservedSSO_PowerUserAccess_8d5513c8215c6d44/cesar.apaico@bluetab.net",
+      "Actions": [
+        "quicksight:DescribeDataSet",
+        "quicksight:DescribeDataSetPermissions",
+        "quicksight:PassDataSet",
+        "quicksight:DescribeIngestion",
+        "quicksight:ListIngestions",
+        "quicksight:UpdateDataSet",
+        "quicksight:DeleteDataSet",
+        "quicksight:CreateIngestion",
+        "quicksight:CancelIngestion",
+        "quicksight:UpdateDataSetPermissions"
+      ]
+    }
+  ]
+}
